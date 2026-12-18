@@ -1,0 +1,369 @@
+{
+  "guid": "9b8f532e-da28-4d68-816a-7ed847459229",
+  "name": "StoryTalk",
+  "alias": "剧情对话",
+  "exportId": 540228764,
+  "nodes": [
+    {
+      "guid": "2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f",
+      "exportId": 16,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51070.0,
+      "y": 28424.0,
+      "fieldValues": {
+        "01cfdc5f-bbb4-4a1f-99a7-a4be55b81e8d": {
+          "name": "进入方向",
+          "value": "c1c870ca-6c91-41b8-801d-f900c6409ba1"
+        },
+        "9384b98c-9d4a-4347-a418-a72d22b57d1d": {
+          "name": "对话ID",
+          "value": 0
+        },
+        "3b239c9a-0972-41b4-98ab-dc7436e4c7cb": {
+          "name": "显示跳过按钮",
+          "value": true
+        },
+        "f847a96a-0c35-4d0d-80a5-5cb720820629": {
+          "name": "显示黑色遮罩",
+          "value": false
+        },
+        "eb92dbfe-a552-49a3-a870-38e0f094896c": {
+          "name": "是否暂停表现",
+          "value": false
+        }
+      },
+      "fieldForceShow": {
+        "9384b98c-9d4a-4347-a418-a72d22b57d1d": true,
+        "3b239c9a-0972-41b4-98ab-dc7436e4c7cb": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "ec9f8ff1-49fd-4d36-8d3b-29aeb24c8604"
+    },
+    {
+      "guid": "5004add6-ae3c-46bb-b840-a99fb65a2ada",
+      "exportId": 4,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 50330.0,
+      "y": 28880.0,
+      "fieldValues": {
+        "38f0473a-439e-4d4e-af3d-63154e1fc69c": {
+          "name": "变量名",
+          "value": "ShowSkip"
+        },
+        "226a7251-9f6b-4c59-a1c5-a2db42131e53": {
+          "name": "变量Id",
+          "value": 0
+        },
+        "3c2b0d7d-8b44-4b42-8176-3382cb633276": {
+          "name": "值",
+          "value": true
+        },
+        "0939a7a0-5cd6-4018-a656-378d55cfce81": {
+          "name": "默认值",
+          "value": true
+        },
+        "0f9020ba-fd43-4320-83ac-6d507bf81914": {
+          "name": "变量组",
+          "value": "WeFlyBool"
+        },
+        "dfd2cf07-0dfe-4e5f-b75a-9ed2c6eff28f": {
+          "name": "全局",
+          "value": true
+        }
+      },
+      "fieldForceShow": {
+        "38f0473a-439e-4d4e-af3d-63154e1fc69c": true,
+        "3c2b0d7d-8b44-4b42-8176-3382cb633276": true,
+        "0939a7a0-5cd6-4018-a656-378d55cfce81": true,
+        "0f9020ba-fd43-4320-83ac-6d507bf81914": true,
+        "dfd2cf07-0dfe-4e5f-b75a-9ed2c6eff28f": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "9a04feef-5d2b-4570-ad2c-46b3dca79805"
+    },
+    {
+      "guid": "938e9e95-a225-4495-850c-5e13600d858d",
+      "exportId": 7,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 50520.0,
+      "y": 28520.0,
+      "fieldValues": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": {
+          "name": "变量名",
+          "value": "DialogId"
+        },
+        "63ee64c9-12ee-4619-b863-e83b0bfa2ba9": {
+          "name": "变量Id",
+          "value": 0
+        },
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": {
+          "name": "值",
+          "value": 0
+        },
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": {
+          "name": "默认值",
+          "value": 0
+        },
+        "a8493dc1-79a7-4a18-af4e-9d0af8b14588": {
+          "name": "变量组",
+          "value": "WeFly"
+        },
+        "cf8f4460-b426-40f3-b77e-b08ceba3aaf2": {
+          "name": "全局",
+          "value": true
+        }
+      },
+      "fieldForceShow": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": true,
+        "a8493dc1-79a7-4a18-af4e-9d0af8b14588": true,
+        "cf8f4460-b426-40f3-b77e-b08ceba3aaf2": true,
+        "63ee64c9-12ee-4619-b863-e83b0bfa2ba9": true,
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": true,
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "2ef906d1-7fae-4992-b7a8-aad071b1e617"
+    },
+    {
+      "guid": "a812ecf8-3d44-4897-a5e6-83621b39413e",
+      "exportId": 2,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51520.0,
+      "y": 28440.0,
+      "fieldValues": {},
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "92dce82d-f34f-477b-b735-ce0f1458710f"
+    },
+    {
+      "guid": "ac703e67-eadf-4c0b-8f2d-083f767f5714",
+      "exportId": 1,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 50720.0,
+      "y": 28248.0,
+      "fieldValues": {
+        "e142c266-351a-4e7a-a2aa-d6ada8946fa1": {
+          "name": "按ID排序",
+          "value": false
+        }
+      },
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "26df0a68-ce9a-4250-a7de-fb4cd9856330"
+    },
+    {
+      "guid": "b7108873-d704-44e7-b22e-a663100cbbd3",
+      "exportId": 5,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 50590.0,
+      "y": 29112.0,
+      "fieldValues": {
+        "38f0473a-439e-4d4e-af3d-63154e1fc69c": {
+          "name": "变量名",
+          "value": "ShowMask"
+        },
+        "226a7251-9f6b-4c59-a1c5-a2db42131e53": {
+          "name": "变量Id",
+          "value": 0
+        },
+        "3c2b0d7d-8b44-4b42-8176-3382cb633276": {
+          "name": "值",
+          "value": false
+        },
+        "0939a7a0-5cd6-4018-a656-378d55cfce81": {
+          "name": "默认值",
+          "value": false
+        },
+        "0f9020ba-fd43-4320-83ac-6d507bf81914": {
+          "name": "变量组",
+          "value": "WeFlyBoo"
+        },
+        "dfd2cf07-0dfe-4e5f-b75a-9ed2c6eff28f": {
+          "name": "全局",
+          "value": true
+        }
+      },
+      "fieldForceShow": {
+        "38f0473a-439e-4d4e-af3d-63154e1fc69c": true,
+        "3c2b0d7d-8b44-4b42-8176-3382cb633276": true,
+        "0939a7a0-5cd6-4018-a656-378d55cfce81": true,
+        "0f9020ba-fd43-4320-83ac-6d507bf81914": true,
+        "dfd2cf07-0dfe-4e5f-b75a-9ed2c6eff28f": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "9a04feef-5d2b-4570-ad2c-46b3dca79805"
+    },
+    {
+      "guid": "d6574dbf-6155-47b7-9309-8192d8ed2d05",
+      "exportId": 6,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 50590.0,
+      "y": 29456.0,
+      "fieldValues": {
+        "38f0473a-439e-4d4e-af3d-63154e1fc69c": {
+          "name": "变量名",
+          "value": "PauseView"
+        },
+        "226a7251-9f6b-4c59-a1c5-a2db42131e53": {
+          "name": "变量Id",
+          "value": 0
+        },
+        "3c2b0d7d-8b44-4b42-8176-3382cb633276": {
+          "name": "值",
+          "value": false
+        },
+        "0939a7a0-5cd6-4018-a656-378d55cfce81": {
+          "name": "默认值",
+          "value": false
+        },
+        "0f9020ba-fd43-4320-83ac-6d507bf81914": {
+          "name": "变量组",
+          "value": "WeFlyBoo"
+        },
+        "dfd2cf07-0dfe-4e5f-b75a-9ed2c6eff28f": {
+          "name": "全局",
+          "value": true
+        }
+      },
+      "fieldForceShow": {
+        "38f0473a-439e-4d4e-af3d-63154e1fc69c": true,
+        "226a7251-9f6b-4c59-a1c5-a2db42131e53": true,
+        "0939a7a0-5cd6-4018-a656-378d55cfce81": true,
+        "0f9020ba-fd43-4320-83ac-6d507bf81914": true,
+        "dfd2cf07-0dfe-4e5f-b75a-9ed2c6eff28f": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "9a04feef-5d2b-4570-ad2c-46b3dca79805"
+    },
+    {
+      "guid": "f913c359-56be-43b7-b7fd-e1f2ac6431c0",
+      "exportId": 3,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 50540.0,
+      "y": 28304.0,
+      "fieldValues": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": {
+          "name": "变量名",
+          "value": "StoryTriggerID"
+        },
+        "63ee64c9-12ee-4619-b863-e83b0bfa2ba9": {
+          "name": "变量Id",
+          "value": 0
+        },
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": {
+          "name": "值",
+          "value": 0
+        },
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": {
+          "name": "默认值",
+          "value": 0
+        },
+        "a8493dc1-79a7-4a18-af4e-9d0af8b14588": {
+          "name": "变量组",
+          "value": "WeFly"
+        },
+        "cf8f4460-b426-40f3-b77e-b08ceba3aaf2": {
+          "name": "全局",
+          "value": true
+        }
+      },
+      "fieldForceShow": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": true,
+        "a8493dc1-79a7-4a18-af4e-9d0af8b14588": true,
+        "cf8f4460-b426-40f3-b77e-b08ceba3aaf2": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "2ef906d1-7fae-4992-b7a8-aad071b1e617"
+    }
+  ],
+  "portConnections": [
+    {
+      "guid": "2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f_45b2c3ec-da6e-491c-aaec-614ecbb7c86b_a812ecf8-3d44-4897-a5e6-83621b39413e_0f206800-8bf2-4eec-b269-08f708ec6fe4",
+      "outNodeGuid": "2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f",
+      "outPortGuid": "45b2c3ec-da6e-491c-aaec-614ecbb7c86b",
+      "inNodeGuid": "a812ecf8-3d44-4897-a5e6-83621b39413e",
+      "inPortGuid": "0f206800-8bf2-4eec-b269-08f708ec6fe4",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "ac703e67-eadf-4c0b-8f2d-083f767f5714_6b292114-a718-4293-a778-0e7f017e136e_2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f_ee89586a-e16f-4991-a98b-e30961fe888e",
+      "outNodeGuid": "ac703e67-eadf-4c0b-8f2d-083f767f5714",
+      "outPortGuid": "6b292114-a718-4293-a778-0e7f017e136e",
+      "inNodeGuid": "2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f",
+      "inPortGuid": "ee89586a-e16f-4991-a98b-e30961fe888e",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    }
+  ],
+  "paramConnections": [
+    {
+      "guid": "5004add6-ae3c-46bb-b840-a99fb65a2ada_e5a6d72e-0169-4953-8d89-76717ba2b146_2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f_8376a339-2522-4d01-8f67-4c2b7d962bea",
+      "outNodeGuid": "5004add6-ae3c-46bb-b840-a99fb65a2ada",
+      "outParamGuid": "e5a6d72e-0169-4953-8d89-76717ba2b146",
+      "inNodeGuid": "2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f",
+      "inParamGuid": "8376a339-2522-4d01-8f67-4c2b7d962bea",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "938e9e95-a225-4495-850c-5e13600d858d_7d64461d-4fa6-4896-9e4a-130e328f6bcf_2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f_b6410777-881b-415f-ade2-1d2157857b49",
+      "outNodeGuid": "938e9e95-a225-4495-850c-5e13600d858d",
+      "outParamGuid": "7d64461d-4fa6-4896-9e4a-130e328f6bcf",
+      "inNodeGuid": "2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f",
+      "inParamGuid": "b6410777-881b-415f-ade2-1d2157857b49",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "b7108873-d704-44e7-b22e-a663100cbbd3_e5a6d72e-0169-4953-8d89-76717ba2b146_2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f_8019c449-5124-4e8b-a8a7-d7ee753edf46",
+      "outNodeGuid": "b7108873-d704-44e7-b22e-a663100cbbd3",
+      "outParamGuid": "e5a6d72e-0169-4953-8d89-76717ba2b146",
+      "inNodeGuid": "2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f",
+      "inParamGuid": "8019c449-5124-4e8b-a8a7-d7ee753edf46",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "d6574dbf-6155-47b7-9309-8192d8ed2d05_e5a6d72e-0169-4953-8d89-76717ba2b146_2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f_4e4cb80e-f97d-47b0-8125-e9a392d51d40",
+      "outNodeGuid": "d6574dbf-6155-47b7-9309-8192d8ed2d05",
+      "outParamGuid": "e5a6d72e-0169-4953-8d89-76717ba2b146",
+      "inNodeGuid": "2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f",
+      "inParamGuid": "4e4cb80e-f97d-47b0-8125-e9a392d51d40",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "f913c359-56be-43b7-b7fd-e1f2ac6431c0_7d64461d-4fa6-4896-9e4a-130e328f6bcf_2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f_29485660-754a-4282-92bb-088c527cecf9",
+      "outNodeGuid": "f913c359-56be-43b7-b7fd-e1f2ac6431c0",
+      "outParamGuid": "7d64461d-4fa6-4896-9e4a-130e328f6bcf",
+      "inNodeGuid": "2bca0cd7-9dca-4d45-aabf-3d1a1db85c7f",
+      "inParamGuid": "29485660-754a-4282-92bb-088c527cecf9",
+      "lineColor": 4291624806
+    }
+  ],
+  "scriptFields": [],
+  "nodeGroups": [],
+  "subScripts": [],
+  "overrideFieldValues": {}
+}

@@ -1,0 +1,50 @@
+{
+  "guid": "3ad7607c-40ec-4d60-862f-4750624f642b",
+  "name": "VarUlong2Int",
+  "alias": "ulong转int",
+  "exportId": 381991572,
+  "baseType": "",
+  "group": "变量",
+  "fields": [],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "d8fda6d5-d958-43e1-a8ef-2f58ce275ab8",
+      "name": "input",
+      "alias": "输入参数",
+      "exportId": 631326971,
+      "paramType": "ulong",
+      "dataId": 551243918
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    690649482,
+    45925475,
+    786845125,
+    578531534,
+    590639501,
+    662495043,
+    371540320,
+    524883243,
+    275953220,
+    506934747,
+    32631832,
+    551243918,
+    239358991,
+    785577098,
+    515935595
+  ],
+  "outParams": [
+    {
+      "guid": "6128b824-a438-4d1e-8d4e-6a99df111f4f",
+      "name": "output",
+      "alias": "输出参数",
+      "exportId": 880879070
+    }
+  ],
+  "syncFields": []
+}

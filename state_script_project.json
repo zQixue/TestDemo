@@ -1,0 +1,55 @@
+{
+  "scripts": [],
+  "scriptTemplates": [],
+  "scriptModules": {},
+  "behavicAgentProject": {
+    "guid": "e1bcf18b-6a96-4275-bf17-e34c1fe1d5f7",
+    "enums": {}
+  },
+  "globalScriptVars": {},
+  "resourceLists": {},
+  "tagCamp": {
+    "tags": {}
+  },
+  "csharpConfig": {
+    "defaultNodeExportPath": null,
+    "defaultGenExportPath": null,
+    "nodeCodeExportPath": null,
+    "logicNodeCodeExportPath": null,
+    "viewNodeCodeExportPath": null,
+    "codeExportPath": null,
+    "logicCodeExportPath": null,
+    "viewCodeExportPath": null,
+    "runtimeCodePath": null,
+    "templatePath": null
+  },
+  "luaConfig": {
+    "defaultNodeExportPath": null,
+    "defaultGenExportPath": null,
+    "nodeCodeExportPath": null,
+    "logicNodeCodeExportPath": null,
+    "viewNodeCodeExportPath": null,
+    "codeExportPath": null,
+    "logicCodeExportPath": null,
+    "viewCodeExportPath": null,
+    "runtimeCodePath": null,
+    "templatePath": null
+  },
+  "exportExtraConfigs": [],
+  "byteExportPath": null,
+  "ignoreTypes": {
+    "int": true,
+    "float": true,
+    "double": true,
+    "bool": true,
+    "uint": true,
+    "long": true,
+    "ulong": true,
+    "Vector3": true,
+    "Vector2": true,
+    "Quaternion": true,
+    "Color": true,
+    "Union": true
+  },
+  "binaryVersionCode": 0
+}

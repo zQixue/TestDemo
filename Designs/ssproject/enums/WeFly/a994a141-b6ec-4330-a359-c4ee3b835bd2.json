@@ -1,0 +1,83 @@
+{
+  "guid": "a994a141-b6ec-4330-a359-c4ee3b835bd2",
+  "name": "MoveEndType",
+  "alias": "怪物移动结束判定类型",
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "ec84d8b7-e61e-47e6-bb67-c24dd3d77679",
+      "name": "OutOfScreen",
+      "alias": "出屏",
+      "exportId": 0
+    },
+    {
+      "guid": "d56aab3e-f4b2-4e8a-91a7-bb1287038829",
+      "name": "OutOfScreenNoReset",
+      "alias": "出屏(不重置位置)",
+      "exportId": 7
+    },
+    {
+      "guid": "4ecffb92-a56f-41c5-9c8d-a2f57bf586e3",
+      "name": "TouchBound",
+      "alias": "到达屏幕边缘（不含左右）",
+      "exportId": 1
+    },
+    {
+      "guid": "df29be5b-ae41-41bd-8d24-b3f713e526e1",
+      "name": "PathEnd",
+      "alias": "路径走完",
+      "exportId": 2
+    },
+    {
+      "guid": "088c3afa-bb03-42d0-8eb0-0da42adfb200",
+      "name": "TouchAllBound",
+      "alias": "到达边缘（含左右）",
+      "exportId": 3
+    },
+    {
+      "guid": "2f9daa05-10ba-4f8c-8799-71514f2d155d",
+      "name": "TimeOut",
+      "alias": "时间到",
+      "exportId": 4
+    },
+    {
+      "guid": "5c879a1b-b3f0-479a-9201-971acbf71ae8",
+      "name": "TouchAllBoundRebound",
+      "alias": "到达边缘且反弹",
+      "exportId": 5
+    },
+    {
+      "guid": "8bbb291b-dc4f-4179-96c9-dafa3e97c0ab",
+      "name": "TimeOutForce",
+      "alias": "时间到（强制）",
+      "exportId": 6
+    },
+    {
+      "guid": "3143976f-2140-4bfa-8bda-85e84d7c240c",
+      "name": "UniformMotionToTarget",
+      "alias": "固定时间匀速到特定点",
+      "exportId": 8
+    },
+    {
+      "guid": "6f038bdb-a4d5-4cbe-b380-0c3012d3803b",
+      "name": "AccMotionToTarget",
+      "alias": "固定时间减速到0到特定点",
+      "exportId": 9
+    },
+    {
+      "guid": "3e1f8d76-8d64-4921-a62c-66ce8800aede",
+      "name": "AccMotionToTargetWithSpeed",
+      "alias": "固定时间匀变速到特定点",
+      "exportId": 10
+    },
+    {
+      "guid": "3a74b1bb-abb2-4941-aecc-19a50e71ce27",
+      "name": "TimeOutNoCollision",
+      "alias": "时间到（无视碰撞）",
+      "exportId": 11
+    }
+  ],
+  "group": "WeFly"
+}

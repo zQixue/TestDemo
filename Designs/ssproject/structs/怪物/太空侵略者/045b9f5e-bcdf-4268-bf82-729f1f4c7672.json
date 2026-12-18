@@ -1,0 +1,128 @@
+{
+  "guid": "045b9f5e-bcdf-4268-bf82-729f1f4c7672",
+  "name": "SurroundMonsters",
+  "alias": "环绕Boss怪物(专用）",
+  "exportId": 920517880,
+  "baseType": "",
+  "group": "怪物/太空侵略者",
+  "fields": [
+    {
+      "guid": "3ce842a7-894d-498f-b840-150d71a8097a",
+      "name": "MonsterIDs",
+      "alias": "怪物ID列表",
+      "typeGuid": "___list___",
+      "dataId": 916232932
+    },
+    {
+      "guid": "54b63d30-dcd8-42d1-b57d-843b873660d7",
+      "name": "Count",
+      "alias": "怪物数量",
+      "dataId": 247347249,
+      "defaultValue": 5
+    },
+    {
+      "guid": "2bbededf-b5c7-4540-9dc5-1acb2f8de817",
+      "name": "Radius",
+      "alias": "环绕半径",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 978572490,
+      "defaultValue": 1.0
+    },
+    {
+      "guid": "95dacfe8-fed2-482e-a075-4e4d20044dad",
+      "name": "GenerateCD",
+      "alias": "怪物产生CD",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 287565811,
+      "defaultValue": 8.0
+    },
+    {
+      "guid": "73369ee2-cd12-43e0-9ec7-25a8150c291e",
+      "name": "RotateSpeed",
+      "alias": "旋转角速度（度数)",
+      "dataId": 639905038,
+      "defaultValue": 30
+    },
+    {
+      "guid": "55681971-43fc-46aa-9689-f6d83a75f611",
+      "name": "BottomCount",
+      "alias": "溜底数量",
+      "dataId": 455535662,
+      "defaultValue": 1
+    },
+    {
+      "guid": "9d438cd1-4fec-4f39-ade2-f9c94a379b1d",
+      "name": "BottomCD",
+      "alias": "溜底间隔CD",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 379286524,
+      "defaultValue": 4.0
+    },
+    {
+      "guid": "0adf25bc-fc70-468d-8282-6fcd282a6301",
+      "name": "BottomStartPosY",
+      "alias": "溜底起始Y坐标",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 354122196
+    },
+    {
+      "guid": "085bc590-7490-454f-9fe1-38fb2d2e6eb7",
+      "name": "GenGoldenRate",
+      "alias": "金色怪产生个数",
+      "dataId": 800459134
+    },
+    {
+      "guid": "b4810c1d-8696-4fbe-ab05-5e1ba9dd3f62",
+      "name": "RuneID",
+      "alias": "金色怪掉落符文ID",
+      "typeGuid": "___string___",
+      "dataId": 720270062
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "69dccb17-3132-4be8-bc4d-0387e2f8a36b",
+      "name": "In",
+      "exportId": 1071903534
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "0025607a-c7b8-4dd3-ada7-b4ca2c1db4a1",
+      "name": "Out",
+      "exportId": 92373640,
+      "dataId": 346856873
+    }
+  ],
+  "inParams": [],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    1042962317,
+    371349734,
+    556815705,
+    317254058,
+    1063763336,
+    712925900,
+    346856873,
+    303863896,
+    247347249,
+    287565811,
+    639905038,
+    379286524,
+    455535662,
+    916232932,
+    978572490,
+    354122196,
+    800459134,
+    720270062
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [],
+  "syncFields": [],
+  "description": "环绕Boss的怪物序列（专用）\n\n说明：\n\n产生环绕在Boss周边的怪物组，持续绕Boss转动，并且会根据CD不断补充。\n一定时间间隔选择配置数量的环绕怪物进行溜底。\n\n（目前专门用于太空侵略者模式第一个环绕怪物Boss）",
+  "bgColor": 4294917120,
+  "withUpdateLogic": true
+}

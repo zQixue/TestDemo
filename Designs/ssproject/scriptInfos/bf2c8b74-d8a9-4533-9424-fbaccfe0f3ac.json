@@ -1,0 +1,11 @@
+{
+  "guid": "bf2c8b74-d8a9-4533-9424-fbaccfe0f3ac",
+  "name": "TestRune",
+  "alias": "测试符文道具",
+  "exportId": 271156300,
+  "group": "道具",
+  "category": "level",
+  "tagSet": {
+    "tagGuids": []
+  }
+}

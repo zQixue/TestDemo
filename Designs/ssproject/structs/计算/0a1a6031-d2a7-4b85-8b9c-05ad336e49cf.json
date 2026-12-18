@@ -1,0 +1,74 @@
+{
+  "guid": "0a1a6031-d2a7-4b85-8b9c-05ad336e49cf",
+  "name": "UnionCalc",
+  "alias": "FP通用计算",
+  "exportId": 940161263,
+  "baseType": "",
+  "group": "计算",
+  "fields": [
+    {
+      "guid": "c9c7fa96-e706-4926-9340-2ce89d8fd259",
+      "name": "CalcType",
+      "alias": "计算类型",
+      "typeGuid": "6d335c8b-6697-4d77-8ec2-a6cde43080ed",
+      "dataId": 180634985
+    },
+    {
+      "guid": "e4e7fee4-5516-4d6e-a909-e7c9e4f0bf0e",
+      "name": "ParamA",
+      "alias": "参数A",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 354250095
+    },
+    {
+      "guid": "4860dc74-424f-4efe-b66b-c95a4bc65503",
+      "name": "ParamB",
+      "alias": "参数B",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 114673530
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "8825e739-f234-4386-a4cd-18116bf41fa1",
+      "name": "ParamA",
+      "alias": "参数A",
+      "exportId": 721653007,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "bindFieldGuid": "e4e7fee4-5516-4d6e-a909-e7c9e4f0bf0e",
+      "dataId": 721653007
+    },
+    {
+      "guid": "e62601c7-9828-4cd8-824e-3382fc3f76cc",
+      "name": "ParamB",
+      "alias": "参数B",
+      "exportId": 671706816,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "bindFieldGuid": "4860dc74-424f-4efe-b66b-c95a4bc65503",
+      "dataId": 671706816
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    354250095,
+    114673530,
+    721653007,
+    671706816,
+    180634985
+  ],
+  "outParams": [
+    {
+      "guid": "f9bd76d9-db04-4dd0-ab42-96fa51ea20c8",
+      "name": "Result",
+      "alias": "结果",
+      "exportId": 1069192312,
+      "paramType": "Union"
+    }
+  ],
+  "syncFields": [],
+  "description": "\n\n"
+}

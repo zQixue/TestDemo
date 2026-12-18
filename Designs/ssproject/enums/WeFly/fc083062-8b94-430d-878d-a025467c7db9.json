@@ -1,0 +1,59 @@
+{
+  "guid": "fc083062-8b94-430d-878d-a025467c7db9",
+  "name": "WeaponType",
+  "alias": "武器类型",
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "6790acf9-6f02-42fd-9edd-67e7ee489454",
+      "name": "Main",
+      "alias": "主武器",
+      "enumValue": 0
+    },
+    {
+      "guid": "ac03aa66-54a1-4727-91d6-97821575402c",
+      "name": "CounterAttack",
+      "alias": "反击武器",
+      "enumValue": 1
+    },
+    {
+      "guid": "bd8e6767-6809-4809-8656-72353d478792",
+      "name": "UltimateSkill",
+      "alias": "大招",
+      "enumValue": 2
+    },
+    {
+      "guid": "3e0c7e7e-f03d-45fc-a805-8577c8a7cf9c",
+      "name": "Buff",
+      "alias": "肉鸽武器",
+      "enumValue": 3
+    },
+    {
+      "guid": "6a668a1f-2798-459e-a293-006e38dbcc47",
+      "name": "Item",
+      "alias": "道具武器",
+      "enumValue": 4
+    },
+    {
+      "guid": "28660421-b802-42ad-ab45-b2d4e390d7de",
+      "name": "Support",
+      "alias": "支援技",
+      "enumValue": 5
+    },
+    {
+      "guid": "797f0ea6-29a7-4fe8-84c6-24cc8c1f1edc",
+      "name": "Passive",
+      "alias": "被动技能",
+      "enumValue": 6
+    },
+    {
+      "guid": "2b146e20-9a70-4521-ba03-fd7244f92103",
+      "name": "RandomSet",
+      "alias": "晶核套装武器",
+      "enumValue": 7
+    }
+  ],
+  "group": "WeFly"
+}

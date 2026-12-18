@@ -1,0 +1,67 @@
+{
+  "guid": "22ef2a6d-2e29-43df-aabf-bb4dc10946bc",
+  "name": "EntityType",
+  "alias": "实体类型",
+  "exportId": 173448800,
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "e26189f9-c3fb-4e79-9270-5c0144935bdc",
+      "name": "None",
+      "exportId": 0
+    },
+    {
+      "guid": "33c3c9a1-dd09-4ca0-8b19-bf3522787cb9",
+      "name": "Player",
+      "exportId": 1
+    },
+    {
+      "guid": "1d01ebb1-f25f-4f59-bb43-2c01fba4cbc3",
+      "name": "Monster",
+      "exportId": 2
+    },
+    {
+      "guid": "7ed70448-9d39-4a0b-b6a2-b79d38b42e86",
+      "name": "Bullet",
+      "exportId": 3
+    },
+    {
+      "guid": "a3e6561b-a66b-4a73-b615-97172e78767b",
+      "name": "Weapon",
+      "exportId": 4
+    },
+    {
+      "guid": "3721d550-769c-4b5e-ac12-260d35fb8057",
+      "name": "Rune",
+      "exportId": 5
+    },
+    {
+      "guid": "672e103f-187e-40cc-b787-1bc4a66d97fe",
+      "name": "Trap",
+      "exportId": 6
+    },
+    {
+      "guid": "ee7b0b0b-17ff-4d02-9148-becfb3359ca0",
+      "name": "Effect",
+      "exportId": 7
+    },
+    {
+      "guid": "657c14a8-c171-42f1-9d8f-5975f3a41245",
+      "name": "DropItem",
+      "exportId": 8
+    },
+    {
+      "guid": "a1233b2b-fb0d-40b7-83e3-4dd469cee804",
+      "name": "Wingman",
+      "exportId": 9
+    },
+    {
+      "guid": "e9c6cd47-6eb7-458e-b106-35859f8df810",
+      "name": "Pet",
+      "exportId": 10
+    }
+  ],
+  "group": "WeFly"
+}

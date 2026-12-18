@@ -1,0 +1,1506 @@
+{
+  "guid": "abb28d92-7dd1-42f8-9560-3709b249b4cd",
+  "name": "DraculaPassiveWeaponMonster",
+  "alias": "德古拉夜之眷属",
+  "exportId": 858216538,
+  "nodes": [
+    {
+      "guid": "03ec5b82-a4c1-42b2-b5f1-c16ee4ae6c4d",
+      "exportId": 18,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51840.0,
+      "y": 28960.0,
+      "fieldValues": {
+        "46120ba1-4180-4a9a-b79a-70415babba33": {
+          "name": "a",
+          "value": 0
+        },
+        "63581baf-ceaf-4771-a925-b2d05c0f7909": {
+          "name": "b",
+          "value": 1
+        }
+      },
+      "fieldForceShow": {
+        "63581baf-ceaf-4771-a925-b2d05c0f7909": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "a8d749f1-a3eb-4fcd-9a7c-3e2dcfa37574"
+    },
+    {
+      "guid": "05b00772-45fd-4cd5-9b21-f77f09e077ec",
+      "exportId": 25,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52030.0,
+      "y": 28408.0,
+      "fieldValues": {
+        "c9c7fa96-e706-4926-9340-2ce89d8fd259": {
+          "name": "计算类型",
+          "value": "10fe7450-3fc6-4bd8-a61f-9d694368a6ef"
+        },
+        "e4e7fee4-5516-4d6e-a909-e7c9e4f0bf0e": {
+          "name": "参数A",
+          "value": 300.0
+        },
+        "4860dc74-424f-4efe-b66b-c95a4bc65503": {
+          "name": "参数B",
+          "value": 0.0
+        }
+      },
+      "fieldForceShow": {
+        "e4e7fee4-5516-4d6e-a909-e7c9e4f0bf0e": true,
+        "c9c7fa96-e706-4926-9340-2ce89d8fd259": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "0a1a6031-d2a7-4b85-8b9c-05ad336e49cf"
+    },
+    {
+      "guid": "0bf3e325-5972-42fa-b2cd-81939dc5bcbf",
+      "exportId": 28,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51820.0,
+      "y": 28624.0,
+      "fieldValues": {},
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "623d6292-f650-4db4-8ac3-fa923fcfecfe"
+    },
+    {
+      "guid": "0cba71e3-3d93-4d42-a691-9a552eac586c",
+      "exportId": 27,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51400.0,
+      "y": 28920.0,
+      "fieldValues": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": {
+          "name": "变量名",
+          "value": "随从持续时间"
+        },
+        "63ee64c9-12ee-4619-b863-e83b0bfa2ba9": {
+          "name": "变量Id",
+          "value": 5020
+        },
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": {
+          "name": "值",
+          "value": 600
+        },
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": {
+          "name": "默认值",
+          "value": 600
+        },
+        "a8493dc1-79a7-4a18-af4e-9d0af8b14588": {
+          "name": "变量组",
+          "value": ""
+        },
+        "cf8f4460-b426-40f3-b77e-b08ceba3aaf2": {
+          "name": "全局",
+          "value": false
+        }
+      },
+      "fieldForceShow": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": true,
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": true,
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "2ef906d1-7fae-4992-b7a8-aad071b1e617"
+    },
+    {
+      "guid": "24b65f63-1e67-4f9e-a667-403e6b3a2a74",
+      "exportId": 15,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51840.0,
+      "y": 28800.0,
+      "fieldValues": {
+        "4b4f61f0-52fc-499d-b647-6c9a2b5989b0": {
+          "name": "a",
+          "value": 0
+        },
+        "17e1f56c-bd2f-497a-bd56-c0009424f07b": {
+          "name": "b",
+          "value": 1
+        }
+      },
+      "fieldForceShow": {
+        "17e1f56c-bd2f-497a-bd56-c0009424f07b": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "4f5a04e7-62a6-4e2e-b782-fdfbd836a0da"
+    },
+    {
+      "guid": "2a91efed-dc3f-401c-b679-a6d6238f502e",
+      "exportId": 3,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51820.0,
+      "y": 29120.0,
+      "fieldValues": {
+        "3b95a02b-7b92-4a8f-96c6-ff42fe0eb7dc": {
+          "name": "弹幕名字",
+          "value": "DraculaMonster1"
+        },
+        "878a2f4b-af92-4ce1-b49a-d3628c1d0149": {
+          "name": "发射次数",
+          "value": 1
+        },
+        "3a8e217a-57d7-42b8-a333-d16c46333937": {
+          "name": "触发Attack动作次数",
+          "value": 1
+        },
+        "da673dcc-7a5b-429a-ba13-1386db5258dc": {
+          "name": "是否不播放Attack动画",
+          "value": true
+        },
+        "c890208d-6e48-46cf-94e8-da88ff609292": {
+          "name": "发射间隔(毫秒)",
+          "value": 0
+        },
+        "c77f3a94-8f36-4f11-8f4e-a6ffb74cfd96": {
+          "name": "发射粉弹",
+          "value": false
+        },
+        "08766388-4c16-4aff-a2b0-c260887fdf81": {
+          "name": "发射点旋转角度",
+          "value": 0.0
+        },
+        "b8c04dc7-ccc8-4d2d-a1e5-a44beec430c9": {
+          "name": "发射点旋转立即生效",
+          "value": false
+        },
+        "4150a6a7-8d78-4da6-a6a8-652fbe4d52ab": {
+          "name": "子弹发射距离",
+          "value": 0.0
+        },
+        "73c12907-9b2e-4eb9-86e7-33d8ad6eb47c": {
+          "name": "是否激光攻击",
+          "value": false
+        },
+        "8db19ccc-7489-4c88-aaca-49fcb05d3c08": {
+          "name": "额外伤害系数（万分比）",
+          "value": 0
+        },
+        "a4e720c1-07f8-4bc0-b910-be998333b1c4": {
+          "name": "子弹追踪类型",
+          "value": "089b3261-94d6-4835-bdaf-4e49b9652a3f"
+        },
+        "08dd2898-23a1-4fcd-a258-902571ead3fc": {
+          "name": "是否出生禁用碰撞",
+          "value": false
+        }
+      },
+      "fieldForceShow": {
+        "3b95a02b-7b92-4a8f-96c6-ff42fe0eb7dc": true,
+        "da673dcc-7a5b-429a-ba13-1386db5258dc": false,
+        "878a2f4b-af92-4ce1-b49a-d3628c1d0149": false,
+        "73c12907-9b2e-4eb9-86e7-33d8ad6eb47c": false,
+        "8db19ccc-7489-4c88-aaca-49fcb05d3c08": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "d9d07af4-1a1c-49a1-8d27-4ee01128d178"
+    },
+    {
+      "guid": "2e287a00-567b-4257-a690-7732d08d2320",
+      "exportId": 13,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51400.0,
+      "y": 28376.0,
+      "fieldValues": {
+        "0b006295-7ffe-4900-96a4-6dae6806ff21": {
+          "name": "BuffId",
+          "value": 71
+        },
+        "65d9f8e4-5978-42a6-a87c-1a503859f6c6": {
+          "name": "实体类型",
+          "value": "33c3c9a1-dd09-4ca0-8b19-bf3522787cb9"
+        },
+        "03b08d33-8225-4b54-b493-147550ba6b56": {
+          "name": "释放者类型",
+          "value": "33c3c9a1-dd09-4ca0-8b19-bf3522787cb9"
+        },
+        "46a40c69-7a0d-456d-b42a-3d6e8629de3b": {
+          "name": "增加的层数",
+          "value": 1
+        },
+        "602ce731-bbd9-44b6-c146-7a5686ced685": {
+          "name": "定向扣除来源僚机",
+          "value": false
+        }
+      },
+      "fieldForceShow": {
+        "0b006295-7ffe-4900-96a4-6dae6806ff21": true,
+        "65d9f8e4-5978-42a6-a87c-1a503859f6c6": true,
+        "03b08d33-8225-4b54-b493-147550ba6b56": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "d5492ffb-4f05-456e-a16b-f5b33fc36c0c"
+    },
+    {
+      "guid": "348e9eba-bc18-4313-b56a-03e479d2baae",
+      "exportId": 14,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51610.0,
+      "y": 28288.0,
+      "fieldValues": {},
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "53770f68-0dd8-4d24-9dba-68f06997c332"
+    },
+    {
+      "guid": "3530cc5d-4f7a-4229-9003-40a3a6eb82e5",
+      "exportId": 33,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51820.0,
+      "y": 28152.0,
+      "fieldValues": {
+        "39bbe05e-183e-4aae-abcf-667c43487ffa": {
+          "name": "事件",
+          "value": "Play_sfx_CH28_passive_defend__CH28"
+        },
+        "c5cd453e-18a7-464b-a948-e554ab9c4e11": {
+          "name": "脚本销毁是否停止音效",
+          "value": false
+        },
+        "9e68c517-bc0e-4295-b69b-8a91acb1d2ec": {
+          "name": "脚本销毁停止音效事件名(如果有则填)",
+          "value": ""
+        }
+      },
+      "fieldForceShow": {
+        "39bbe05e-183e-4aae-abcf-667c43487ffa": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "5bc499dc-bc96-4d3e-ae32-3431f3d14f37"
+    },
+    {
+      "guid": "38888c1e-dd85-4fc8-ac28-944051cd5ee6",
+      "exportId": 78,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51400.0,
+      "y": 28728.0,
+      "fieldValues": {},
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "93e4d5ad-185c-4fea-8971-7d54cfc4be24"
+    },
+    {
+      "guid": "38d8a487-0c8b-4ff4-91f0-fc54513c60ff",
+      "exportId": 45,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51400.0,
+      "y": 27944.0,
+      "fieldValues": {
+        "534b4658-4f17-48d7-a1b8-9deb7c5017aa": {
+          "name": "特效ID",
+          "value": 1751
+        },
+        "e1f399ab-59c1-44a7-ad7c-a359af716825": {
+          "name": "偏移X(/1000)",
+          "value": 0
+        },
+        "29e5f068-8758-46eb-add6-47fd32e6791f": {
+          "name": "偏移Y(/1000)",
+          "value": 0
+        },
+        "99d4e961-c2c3-4725-97de-c5f2b25cc319": {
+          "name": "是否挂在Entity上",
+          "value": true
+        },
+        "25b1042c-7238-4952-b894-1eaf1ed8f372": {
+          "name": "旋转角度(/100)",
+          "value": 0
+        },
+        "19137ebe-2cce-4962-abb4-24f94511c985": {
+          "name": "是否镜像",
+          "value": false
+        },
+        "997269ac-2fef-4dd6-8bb2-2a6387f9ad02": {
+          "name": "动画名称",
+          "value": ""
+        },
+        "4f6d6c22-375e-4639-8e2c-e62cbac513a0": {
+          "name": "挂载的实体类型（默认None取八爪鱼对应的实体类型）",
+          "value": "33c3c9a1-dd09-4ca0-8b19-bf3522787cb9"
+        },
+        "122d2ab8-838d-4541-b748-1a0e2a4ca1df": {
+          "name": "跟实体(Entity)相同朝向",
+          "value": false
+        },
+        "e48ef67d-cdbd-4437-b4d0-14343f95dd4d": {
+          "name": "脚本销毁是否暂停特效",
+          "value": false
+        },
+        "cd1e5ad0-2278-48f9-87de-52b1eb8fed46": {
+          "name": "朝向怪物的移动方向",
+          "value": false
+        },
+        "9bad3df6-a3c0-4ac6-8a3d-d8ef18e47538": {
+          "name": "是否可以被停止节点影响",
+          "value": false
+        },
+        "4e2a5605-a1a9-454b-9c3c-ccdf80dd660a": {
+          "name": "同实体同特效去重（还在播放时不重复播，跳过时仍触发Out）",
+          "value": false
+        },
+        "06458f60-de87-4ec0-bfc4-fd06759a4c29": {
+          "name": "当前旋转角度",
+          "value": 0.0
+        }
+      },
+      "fieldForceShow": {
+        "534b4658-4f17-48d7-a1b8-9deb7c5017aa": true,
+        "99d4e961-c2c3-4725-97de-c5f2b25cc319": true,
+        "122d2ab8-838d-4541-b748-1a0e2a4ca1df": false,
+        "4e2a5605-a1a9-454b-9c3c-ccdf80dd660a": false
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "d41cd936-226d-4bc0-a3bf-c5f0580f866a"
+    },
+    {
+      "guid": "3ae33066-4f0c-4464-be1b-4a4fc8e0f133",
+      "exportId": 9,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51610.0,
+      "y": 29240.0,
+      "fieldValues": {
+        "05e3d7b8-b27e-4bea-8d3a-a990d4f61009": {
+          "name": "动画名;idle动画名",
+          "value": "idle"
+        },
+        "f63bb291-2463-4e49-970e-a56a3bfe68c3": {
+          "name": "结束切换为Idle",
+          "value": false
+        },
+        "152df36e-d676-4b21-a630-1380752ee486": {
+          "name": "是否循环",
+          "value": true
+        }
+      },
+      "fieldForceShow": {
+        "05e3d7b8-b27e-4bea-8d3a-a990d4f61009": true,
+        "f63bb291-2463-4e49-970e-a56a3bfe68c3": false,
+        "152df36e-d676-4b21-a630-1380752ee486": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "efe04b70-457b-4250-b5d2-58012acb1f87"
+    },
+    {
+      "guid": "4534c44d-9940-470f-9905-76a4e5bd8e45",
+      "exportId": 1,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51420.0,
+      "y": 28800.0,
+      "fieldValues": {
+        "2e64c102-01b2-49ce-8f85-c805ffb73fc3": {
+          "name": "等待时长(S)",
+          "value": 0.533
+        }
+      },
+      "fieldForceShow": {
+        "2e64c102-01b2-49ce-8f85-c805ffb73fc3": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "9b7f87d3-4b3d-4c01-b72a-2762976f6ae2"
+    },
+    {
+      "guid": "5589ff41-10c4-4897-82c5-2095a4cfdf46",
+      "exportId": 24,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51610.0,
+      "y": 28568.0,
+      "fieldValues": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": {
+          "name": "变量名",
+          "value": "随从持续时间"
+        },
+        "63ee64c9-12ee-4619-b863-e83b0bfa2ba9": {
+          "name": "变量Id",
+          "value": 5020
+        },
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": {
+          "name": "值",
+          "value": 0
+        },
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": {
+          "name": "默认值",
+          "value": 0
+        },
+        "a8493dc1-79a7-4a18-af4e-9d0af8b14588": {
+          "name": "变量组",
+          "value": ""
+        },
+        "cf8f4460-b426-40f3-b77e-b08ceba3aaf2": {
+          "name": "全局",
+          "value": false
+        }
+      },
+      "fieldForceShow": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": true,
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": false,
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": false
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "2ef906d1-7fae-4992-b7a8-aad071b1e617"
+    },
+    {
+      "guid": "725008be-b704-47aa-9e69-d4cea5c1fdf3",
+      "exportId": 22,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52030.0,
+      "y": 28960.0,
+      "fieldValues": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": {
+          "name": "变量名",
+          "value": "随从持续时间"
+        },
+        "63ee64c9-12ee-4619-b863-e83b0bfa2ba9": {
+          "name": "变量Id",
+          "value": 5020
+        },
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": {
+          "name": "值",
+          "value": 0
+        },
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": {
+          "name": "默认值",
+          "value": 0
+        },
+        "a8493dc1-79a7-4a18-af4e-9d0af8b14588": {
+          "name": "变量组",
+          "value": ""
+        },
+        "cf8f4460-b426-40f3-b77e-b08ceba3aaf2": {
+          "name": "全局",
+          "value": false
+        }
+      },
+      "fieldForceShow": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": true,
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": false,
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": false
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "2ef906d1-7fae-4992-b7a8-aad071b1e617"
+    },
+    {
+      "guid": "7560e220-a3a1-4707-bf2f-6a06ee314684",
+      "exportId": 19,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51610.0,
+      "y": 28960.0,
+      "fieldValues": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": {
+          "name": "变量名",
+          "value": "随从持续时间"
+        },
+        "63ee64c9-12ee-4619-b863-e83b0bfa2ba9": {
+          "name": "变量Id",
+          "value": 5020
+        },
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": {
+          "name": "值",
+          "value": 0
+        },
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": {
+          "name": "默认值",
+          "value": 0
+        },
+        "a8493dc1-79a7-4a18-af4e-9d0af8b14588": {
+          "name": "变量组",
+          "value": ""
+        },
+        "cf8f4460-b426-40f3-b77e-b08ceba3aaf2": {
+          "name": "全局",
+          "value": false
+        }
+      },
+      "fieldForceShow": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": true,
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": false,
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": false
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "2ef906d1-7fae-4992-b7a8-aad071b1e617"
+    },
+    {
+      "guid": "75f93f19-5ae5-43c6-8334-dc1ed45b964e",
+      "exportId": 23,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52240.0,
+      "y": 28568.0,
+      "fieldValues": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": {
+          "name": "变量名",
+          "value": "随从持续时间"
+        },
+        "63ee64c9-12ee-4619-b863-e83b0bfa2ba9": {
+          "name": "变量Id",
+          "value": 5020
+        },
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": {
+          "name": "值",
+          "value": 0
+        },
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": {
+          "name": "默认值",
+          "value": 0
+        },
+        "a8493dc1-79a7-4a18-af4e-9d0af8b14588": {
+          "name": "变量组",
+          "value": ""
+        },
+        "cf8f4460-b426-40f3-b77e-b08ceba3aaf2": {
+          "name": "全局",
+          "value": false
+        }
+      },
+      "fieldForceShow": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": true,
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": false,
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": false
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "2ef906d1-7fae-4992-b7a8-aad071b1e617"
+    },
+    {
+      "guid": "82c22c08-0034-46be-a110-4b4fcd99e6db",
+      "exportId": 2,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51400.0,
+      "y": 28568.0,
+      "fieldValues": {},
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "fd2fb279-1a3c-41d1-97d8-8404eae48268"
+    },
+    {
+      "guid": "9bce899d-bc10-42ff-8eac-3a48e3f0e263",
+      "exportId": 12,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 50830.0,
+      "y": 28768.0,
+      "fieldValues": {
+        "05e3d7b8-b27e-4bea-8d3a-a990d4f61009": {
+          "name": "动画名;idle动画名",
+          "value": "prepare"
+        },
+        "f63bb291-2463-4e49-970e-a56a3bfe68c3": {
+          "name": "结束切换为Idle",
+          "value": true
+        },
+        "152df36e-d676-4b21-a630-1380752ee486": {
+          "name": "是否循环",
+          "value": false
+        }
+      },
+      "fieldForceShow": {
+        "05e3d7b8-b27e-4bea-8d3a-a990d4f61009": true,
+        "f63bb291-2463-4e49-970e-a56a3bfe68c3": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "efe04b70-457b-4250-b5d2-58012acb1f87"
+    },
+    {
+      "guid": "a84c5963-6b07-46b9-8e72-c5ee2de68faa",
+      "exportId": 10,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51630.0,
+      "y": 29120.0,
+      "fieldValues": {
+        "c5c58b5d-6120-4625-9df7-3f07c1166559": {
+          "name": "目标帧数",
+          "value": 8
+        }
+      },
+      "fieldForceShow": {
+        "c5c58b5d-6120-4625-9df7-3f07c1166559": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "19651117-96fd-4714-abf5-aa32d15414cf"
+    },
+    {
+      "guid": "b53a5b37-d803-4de1-b24c-be2d95346d5f",
+      "exportId": 21,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52050.0,
+      "y": 28680.0,
+      "fieldValues": {
+        "c5c58b5d-6120-4625-9df7-3f07c1166559": {
+          "name": "目标帧数",
+          "value": 1
+        }
+      },
+      "fieldForceShow": {
+        "c5c58b5d-6120-4625-9df7-3f07c1166559": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "19651117-96fd-4714-abf5-aa32d15414cf"
+    },
+    {
+      "guid": "b62c41cb-c031-46f1-99a5-55786d542980",
+      "exportId": 6,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52260.0,
+      "y": 28800.0,
+      "fieldValues": {},
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "f4e407d8-ec43-4eae-9b3a-68445e7ae794"
+    },
+    {
+      "guid": "b95d2660-9c2b-4b3b-af83-0d55882a6c5e",
+      "exportId": 32,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51190.0,
+      "y": 28872.0,
+      "fieldValues": {
+        "39bbe05e-183e-4aae-abcf-667c43487ffa": {
+          "name": "事件",
+          "value": "Play_sfx_CH28_passive_appear__CH28"
+        },
+        "c5cd453e-18a7-464b-a948-e554ab9c4e11": {
+          "name": "脚本销毁是否停止音效",
+          "value": false
+        },
+        "9e68c517-bc0e-4295-b69b-8a91acb1d2ec": {
+          "name": "脚本销毁停止音效事件名(如果有则填)",
+          "value": ""
+        }
+      },
+      "fieldForceShow": {
+        "39bbe05e-183e-4aae-abcf-667c43487ffa": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "5bc499dc-bc96-4d3e-ae32-3431f3d14f37"
+    },
+    {
+      "guid": "bb704aa1-3f16-4b85-90f9-5892db64cb47",
+      "exportId": 31,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51400.0,
+      "y": 28232.0,
+      "fieldValues": {
+        "404bd086-ba91-438a-b07c-460c226b4878": {
+          "name": "加血万分比",
+          "value": 500
+        },
+        "62d1d633-f5ce-4992-abcb-69d3b658007d": {
+          "name": "加血固定值",
+          "value": 0.0
+        },
+        "65ee9de3-8245-4469-37a8-3aa0c5f7d08d": {
+          "name": "僚机使用节点加血配置",
+          "value": true
+        }
+      },
+      "fieldForceShow": {
+        "404bd086-ba91-438a-b07c-460c226b4878": true,
+        "65ee9de3-8245-4469-37a8-3aa0c5f7d08d": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "cd02138b-d6a0-4761-95df-393f94ac4f24"
+    },
+    {
+      "guid": "bdd6b0d2-a830-47b9-b445-1dce364876c7",
+      "exportId": 20,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52050.0,
+      "y": 28568.0,
+      "fieldValues": {
+        "46120ba1-4180-4a9a-b79a-70415babba33": {
+          "name": "a",
+          "value": 0
+        },
+        "63581baf-ceaf-4771-a925-b2d05c0f7909": {
+          "name": "b",
+          "value": -12
+        }
+      },
+      "fieldForceShow": {
+        "63581baf-ceaf-4771-a925-b2d05c0f7909": false
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "a8d749f1-a3eb-4fcd-9a7c-3e2dcfa37574"
+    },
+    {
+      "guid": "c1ee85cd-3d98-4dec-b7b2-d2940196c909",
+      "exportId": 16,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52060.0,
+      "y": 28800.0,
+      "fieldValues": {},
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "fd4a7f3e-d3a7-4c7c-aca6-d3053f461742"
+    },
+    {
+      "guid": "c8940231-4fc1-42d6-8a44-70da3dc3e2a6",
+      "exportId": 77,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51400.0,
+      "y": 28656.0,
+      "fieldValues": {},
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "97e05288-a252-46f3-bf15-12a923f6f01a"
+    },
+    {
+      "guid": "cbdeec4b-579d-4b37-8172-e72a6684a648",
+      "exportId": 38,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 50870.0,
+      "y": 28584.0,
+      "fieldValues": {
+        "39bbe05e-183e-4aae-abcf-667c43487ffa": {
+          "name": "播放事件",
+          "value": "Play_sfx_CH27_bigboom_skill_loop__CH27"
+        },
+        "c5cd453e-18a7-464b-a948-e554ab9c4e11": {
+          "name": "脚本销毁是否停止音效",
+          "value": true
+        },
+        "9e68c517-bc0e-4295-b69b-8a91acb1d2ec": {
+          "name": "脚本销毁停止音效事件名(如果有则填)",
+          "value": ""
+        }
+      },
+      "fieldForceShow": {
+        "39bbe05e-183e-4aae-abcf-667c43487ffa": true,
+        "c5cd453e-18a7-464b-a948-e554ab9c4e11": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "5bc499dc-bc96-4d3e-ae32-3431f3d14f37"
+    },
+    {
+      "guid": "cec69daf-eb59-469a-9c4e-f88d8cb67f5f",
+      "exportId": 17,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51610.0,
+      "y": 28800.0,
+      "fieldValues": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": {
+          "name": "变量名",
+          "value": "随从持续时间"
+        },
+        "63ee64c9-12ee-4619-b863-e83b0bfa2ba9": {
+          "name": "变量Id",
+          "value": 5020
+        },
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": {
+          "name": "值",
+          "value": 0
+        },
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": {
+          "name": "默认值",
+          "value": 0
+        },
+        "a8493dc1-79a7-4a18-af4e-9d0af8b14588": {
+          "name": "变量组",
+          "value": ""
+        },
+        "cf8f4460-b426-40f3-b77e-b08ceba3aaf2": {
+          "name": "全局",
+          "value": false
+        }
+      },
+      "fieldForceShow": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": true,
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": false,
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": false
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "2ef906d1-7fae-4992-b7a8-aad071b1e617"
+    },
+    {
+      "guid": "d6508876-a735-4d3f-abf5-44f8871e6cc8",
+      "exportId": 48,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51190.0,
+      "y": 27976.0,
+      "fieldValues": {
+        "ebd6f16b-3128-48d9-b550-d00120ee8e38": {
+          "name": "当前玩家",
+          "value": true
+        },
+        "359dbb69-7414-4e45-a3a5-6b39644b541c": {
+          "name": "P1玩家",
+          "value": false
+        },
+        "3b657251-f202-4ccc-bd24-9af7f542b209": {
+          "name": "P2玩家",
+          "value": false
+        }
+      },
+      "fieldForceShow": {
+        "ebd6f16b-3128-48d9-b550-d00120ee8e38": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "ae689a8d-2576-445a-bd5b-fd463bec92c8"
+    },
+    {
+      "guid": "d8998098-92a8-4424-8348-93b2018d0f1c",
+      "exportId": 8,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51200.0,
+      "y": 28800.0,
+      "fieldValues": {
+        "e142c266-351a-4e7a-a2aa-d6ada8946fa1": {
+          "name": "按ID排序",
+          "value": false
+        }
+      },
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "26df0a68-ce9a-4250-a7de-fb4cd9856330"
+    },
+    {
+      "guid": "d89bb9ec-2fd2-4508-93e9-9633132bbb43",
+      "exportId": 26,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51820.0,
+      "y": 28464.0,
+      "fieldValues": {
+        "7a1e551e-8b7d-4c5f-9219-9b58e505d833": {
+          "name": "千分比",
+          "value": false
+        },
+        "adb46609-b6dd-44e8-8ce2-a8ae9fec7e88": {
+          "name": "百分比",
+          "value": false
+        },
+        "21b32aa2-57ed-461a-9e2d-e3dfbca53155": {
+          "name": "万分比",
+          "value": false
+        }
+      },
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "3e4dcb16-5466-4d6b-a8c6-5df92ea8a956"
+    },
+    {
+      "guid": "d95f9c9c-0fc2-460f-8c5a-852f7c5cc162",
+      "exportId": 7,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52660.0,
+      "y": 28800.0,
+      "fieldValues": {
+        "f9c6d03a-031d-4390-9b45-1d960ee347f3": {
+          "name": "立马暂停八爪鱼脚本",
+          "value": false
+        }
+      },
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "e0a4f6a1-d578-4568-a734-930f4e406a8c"
+    },
+    {
+      "guid": "e54e1c7b-1f7a-4112-b69e-f10f7be74315",
+      "exportId": 4,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52450.0,
+      "y": 28696.0,
+      "fieldValues": {
+        "05e3d7b8-b27e-4bea-8d3a-a990d4f61009": {
+          "name": "动画名;idle动画名",
+          "value": "end"
+        },
+        "f63bb291-2463-4e49-970e-a56a3bfe68c3": {
+          "name": "结束切换为Idle",
+          "value": false
+        },
+        "152df36e-d676-4b21-a630-1380752ee486": {
+          "name": "是否循环",
+          "value": false
+        }
+      },
+      "fieldForceShow": {
+        "05e3d7b8-b27e-4bea-8d3a-a990d4f61009": true,
+        "f63bb291-2463-4e49-970e-a56a3bfe68c3": false
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "efe04b70-457b-4250-b5d2-58012acb1f87"
+    },
+    {
+      "guid": "eaed9548-bb41-4714-8507-17c165183f33",
+      "exportId": 5,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52470.0,
+      "y": 28800.0,
+      "fieldValues": {
+        "2e64c102-01b2-49ce-8f85-c805ffb73fc3": {
+          "name": "等待时长(S)",
+          "value": 0.5
+        }
+      },
+      "fieldForceShow": {
+        "2e64c102-01b2-49ce-8f85-c805ffb73fc3": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "9b7f87d3-4b3d-4c01-b72a-2762976f6ae2"
+    },
+    {
+      "guid": "f27707e7-5607-42e5-943a-53d43aac6d2f",
+      "exportId": 30,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51610.0,
+      "y": 28360.0,
+      "fieldValues": {
+        "ebd6f16b-3128-48d9-b550-d00120ee8e38": {
+          "name": "当前玩家",
+          "value": true
+        },
+        "359dbb69-7414-4e45-a3a5-6b39644b541c": {
+          "name": "P1玩家",
+          "value": false
+        },
+        "3b657251-f202-4ccc-bd24-9af7f542b209": {
+          "name": "P2玩家",
+          "value": false
+        }
+      },
+      "fieldForceShow": {
+        "ebd6f16b-3128-48d9-b550-d00120ee8e38": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "ae689a8d-2576-445a-bd5b-fd463bec92c8"
+    },
+    {
+      "guid": "f28f2ba4-cd0e-4e5a-a622-2878df30ce85",
+      "exportId": 11,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51820.0,
+      "y": 28256.0,
+      "fieldValues": {
+        "5a10aa60-f69d-4336-71c4-29a7c9458e93": {
+          "name": "资源ID",
+          "value": 5324
+        },
+        "fcb687a2-321e-d607-9f64-5a0dea0268bd": {
+          "name": "初始长度(米)",
+          "value": 5.0
+        }
+      },
+      "fieldForceShow": {
+        "5a10aa60-f69d-4336-71c4-29a7c9458e93": true,
+        "fcb687a2-321e-d607-9f64-5a0dea0268bd": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "183bb3b2-f27f-e165-36ca-734e082da43c"
+    },
+    {
+      "guid": "ff2670b7-5c7a-448c-8fc7-d9374c9e3d18",
+      "exportId": 29,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51610.0,
+      "y": 28464.0,
+      "fieldValues": {
+        "1ed68825-fe03-e2cd-502c-d7287c8c13e6": {
+          "name": "僚机ID",
+          "value": 2800001
+        }
+      },
+      "fieldForceShow": {
+        "1ed68825-fe03-e2cd-502c-d7287c8c13e6": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "816f7677-d9b4-4b43-3aa2-133a9616f743"
+    }
+  ],
+  "portConnections": [
+    {
+      "guid": "38888c1e-dd85-4fc8-ac28-944051cd5ee6_85f9a2fd-1853-45b2-9b0d-e8d87ad4b03a_b62c41cb-c031-46f1-99a5-55786d542980_8eb5d507-0df3-4394-92e7-c53d5e617f94",
+      "exportId": 1067234037,
+      "outNodeGuid": "38888c1e-dd85-4fc8-ac28-944051cd5ee6",
+      "outPortGuid": "85f9a2fd-1853-45b2-9b0d-e8d87ad4b03a",
+      "inNodeGuid": "b62c41cb-c031-46f1-99a5-55786d542980",
+      "inPortGuid": "8eb5d507-0df3-4394-92e7-c53d5e617f94",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "4534c44d-9940-470f-9905-76a4e5bd8e45_bdf9e35e-c43d-4b49-810a-53dea9c97617_3ae33066-4f0c-4464-be1b-4a4fc8e0f133_ab59ee8e-2e90-4808-a8d2-338eabda6505",
+      "exportId": 6056437,
+      "outNodeGuid": "4534c44d-9940-470f-9905-76a4e5bd8e45",
+      "outPortGuid": "bdf9e35e-c43d-4b49-810a-53dea9c97617",
+      "inNodeGuid": "3ae33066-4f0c-4464-be1b-4a4fc8e0f133",
+      "inPortGuid": "ab59ee8e-2e90-4808-a8d2-338eabda6505",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "4534c44d-9940-470f-9905-76a4e5bd8e45_bdf9e35e-c43d-4b49-810a-53dea9c97617_a84c5963-6b07-46b9-8e72-c5ee2de68faa_e0258ddf-84e5-4dec-803e-393598264e54",
+      "exportId": 482176869,
+      "outNodeGuid": "4534c44d-9940-470f-9905-76a4e5bd8e45",
+      "outPortGuid": "bdf9e35e-c43d-4b49-810a-53dea9c97617",
+      "inNodeGuid": "a84c5963-6b07-46b9-8e72-c5ee2de68faa",
+      "inPortGuid": "e0258ddf-84e5-4dec-803e-393598264e54",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "4534c44d-9940-470f-9905-76a4e5bd8e45_bdf9e35e-c43d-4b49-810a-53dea9c97617_c1ee85cd-3d98-4dec-b7b2-d2940196c909_d4bdbab0-55cc-4752-8084-1ba2c2b3c5c1",
+      "exportId": 967768419,
+      "outNodeGuid": "4534c44d-9940-470f-9905-76a4e5bd8e45",
+      "outPortGuid": "bdf9e35e-c43d-4b49-810a-53dea9c97617",
+      "inNodeGuid": "c1ee85cd-3d98-4dec-b7b2-d2940196c909",
+      "inPortGuid": "d4bdbab0-55cc-4752-8084-1ba2c2b3c5c1",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "82c22c08-0034-46be-a110-4b4fcd99e6db_73831401-c771-4a24-b670-6aea7a4c938e_3530cc5d-4f7a-4229-9003-40a3a6eb82e5_fa30e5e8-acad-493e-a236-fe0606a09a6f",
+      "outNodeGuid": "82c22c08-0034-46be-a110-4b4fcd99e6db",
+      "outPortGuid": "73831401-c771-4a24-b670-6aea7a4c938e",
+      "inNodeGuid": "3530cc5d-4f7a-4229-9003-40a3a6eb82e5",
+      "inPortGuid": "fa30e5e8-acad-493e-a236-fe0606a09a6f",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "82c22c08-0034-46be-a110-4b4fcd99e6db_73831401-c771-4a24-b670-6aea7a4c938e_75f93f19-5ae5-43c6-8334-dc1ed45b964e_247f6fc9-e0c7-490c-8418-26f2caf56658",
+      "exportId": 179244892,
+      "outNodeGuid": "82c22c08-0034-46be-a110-4b4fcd99e6db",
+      "outPortGuid": "73831401-c771-4a24-b670-6aea7a4c938e",
+      "inNodeGuid": "75f93f19-5ae5-43c6-8334-dc1ed45b964e",
+      "inPortGuid": "247f6fc9-e0c7-490c-8418-26f2caf56658",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "82c22c08-0034-46be-a110-4b4fcd99e6db_73831401-c771-4a24-b670-6aea7a4c938e_f28f2ba4-cd0e-4e5a-a622-2878df30ce85_d16cee46-82f5-6d66-55e2-13f3b544b5a3",
+      "exportId": 101573216,
+      "outNodeGuid": "82c22c08-0034-46be-a110-4b4fcd99e6db",
+      "outPortGuid": "73831401-c771-4a24-b670-6aea7a4c938e",
+      "inNodeGuid": "f28f2ba4-cd0e-4e5a-a622-2878df30ce85",
+      "inPortGuid": "d16cee46-82f5-6d66-55e2-13f3b544b5a3",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "a84c5963-6b07-46b9-8e72-c5ee2de68faa_d6e53dc5-108c-481b-afd1-4122decaf116_2a91efed-dc3f-401c-b679-a6d6238f502e_d4727cd8-14a8-411f-a4d5-6e62e314983b",
+      "exportId": 844687268,
+      "outNodeGuid": "a84c5963-6b07-46b9-8e72-c5ee2de68faa",
+      "outPortGuid": "d6e53dc5-108c-481b-afd1-4122decaf116",
+      "inNodeGuid": "2a91efed-dc3f-401c-b679-a6d6238f502e",
+      "inPortGuid": "d4727cd8-14a8-411f-a4d5-6e62e314983b",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "a84c5963-6b07-46b9-8e72-c5ee2de68faa_d6e53dc5-108c-481b-afd1-4122decaf116_a84c5963-6b07-46b9-8e72-c5ee2de68faa_e0258ddf-84e5-4dec-803e-393598264e54",
+      "exportId": 881170146,
+      "outNodeGuid": "a84c5963-6b07-46b9-8e72-c5ee2de68faa",
+      "outPortGuid": "d6e53dc5-108c-481b-afd1-4122decaf116",
+      "inNodeGuid": "a84c5963-6b07-46b9-8e72-c5ee2de68faa",
+      "inPortGuid": "e0258ddf-84e5-4dec-803e-393598264e54",
+      "sopGuid": "",
+      "lineColor": 4278229452,
+      "offY": -48.0
+    },
+    {
+      "guid": "b53a5b37-d803-4de1-b24c-be2d95346d5f_d6e53dc5-108c-481b-afd1-4122decaf116_c1ee85cd-3d98-4dec-b7b2-d2940196c909_d4bdbab0-55cc-4752-8084-1ba2c2b3c5c1",
+      "exportId": 671223798,
+      "outNodeGuid": "b53a5b37-d803-4de1-b24c-be2d95346d5f",
+      "outPortGuid": "d6e53dc5-108c-481b-afd1-4122decaf116",
+      "inNodeGuid": "c1ee85cd-3d98-4dec-b7b2-d2940196c909",
+      "inPortGuid": "d4bdbab0-55cc-4752-8084-1ba2c2b3c5c1",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "b62c41cb-c031-46f1-99a5-55786d542980_c90a269b-0872-497c-84b8-74314a0ab5d7_e54e1c7b-1f7a-4112-b69e-f10f7be74315_ab59ee8e-2e90-4808-a8d2-338eabda6505",
+      "exportId": 486850467,
+      "outNodeGuid": "b62c41cb-c031-46f1-99a5-55786d542980",
+      "outPortGuid": "c90a269b-0872-497c-84b8-74314a0ab5d7",
+      "inNodeGuid": "e54e1c7b-1f7a-4112-b69e-f10f7be74315",
+      "inPortGuid": "ab59ee8e-2e90-4808-a8d2-338eabda6505",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "b62c41cb-c031-46f1-99a5-55786d542980_c90a269b-0872-497c-84b8-74314a0ab5d7_eaed9548-bb41-4714-8507-17c165183f33_489992b2-84c0-4b39-9261-8ea2ef7fcd77",
+      "exportId": 829698415,
+      "outNodeGuid": "b62c41cb-c031-46f1-99a5-55786d542980",
+      "outPortGuid": "c90a269b-0872-497c-84b8-74314a0ab5d7",
+      "inNodeGuid": "eaed9548-bb41-4714-8507-17c165183f33",
+      "inPortGuid": "489992b2-84c0-4b39-9261-8ea2ef7fcd77",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "c1ee85cd-3d98-4dec-b7b2-d2940196c909_ababf320-faab-4f2a-ba5b-d18665e764ac_725008be-b704-47aa-9e69-d4cea5c1fdf3_247f6fc9-e0c7-490c-8418-26f2caf56658",
+      "exportId": 747703280,
+      "outNodeGuid": "c1ee85cd-3d98-4dec-b7b2-d2940196c909",
+      "outPortGuid": "ababf320-faab-4f2a-ba5b-d18665e764ac",
+      "inNodeGuid": "725008be-b704-47aa-9e69-d4cea5c1fdf3",
+      "inPortGuid": "247f6fc9-e0c7-490c-8418-26f2caf56658",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "c1ee85cd-3d98-4dec-b7b2-d2940196c909_ababf320-faab-4f2a-ba5b-d18665e764ac_b53a5b37-d803-4de1-b24c-be2d95346d5f_e0258ddf-84e5-4dec-803e-393598264e54",
+      "exportId": 391046131,
+      "outNodeGuid": "c1ee85cd-3d98-4dec-b7b2-d2940196c909",
+      "outPortGuid": "ababf320-faab-4f2a-ba5b-d18665e764ac",
+      "inNodeGuid": "b53a5b37-d803-4de1-b24c-be2d95346d5f",
+      "inPortGuid": "e0258ddf-84e5-4dec-803e-393598264e54",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "c1ee85cd-3d98-4dec-b7b2-d2940196c909_efd960a2-d00b-4e30-be1a-0c1b249f1438_b62c41cb-c031-46f1-99a5-55786d542980_8eb5d507-0df3-4394-92e7-c53d5e617f94",
+      "exportId": 183925633,
+      "outNodeGuid": "c1ee85cd-3d98-4dec-b7b2-d2940196c909",
+      "outPortGuid": "efd960a2-d00b-4e30-be1a-0c1b249f1438",
+      "inNodeGuid": "b62c41cb-c031-46f1-99a5-55786d542980",
+      "inPortGuid": "8eb5d507-0df3-4394-92e7-c53d5e617f94",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "c8940231-4fc1-42d6-8a44-70da3dc3e2a6_26014710-8725-420c-8e77-5686e6f3bbe7_b62c41cb-c031-46f1-99a5-55786d542980_8eb5d507-0df3-4394-92e7-c53d5e617f94",
+      "exportId": 672580118,
+      "outNodeGuid": "c8940231-4fc1-42d6-8a44-70da3dc3e2a6",
+      "outPortGuid": "26014710-8725-420c-8e77-5686e6f3bbe7",
+      "inNodeGuid": "b62c41cb-c031-46f1-99a5-55786d542980",
+      "inPortGuid": "8eb5d507-0df3-4394-92e7-c53d5e617f94",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "d8998098-92a8-4424-8348-93b2018d0f1c_6b292114-a718-4293-a778-0e7f017e136e_0cba71e3-3d93-4d42-a691-9a552eac586c_247f6fc9-e0c7-490c-8418-26f2caf56658",
+      "exportId": 411821824,
+      "outNodeGuid": "d8998098-92a8-4424-8348-93b2018d0f1c",
+      "outPortGuid": "6b292114-a718-4293-a778-0e7f017e136e",
+      "inNodeGuid": "0cba71e3-3d93-4d42-a691-9a552eac586c",
+      "inPortGuid": "247f6fc9-e0c7-490c-8418-26f2caf56658",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "d8998098-92a8-4424-8348-93b2018d0f1c_6b292114-a718-4293-a778-0e7f017e136e_2e287a00-567b-4257-a690-7732d08d2320_aa7a0b47-67ca-4bf1-b866-deb57ec26a22",
+      "exportId": 872478107,
+      "outNodeGuid": "d8998098-92a8-4424-8348-93b2018d0f1c",
+      "outPortGuid": "6b292114-a718-4293-a778-0e7f017e136e",
+      "inNodeGuid": "2e287a00-567b-4257-a690-7732d08d2320",
+      "inPortGuid": "aa7a0b47-67ca-4bf1-b866-deb57ec26a22",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "d8998098-92a8-4424-8348-93b2018d0f1c_6b292114-a718-4293-a778-0e7f017e136e_38888c1e-dd85-4fc8-ac28-944051cd5ee6_f5ecf7b5-4d1b-41c9-bc3a-e76c5269af7a",
+      "exportId": 525452368,
+      "outNodeGuid": "d8998098-92a8-4424-8348-93b2018d0f1c",
+      "outPortGuid": "6b292114-a718-4293-a778-0e7f017e136e",
+      "inNodeGuid": "38888c1e-dd85-4fc8-ac28-944051cd5ee6",
+      "inPortGuid": "f5ecf7b5-4d1b-41c9-bc3a-e76c5269af7a",
+      "sopGuid": "637715df-16a1-40f2-ae56-b60d8b75c97c",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "d8998098-92a8-4424-8348-93b2018d0f1c_6b292114-a718-4293-a778-0e7f017e136e_38d8a487-0c8b-4ff4-91f0-fc54513c60ff_0e8e4c48-79b6-498c-b4b8-a77d86b5dfec",
+      "exportId": 541426877,
+      "outNodeGuid": "d8998098-92a8-4424-8348-93b2018d0f1c",
+      "outPortGuid": "6b292114-a718-4293-a778-0e7f017e136e",
+      "inNodeGuid": "38d8a487-0c8b-4ff4-91f0-fc54513c60ff",
+      "inPortGuid": "0e8e4c48-79b6-498c-b4b8-a77d86b5dfec",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "d8998098-92a8-4424-8348-93b2018d0f1c_6b292114-a718-4293-a778-0e7f017e136e_4534c44d-9940-470f-9905-76a4e5bd8e45_489992b2-84c0-4b39-9261-8ea2ef7fcd77",
+      "exportId": 857282500,
+      "outNodeGuid": "d8998098-92a8-4424-8348-93b2018d0f1c",
+      "outPortGuid": "6b292114-a718-4293-a778-0e7f017e136e",
+      "inNodeGuid": "4534c44d-9940-470f-9905-76a4e5bd8e45",
+      "inPortGuid": "489992b2-84c0-4b39-9261-8ea2ef7fcd77",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "d8998098-92a8-4424-8348-93b2018d0f1c_6b292114-a718-4293-a778-0e7f017e136e_82c22c08-0034-46be-a110-4b4fcd99e6db_45669932-183c-431d-8bf7-ffb19db0628b",
+      "exportId": 262737673,
+      "outNodeGuid": "d8998098-92a8-4424-8348-93b2018d0f1c",
+      "outPortGuid": "6b292114-a718-4293-a778-0e7f017e136e",
+      "inNodeGuid": "82c22c08-0034-46be-a110-4b4fcd99e6db",
+      "inPortGuid": "45669932-183c-431d-8bf7-ffb19db0628b",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "d8998098-92a8-4424-8348-93b2018d0f1c_6b292114-a718-4293-a778-0e7f017e136e_bb704aa1-3f16-4b85-90f9-5892db64cb47_b4295190-7440-4030-8d2c-fd2665b7967f",
+      "exportId": 188057037,
+      "outNodeGuid": "d8998098-92a8-4424-8348-93b2018d0f1c",
+      "outPortGuid": "6b292114-a718-4293-a778-0e7f017e136e",
+      "inNodeGuid": "bb704aa1-3f16-4b85-90f9-5892db64cb47",
+      "inPortGuid": "b4295190-7440-4030-8d2c-fd2665b7967f",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "d8998098-92a8-4424-8348-93b2018d0f1c_6b292114-a718-4293-a778-0e7f017e136e_c8940231-4fc1-42d6-8a44-70da3dc3e2a6_8c057c75-ff5d-4760-b66f-d59e0443277a",
+      "exportId": 700633420,
+      "outNodeGuid": "d8998098-92a8-4424-8348-93b2018d0f1c",
+      "outPortGuid": "6b292114-a718-4293-a778-0e7f017e136e",
+      "inNodeGuid": "c8940231-4fc1-42d6-8a44-70da3dc3e2a6",
+      "inPortGuid": "8c057c75-ff5d-4760-b66f-d59e0443277a",
+      "sopGuid": "637715df-16a1-40f2-ae56-b60d8b75c97c",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "eaed9548-bb41-4714-8507-17c165183f33_bdf9e35e-c43d-4b49-810a-53dea9c97617_d95f9c9c-0fc2-460f-8c5a-852f7c5cc162_50a5bccd-05de-45a5-9c41-49b3f6e07513",
+      "exportId": 405328270,
+      "outNodeGuid": "eaed9548-bb41-4714-8507-17c165183f33",
+      "outPortGuid": "bdf9e35e-c43d-4b49-810a-53dea9c97617",
+      "inNodeGuid": "d95f9c9c-0fc2-460f-8c5a-852f7c5cc162",
+      "inPortGuid": "50a5bccd-05de-45a5-9c41-49b3f6e07513",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    }
+  ],
+  "paramConnections": [
+    {
+      "guid": "03ec5b82-a4c1-42b2-b5f1-c16ee4ae6c4d_b0422c26-5d3a-4f9e-a1c4-414f74b4109a_725008be-b704-47aa-9e69-d4cea5c1fdf3_4a0ac007-83dd-47c0-b612-c11d9de5a4cf",
+      "exportId": 371871784,
+      "outNodeGuid": "03ec5b82-a4c1-42b2-b5f1-c16ee4ae6c4d",
+      "outParamGuid": "b0422c26-5d3a-4f9e-a1c4-414f74b4109a",
+      "inNodeGuid": "725008be-b704-47aa-9e69-d4cea5c1fdf3",
+      "inParamGuid": "4a0ac007-83dd-47c0-b612-c11d9de5a4cf",
+      "sopGuid": "",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "05b00772-45fd-4cd5-9b21-f77f09e077ec_f9bd76d9-db04-4dd0-ab42-96fa51ea20c8_0bf3e325-5972-42fa-b2cd-81939dc5bcbf_105863c1-d1e4-4ea8-be43-4f30d96f1e56",
+      "exportId": 350684047,
+      "outNodeGuid": "05b00772-45fd-4cd5-9b21-f77f09e077ec",
+      "outParamGuid": "f9bd76d9-db04-4dd0-ab42-96fa51ea20c8",
+      "inNodeGuid": "0bf3e325-5972-42fa-b2cd-81939dc5bcbf",
+      "inParamGuid": "105863c1-d1e4-4ea8-be43-4f30d96f1e56",
+      "sopGuid": "",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "0bf3e325-5972-42fa-b2cd-81939dc5bcbf_41e56e31-44e0-4f1a-af6e-410cfccaf859_bdd6b0d2-a830-47b9-b445-1dce364876c7_3993abb3-9015-4969-bd0e-dd87476a901e",
+      "exportId": 115155348,
+      "outNodeGuid": "0bf3e325-5972-42fa-b2cd-81939dc5bcbf",
+      "outParamGuid": "41e56e31-44e0-4f1a-af6e-410cfccaf859",
+      "inNodeGuid": "bdd6b0d2-a830-47b9-b445-1dce364876c7",
+      "inParamGuid": "3993abb3-9015-4969-bd0e-dd87476a901e",
+      "sopGuid": "",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "24b65f63-1e67-4f9e-a667-403e6b3a2a74_6e025c39-1124-4d42-8827-2051eebe4d36_c1ee85cd-3d98-4dec-b7b2-d2940196c909_1973b5cf-439d-45ef-a7aa-8958e4c02595",
+      "exportId": 210269270,
+      "outNodeGuid": "24b65f63-1e67-4f9e-a667-403e6b3a2a74",
+      "outParamGuid": "6e025c39-1124-4d42-8827-2051eebe4d36",
+      "inNodeGuid": "c1ee85cd-3d98-4dec-b7b2-d2940196c909",
+      "inParamGuid": "1973b5cf-439d-45ef-a7aa-8958e4c02595",
+      "sopGuid": "",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "348e9eba-bc18-4313-b56a-03e479d2baae_7cf29030-dd10-4bf8-8f55-5130c97fd99b_f28f2ba4-cd0e-4e5a-a622-2878df30ce85_870c894a-cd49-29fe-adeb-b7259377a9da",
+      "exportId": 190862975,
+      "outNodeGuid": "348e9eba-bc18-4313-b56a-03e479d2baae",
+      "outParamGuid": "7cf29030-dd10-4bf8-8f55-5130c97fd99b",
+      "inNodeGuid": "f28f2ba4-cd0e-4e5a-a622-2878df30ce85",
+      "inParamGuid": "870c894a-cd49-29fe-adeb-b7259377a9da",
+      "sopGuid": "",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "5589ff41-10c4-4897-82c5-2095a4cfdf46_7d64461d-4fa6-4896-9e4a-130e328f6bcf_bdd6b0d2-a830-47b9-b445-1dce364876c7_9b0b0a82-f519-4446-9c33-7879421d3e69",
+      "exportId": 481521092,
+      "outNodeGuid": "5589ff41-10c4-4897-82c5-2095a4cfdf46",
+      "outParamGuid": "7d64461d-4fa6-4896-9e4a-130e328f6bcf",
+      "inNodeGuid": "bdd6b0d2-a830-47b9-b445-1dce364876c7",
+      "inParamGuid": "9b0b0a82-f519-4446-9c33-7879421d3e69",
+      "sopGuid": "",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "7560e220-a3a1-4707-bf2f-6a06ee314684_7d64461d-4fa6-4896-9e4a-130e328f6bcf_03ec5b82-a4c1-42b2-b5f1-c16ee4ae6c4d_9b0b0a82-f519-4446-9c33-7879421d3e69",
+      "exportId": 768783822,
+      "outNodeGuid": "7560e220-a3a1-4707-bf2f-6a06ee314684",
+      "outParamGuid": "7d64461d-4fa6-4896-9e4a-130e328f6bcf",
+      "inNodeGuid": "03ec5b82-a4c1-42b2-b5f1-c16ee4ae6c4d",
+      "inParamGuid": "9b0b0a82-f519-4446-9c33-7879421d3e69",
+      "sopGuid": "",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "bdd6b0d2-a830-47b9-b445-1dce364876c7_b0422c26-5d3a-4f9e-a1c4-414f74b4109a_75f93f19-5ae5-43c6-8334-dc1ed45b964e_4a0ac007-83dd-47c0-b612-c11d9de5a4cf",
+      "exportId": 400561610,
+      "outNodeGuid": "bdd6b0d2-a830-47b9-b445-1dce364876c7",
+      "outParamGuid": "b0422c26-5d3a-4f9e-a1c4-414f74b4109a",
+      "inNodeGuid": "75f93f19-5ae5-43c6-8334-dc1ed45b964e",
+      "inParamGuid": "4a0ac007-83dd-47c0-b612-c11d9de5a4cf",
+      "sopGuid": "",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "cec69daf-eb59-469a-9c4e-f88d8cb67f5f_7d64461d-4fa6-4896-9e4a-130e328f6bcf_24b65f63-1e67-4f9e-a667-403e6b3a2a74_980c6a40-db76-46da-b105-b57e09bef140",
+      "exportId": 221885727,
+      "outNodeGuid": "cec69daf-eb59-469a-9c4e-f88d8cb67f5f",
+      "outParamGuid": "7d64461d-4fa6-4896-9e4a-130e328f6bcf",
+      "inNodeGuid": "24b65f63-1e67-4f9e-a667-403e6b3a2a74",
+      "inParamGuid": "980c6a40-db76-46da-b105-b57e09bef140",
+      "sopGuid": "",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "d6508876-a735-4d3f-abf5-44f8871e6cc8_41ec62e3-8940-4a6e-a92f-b8050137f837_38d8a487-0c8b-4ff4-91f0-fc54513c60ff_d5cabcd0-0eac-4fb6-9afc-29005158db43",
+      "exportId": 816420240,
+      "outNodeGuid": "d6508876-a735-4d3f-abf5-44f8871e6cc8",
+      "outParamGuid": "41ec62e3-8940-4a6e-a92f-b8050137f837",
+      "inNodeGuid": "38d8a487-0c8b-4ff4-91f0-fc54513c60ff",
+      "inParamGuid": "d5cabcd0-0eac-4fb6-9afc-29005158db43",
+      "sopGuid": "",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "d89bb9ec-2fd2-4508-93e9-9633132bbb43_7fe41157-002f-4562-9d72-1444c6436c0c_05b00772-45fd-4cd5-9b21-f77f09e077ec_e62601c7-9828-4cd8-824e-3382fc3f76cc",
+      "exportId": 1022202269,
+      "outNodeGuid": "d89bb9ec-2fd2-4508-93e9-9633132bbb43",
+      "outParamGuid": "7fe41157-002f-4562-9d72-1444c6436c0c",
+      "inNodeGuid": "05b00772-45fd-4cd5-9b21-f77f09e077ec",
+      "inParamGuid": "e62601c7-9828-4cd8-824e-3382fc3f76cc",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "f27707e7-5607-42e5-943a-53d43aac6d2f_41ec62e3-8940-4a6e-a92f-b8050137f837_f28f2ba4-cd0e-4e5a-a622-2878df30ce85_0e1f9c1a-2f60-4d81-9b3e-1a4d5f6a7b8c",
+      "exportId": 872304159,
+      "outNodeGuid": "f27707e7-5607-42e5-943a-53d43aac6d2f",
+      "outParamGuid": "41ec62e3-8940-4a6e-a92f-b8050137f837",
+      "inNodeGuid": "f28f2ba4-cd0e-4e5a-a622-2878df30ce85",
+      "inParamGuid": "0e1f9c1a-2f60-4d81-9b3e-1a4d5f6a7b8c",
+      "sopGuid": "",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "ff2670b7-5c7a-448c-8fc7-d9374c9e3d18_c4b6dd3c-7ecc-6aa7-5f10-cf391d7f5ebc_d89bb9ec-2fd2-4508-93e9-9633132bbb43_09276e67-6994-49f2-8b43-5836ddcdddc3",
+      "exportId": 736035188,
+      "outNodeGuid": "ff2670b7-5c7a-448c-8fc7-d9374c9e3d18",
+      "outParamGuid": "c4b6dd3c-7ecc-6aa7-5f10-cf391d7f5ebc",
+      "inNodeGuid": "d89bb9ec-2fd2-4508-93e9-9633132bbb43",
+      "inParamGuid": "09276e67-6994-49f2-8b43-5836ddcdddc3",
+      "lineColor": 4291624806
+    }
+  ],
+  "scriptFields": [],
+  "nodeGroups": [],
+  "subScripts": [],
+  "overrideFieldValues": {}
+}

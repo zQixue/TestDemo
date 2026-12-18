@@ -1,0 +1,9 @@
+[          binary version code : 934000198 ]     uint32 | 934000198             
+[              script name :  __string len ]       int8 | 0                     
+[                         __string content ]     string |                       
+[                     script id : 87470245 ]     uint32 | 87470245              
+[                script hash id : 87470245 ]     uint32 | 87470245              
+[               agent script var count : 0 ]     uint32 | 0                     
+[                     script var count : 0 ]     uint32 | 0                     
+[                           node count : 0 ]     uint32 | 0                     
+[                         module count : 0 ]     uint32 | 0                     

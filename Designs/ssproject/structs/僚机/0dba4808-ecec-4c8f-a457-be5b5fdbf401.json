@@ -1,0 +1,61 @@
+{
+  "guid": "0dba4808-ecec-4c8f-a457-be5b5fdbf401",
+  "name": "WingmanSetPos",
+  "alias": "僚机设置位置",
+  "exportId": 790748943,
+  "baseType": "",
+  "group": "僚机",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "3bdc0ec7-e631-45d3-a047-b9b0862a1276",
+      "name": "In",
+      "exportId": 938779129
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "7beb991f-9b57-449d-a2a7-65c15fef1980",
+      "name": "Out",
+      "exportId": 744365052,
+      "dataId": 989431088
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "aad4e086-d840-4db3-b3f4-1012cc08714e",
+      "name": "Position",
+      "alias": "位置",
+      "exportId": 98514086,
+      "paramType": "Fix64Vector2",
+      "dataId": 98514086
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    730255377,
+    941706574,
+    321718863,
+    625967219,
+    92928100,
+    989431088,
+    791130201,
+    863209809,
+    699378222,
+    114609633,
+    862308021,
+    202392551,
+    590831318,
+    773482430,
+    803586920,
+    967496085,
+    1049793083,
+    98514086
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [],
+  "syncFields": []
+}

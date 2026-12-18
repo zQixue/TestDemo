@@ -1,0 +1,86 @@
+{
+  "guid": "01446b82-7d53-429c-8b8f-6d7935823501",
+  "name": "MonsterLinkCheck",
+  "alias": "检测怪物连接状态",
+  "exportId": 955170950,
+  "baseType": "",
+  "group": "怪物",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "10ff7692-9513-4700-822a-9031fc275b9d",
+      "name": "In",
+      "exportId": 159129845
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "1e22c700-da7e-49ee-af3a-252870a9e6fd",
+      "name": "Linking",
+      "alias": "连接中",
+      "exportId": 533028845,
+      "dataId": 556941444
+    },
+    {
+      "guid": "c2703525-a719-4002-8519-0e168bad8b41",
+      "name": "UnLinking",
+      "alias": "未连接",
+      "exportId": 216763003,
+      "dataId": 216763003
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "86959ad7-d8ac-49ed-8bdf-90cb22eff8bd",
+      "name": "LinkID",
+      "alias": "连接ID",
+      "exportId": 417095343,
+      "paramType": "int",
+      "dataId": 417095343
+    },
+    {
+      "guid": "7034b2c5-c026-4586-841b-65e0ff2dfdbf",
+      "name": "GroupID",
+      "alias": "连接组ID",
+      "exportId": 219964497,
+      "paramType": "int",
+      "dataId": 219964497
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    419994345,
+    464473108,
+    750967604,
+    386713508,
+    775585757,
+    527217769,
+    224393790,
+    181824756,
+    316300167,
+    556941444,
+    744967029,
+    364777504,
+    861273255,
+    977102132,
+    308194409,
+    256619858,
+    29286837,
+    133051534,
+    1018242900,
+    566224715,
+    880748292,
+    416448161,
+    417095343,
+    219964497,
+    216763003
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [],
+  "syncFields": [],
+  "description": "\n",
+  "bgColor": 4294917120
+}

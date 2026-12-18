@@ -1,0 +1,21 @@
+{
+  "guid": "d0398cbd-f713-4a7c-beff-06edc21301f8",
+  "name": "PlayerAgent",
+  "alias": "玩家Agent",
+  "exportId": 224429674,
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "fields": {
+    "aca67e6e-a718-4b5d-bfb2-8b72d10171ed": {
+      "guid": "aca67e6e-a718-4b5d-bfb2-8b72d10171ed",
+      "name": "PlayerID",
+      "alias": "玩家ID",
+      "index": 0,
+      "exportId": 716212135
+    }
+  },
+  "methods": {},
+  "exportPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\agent",
+  "namespace": "WE.Battle.Logic"
+}

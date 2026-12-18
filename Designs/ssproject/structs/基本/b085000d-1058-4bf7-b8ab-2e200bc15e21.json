@@ -1,0 +1,35 @@
+{
+  "guid": "b085000d-1058-4bf7-b8ab-2e200bc15e21",
+  "name": "MultiKey",
+  "alias": "多开关通路",
+  "exportId": 342446539,
+  "baseType": "",
+  "group": "基本",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "9454057f-ee15-4d6b-8aad-ade4d4efc568",
+      "name": "In",
+      "exportId": 322219489
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "ee76523e-0c7a-4882-a1df-5d11f9dad11c",
+      "name": "Out",
+      "exportId": 599644648,
+      "dataId": 535700294
+    }
+  ],
+  "inParams": [],
+  "width": 140.0,
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    535700294
+  ],
+  "outParams": [],
+  "syncFields": []
+}

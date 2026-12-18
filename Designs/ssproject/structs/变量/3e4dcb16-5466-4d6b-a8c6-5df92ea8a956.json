@@ -1,0 +1,73 @@
+{
+  "guid": "3e4dcb16-5466-4d6b-a8c6-5df92ea8a956",
+  "name": "VarInt2Fp",
+  "alias": "Int转定点数",
+  "exportId": 1025460816,
+  "baseType": "",
+  "group": "变量",
+  "fields": [
+    {
+      "guid": "7a1e551e-8b7d-4c5f-9219-9b58e505d833",
+      "name": "IsDivide",
+      "alias": "千分比",
+      "typeGuid": "___bool___",
+      "dataId": 239358991
+    },
+    {
+      "guid": "adb46609-b6dd-44e8-8ce2-a8ae9fec7e88",
+      "name": "IsDivide100",
+      "alias": "百分比",
+      "typeGuid": "___bool___",
+      "dataId": 785577098
+    },
+    {
+      "guid": "21b32aa2-57ed-461a-9e2d-e3dfbca53155",
+      "name": "IsDivede10000",
+      "alias": "万分比",
+      "typeGuid": "___bool___",
+      "dataId": 515935595
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "09276e67-6994-49f2-8b43-5836ddcdddc3",
+      "name": "input",
+      "alias": "输入参数",
+      "exportId": 551243918,
+      "paramType": "int",
+      "dataId": 551243918
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    690649482,
+    45925475,
+    786845125,
+    578531534,
+    590639501,
+    662495043,
+    371540320,
+    524883243,
+    275953220,
+    506934747,
+    32631832,
+    551243918,
+    239358991,
+    785577098,
+    515935595
+  ],
+  "outParams": [
+    {
+      "guid": "7fe41157-002f-4562-9d72-1444c6436c0c",
+      "name": "output",
+      "alias": "输出参数",
+      "exportId": 118609219,
+      "paramType": "Microsoft.MathLibs.Math.FP"
+    }
+  ],
+  "syncFields": []
+}

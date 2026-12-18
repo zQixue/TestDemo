@@ -1,0 +1,79 @@
+{
+  "guid": "85b9505d-b469-4b1e-8619-f328a1ec142f",
+  "name": "MonsterSpineUVController",
+  "alias": "猩猩擂台连接特效",
+  "exportId": 11694840,
+  "baseType": "",
+  "group": "怪物/特殊",
+  "fields": [
+    {
+      "guid": "827a3343-5ab2-4966-ac85-abce4f068064",
+      "name": "LongEffectID",
+      "alias": "长特效ID",
+      "dataId": 265524699
+    },
+    {
+      "guid": "1af0622e-3fb2-4fff-bb90-f92fee2d8f48",
+      "name": "ShortEffectID",
+      "alias": "短特效ID",
+      "dataId": 1046220085
+    },
+    {
+      "guid": "41b5e293-457a-4a90-bd99-69b20ee19f7b",
+      "name": "IntPosX",
+      "alias": "X坐标(1000)",
+      "dataId": 714498215
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "85dfc2f2-52ff-444a-b5a1-65673356d411",
+      "name": "In",
+      "exportId": 364179678
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "e9a41a47-f2b6-4e78-b824-c07e354a4fc8",
+      "name": "Out",
+      "exportId": 352210759,
+      "dataId": 556941444
+    }
+  ],
+  "inParams": [],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    419994345,
+    464473108,
+    750967604,
+    386713508,
+    775585757,
+    527217769,
+    224393790,
+    181824756,
+    316300167,
+    556941444,
+    744967029,
+    364777504,
+    861273255,
+    977102132,
+    308194409,
+    256619858,
+    29286837,
+    643184161,
+    746139566,
+    741566834,
+    260437296,
+    265524699,
+    1046220085,
+    714498215
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [],
+  "syncFields": [],
+  "description": "\n",
+  "bgColor": 4294917120
+}

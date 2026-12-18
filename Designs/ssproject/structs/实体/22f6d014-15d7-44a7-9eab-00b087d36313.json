@@ -1,0 +1,121 @@
+{
+  "guid": "22f6d014-15d7-44a7-9eab-00b087d36313",
+  "name": "EntitySetPosition",
+  "alias": "设置实体位置",
+  "exportId": 186373287,
+  "baseType": "",
+  "group": "实体",
+  "fields": [
+    {
+      "guid": "a2c98eac-3e4d-40e2-8b9d-bb7dd6918574",
+      "name": "RewriteX",
+      "alias": "覆盖X坐标",
+      "typeGuid": "___bool___",
+      "dataId": 155997953,
+      "defaultValue": true
+    },
+    {
+      "guid": "8089f608-128c-4b01-9895-74fb49f37559",
+      "name": "PosX",
+      "alias": "X坐标",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 108631113
+    },
+    {
+      "guid": "35d66503-6a34-4ec0-9dba-81a8d398f28f",
+      "name": "RewriteY",
+      "alias": "覆盖Y坐标",
+      "typeGuid": "___bool___",
+      "dataId": 1023962425,
+      "defaultValue": true
+    },
+    {
+      "guid": "da815a1d-800c-459c-b728-ebcb3c2d1934",
+      "name": "PosY",
+      "alias": "Y坐标",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 23977018
+    },
+    {
+      "guid": "b3ebe239-de59-4bef-a929-7556f0c6ac5a",
+      "name": "EntityType",
+      "alias": "实体类型",
+      "typeGuid": "22ef2a6d-2e29-43df-aabf-bb4dc10946bc",
+      "dataId": 982390234
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "77f963a5-cb71-4b88-be1a-eb5f3a976450",
+      "name": "In",
+      "exportId": 317430404
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "662680ff-9b21-40aa-87d7-e96ca250bff7",
+      "name": "Out",
+      "exportId": 469114518,
+      "dataId": 469114518
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "7d433fd0-8ae8-4d49-a247-e83f10389336",
+      "name": "PosX",
+      "alias": "X坐标",
+      "exportId": 521016174,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "bindFieldGuid": "8089f608-128c-4b01-9895-74fb49f37559",
+      "dataId": 521016174
+    },
+    {
+      "guid": "d5e588f5-5746-49cd-ab68-9a19f2ff22f0",
+      "name": "PosY",
+      "alias": "Y坐标",
+      "exportId": 679142066,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "bindFieldGuid": "da815a1d-800c-459c-b728-ebcb3c2d1934",
+      "dataId": 679142066
+    },
+    {
+      "guid": "86b0036b-75a1-499c-8f76-5f9295600b49",
+      "name": "EntityID",
+      "alias": "实体EntityID（唯一ID）",
+      "exportId": 264986668,
+      "paramType": "ulong",
+      "dataId": 264986668
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    730255377,
+    941706574,
+    321718863,
+    508903431,
+    245914427,
+    975994247,
+    990015856,
+    712117957,
+    293069000,
+    1033796610,
+    944661612,
+    893034360,
+    108631113,
+    23977018,
+    155997953,
+    1023962425,
+    469114518,
+    521016174,
+    679142066,
+    264986668,
+    982390234
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [],
+  "syncFields": [],
+  "description": "设置实体的位置，脚本实体可以是玩家，怪物或者武器"
+}

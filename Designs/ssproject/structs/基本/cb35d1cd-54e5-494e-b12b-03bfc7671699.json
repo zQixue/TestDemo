@@ -1,0 +1,75 @@
+{
+  "guid": "cb35d1cd-54e5-494e-b12b-03bfc7671699",
+  "name": "SubScript",
+  "alias": "子脚本",
+  "exportId": 437782293,
+  "baseType": "",
+  "group": "基本",
+  "fields": [
+    {
+      "guid": "fcb72055-d387-4d10-b730-30d1bfd9bbe0",
+      "name": "script",
+      "alias": "脚本",
+      "exportId": 571158634,
+      "typeGuid": "___script___",
+      "dataId": 571158634
+    },
+    {
+      "guid": "df0bd7a1-9dbe-49b1-b9bb-142ac86c197a",
+      "name": "prio",
+      "alias": "优先级",
+      "exportId": 783670160,
+      "dataId": 783670160,
+      "defaultValue": 1024
+    },
+    {
+      "guid": "d6d18e0a-04fd-47f5-85c6-54df547aafbc",
+      "name": "neverStop",
+      "alias": "永远运行",
+      "exportId": 202917680,
+      "typeGuid": "___bool___",
+      "dataId": 202917680
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "c6287dd9-bc53-4042-a504-12327624701d",
+      "name": "Run",
+      "exportId": 630599050
+    },
+    {
+      "guid": "4d05ad63-ad85-4bf4-a1bf-1c541786499d",
+      "name": "Stop",
+      "exportId": 194301692
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "e8d05388-b872-4132-acd6-58a81e49cb95",
+      "name": "RunOut",
+      "exportId": 862482837,
+      "dataId": 862482837
+    },
+    {
+      "guid": "ae024605-b670-4f79-90df-63fc8256a581",
+      "name": "StopOut",
+      "exportId": 661033048,
+      "dataId": 661033048
+    }
+  ],
+  "inParams": [],
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    571158634,
+    783670160,
+    202917680,
+    862482837,
+    661033048
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "bgColor": 4294934016
+}

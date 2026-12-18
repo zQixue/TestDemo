@@ -1,0 +1,614 @@
+{
+  "guid": "37396763-514b-4807-90db-e388bfd1412c",
+  "name": "CharlieDogModule",
+  "alias": "自机4幽灵犬判断逻辑",
+  "exportId": 40773773,
+  "nodes": [
+    {
+      "guid": "08a07b4c-0086-47e6-94f5-36504050547b",
+      "exportId": 2,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51510.0,
+      "y": 29056.0,
+      "description": "1星条件发射第一条弹幕",
+      "fieldValues": {
+        "6e491961-d26c-4350-9d8e-84b255eae165": {
+          "name": "a",
+          "value": 0
+        },
+        "e7e006dd-ecb0-46ca-b401-55406ddc7188": {
+          "name": "b",
+          "value": 1
+        }
+      },
+      "fieldForceShow": {
+        "e7e006dd-ecb0-46ca-b401-55406ddc7188": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "7ec0ae36-a59d-4f95-9a20-2cdcc0ea5b05"
+    },
+    {
+      "guid": "19ee5b0b-1b58-4653-baf9-ec8aa4e61a24",
+      "exportId": 8,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51790.0,
+      "y": 29056.0,
+      "description": "6星条件发射第2条弹幕",
+      "fieldValues": {
+        "6e491961-d26c-4350-9d8e-84b255eae165": {
+          "name": "a",
+          "value": 0
+        },
+        "e7e006dd-ecb0-46ca-b401-55406ddc7188": {
+          "name": "b",
+          "value": 6
+        }
+      },
+      "fieldForceShow": {
+        "e7e006dd-ecb0-46ca-b401-55406ddc7188": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "7ec0ae36-a59d-4f95-9a20-2cdcc0ea5b05"
+    },
+    {
+      "guid": "2eb27714-046e-4244-9943-61c9c00b73f1",
+      "exportId": 12,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52080.0,
+      "y": 28952.0,
+      "fieldValues": {},
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "fd4a7f3e-d3a7-4c7c-aca6-d3053f461742"
+    },
+    {
+      "guid": "302e53c0-ab0f-4354-9c7f-343af8e287fa",
+      "exportId": 11,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51910.0,
+      "y": 28952.0,
+      "fieldValues": {},
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {
+        "d4bdbab0-55cc-4752-8084-1ba2c2b3c5c1": {
+          "guid": "b934c272-beee-4a40-85e1-0bc81ab37d4e",
+          "nodeGuid": "302e53c0-ab0f-4354-9c7f-343af8e287fa",
+          "interfaceGuid": "d4bdbab0-55cc-4752-8084-1ba2c2b3c5c1",
+          "type": "InPort",
+          "x": 51791.0,
+          "y": 28877.333333333332
+        }
+      },
+      "nodeTypeGuid": "fd4a7f3e-d3a7-4c7c-aca6-d3053f461742"
+    },
+    {
+      "guid": "399ffa44-b7bc-499d-945f-258524204ae4",
+      "exportId": 4,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52040.0,
+      "y": 29176.0,
+      "fieldValues": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": {
+          "name": "变量名",
+          "value": "DamageFactor"
+        },
+        "63ee64c9-12ee-4619-b863-e83b0bfa2ba9": {
+          "name": "变量Id",
+          "value": 0
+        },
+        "fac66197-9bde-4222-a01b-6fdf158b5e31": {
+          "name": "值",
+          "value": 0
+        },
+        "5e4c5a98-b46c-4552-8ebf-8bdc3f2a319b": {
+          "name": "默认值",
+          "value": 0
+        },
+        "a8493dc1-79a7-4a18-af4e-9d0af8b14588": {
+          "name": "变量组",
+          "value": "WeFly"
+        },
+        "cf8f4460-b426-40f3-b77e-b08ceba3aaf2": {
+          "name": "全局",
+          "value": true
+        }
+      },
+      "fieldForceShow": {
+        "1ee64ba4-c1f8-4698-95ee-b1a3ffe6a29f": true,
+        "a8493dc1-79a7-4a18-af4e-9d0af8b14588": true,
+        "cf8f4460-b426-40f3-b77e-b08ceba3aaf2": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "2ef906d1-7fae-4992-b7a8-aad071b1e617"
+    },
+    {
+      "guid": "5d2fe8a2-aae7-437c-9d8f-5230f0e8376e",
+      "exportId": 1,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52350.0,
+      "y": 28680.0,
+      "description": "6星的弹幕序列",
+      "fieldValues": {
+        "1c8fbb16-55cf-466f-8fb4-0a2f09d47bac": {
+          "name": "保持输入索引",
+          "value": false
+        },
+        "e55f90ae-474d-467f-8fc8-cb63d61d516f": {
+          "name": "序列Json列表",
+          "value": [
+            "CharlieNewStarSkill2"
+          ]
+        },
+        "e34431f3-c44e-4bc9-8e1f-e8f202842b8a": {
+          "name": "发射间隔(s)",
+          "value": 0.0
+        },
+        "79c93869-647d-4f3e-9b60-d0cc8e54c8a5": {
+          "name": "序列概率",
+          "value": []
+        },
+        "1ee86b35-d418-49a6-b5c9-66bb54d5b6bc": {
+          "name": "追踪类型",
+          "value": "089b3261-94d6-4835-bdaf-4e49b9652a3f"
+        },
+        "685b4120-c6a2-4a92-9d74-cb7b5e079523": {
+          "name": "播放动画",
+          "value": false
+        },
+        "bf0929bf-d6d5-4fc6-a586-afb96468177f": {
+          "name": "旋转速度(度/s)",
+          "value": 0.0
+        },
+        "70a46823-760a-44b5-b1d6-a57af155c718": {
+          "name": "发射高度限制下(自顶)",
+          "value": 0.0
+        },
+        "6cc46a27-cfc6-4e68-bb9d-980fa4744d7b": {
+          "name": "发射高度限制上(自顶)",
+          "value": 0.0
+        },
+        "1612bc6a-b234-4511-912e-6146c701f87d": {
+          "name": "发射音效",
+          "value": ""
+        },
+        "ebacdb34-b7db-4565-8792-83785821372e": {
+          "name": "死亡后销毁",
+          "value": false
+        },
+        "16b931dd-07b8-4994-825b-3c9893a07c11": {
+          "name": "循环次数",
+          "value": 1
+        },
+        "1fb5bc18-399e-46ea-955c-09635f35308e": {
+          "name": "震动",
+          "value": false
+        },
+        "cb06bc97-9ad3-452d-b588-755cc79d494c": {
+          "name": "子弹速度乘数",
+          "value": 1.0
+        },
+        "6cc243cd-e272-4042-97e1-a9c91fc99e38": {
+          "name": "子弹间隔乘数",
+          "value": 1.0
+        },
+        "a5055b5c-b1b3-47cf-a496-c8d06a59567e": {
+          "name": "被大招清除",
+          "value": true
+        },
+        "bae6a49b-8d55-4562-8322-acd1e7254600": {
+          "name": "穿透攻击衰减",
+          "value": []
+        },
+        "6113413b-b20d-4710-ab5f-f88b59531882": {
+          "name": "穿透攻击间隔(ms)",
+          "value": 0
+        },
+        "8d163b4b-70b5-4d3f-ac9c-c46a47021dfd": {
+          "name": "单体穿透次数",
+          "value": 0
+        },
+        "bfedcdcb-462b-4a9d-9a23-3a8c6dbafa71": {
+          "name": "最大命中敌人数",
+          "value": 0
+        },
+        "c05ab4fa-15ec-4f1c-b68b-a39359b86091": {
+          "name": "最大衰减次数",
+          "value": 0
+        },
+        "7315d3c2-0d91-49f7-bd0c-f772a45a5dc3": {
+          "name": "叠加发射",
+          "value": false
+        },
+        "6f33aaec-6b16-4ce1-b30c-27c2a154c6b9": {
+          "name": "发射延迟",
+          "value": 0
+        },
+        "a0b201f4-618d-4d94-9b1c-a86b66bff5e4": {
+          "name": "玩家覆写锁敌",
+          "value": false
+        },
+        "4996210e-0620-4f58-b05b-acc2405d0b43": {
+          "name": "额外伤害系数",
+          "value": 0
+        },
+        "a0efd250-49fe-4cba-bf3d-3961d533bde3": {
+          "name": "武器弹幕索引",
+          "value": 0
+        },
+        "77e2816b-d7f3-41a9-9a8f-692bca8511ca": {
+          "name": "武器发射间隔系数",
+          "value": 10000
+        },
+        "3d03a486-ca18-4517-b213-a1705ae0cf2a": {
+          "name": "碰撞检测延迟",
+          "value": 0.0
+        }
+      },
+      "fieldForceShow": {
+        "e55f90ae-474d-467f-8fc8-cb63d61d516f": true,
+        "16b931dd-07b8-4994-825b-3c9893a07c11": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "97f8c99e-1fbf-486f-8406-f42e34a459dc"
+    },
+    {
+      "guid": "69fe067e-add5-4703-afd6-08191cbcc8cc",
+      "exportId": 6,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51200.0,
+      "y": 29072.0,
+      "fieldValues": {},
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "cc28d91a-30ba-4d5e-954a-a889a046082c"
+    },
+    {
+      "guid": "8d703e02-012d-4206-b7a9-d8d4fd478f05",
+      "exportId": 5,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51740.0,
+      "y": 28984.0,
+      "fieldValues": {},
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "5f0ac52d-7ccb-44b7-bcbc-ab5daaf79fb6"
+    },
+    {
+      "guid": "a03ded27-c263-4295-a8c1-351b933e6512",
+      "exportId": 10,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52580.0,
+      "y": 29240.0,
+      "fieldValues": {
+        "39bbe05e-183e-4aae-abcf-667c43487ffa": {
+          "name": "事件",
+          "value": "Play_sfx_CH04_star_dog"
+        }
+      },
+      "fieldForceShow": {
+        "39bbe05e-183e-4aae-abcf-667c43487ffa": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "5bc499dc-bc96-4d3e-ae32-3431f3d14f37"
+    },
+    {
+      "guid": "b96db31b-767d-469e-8c2c-f0df53dfae4e",
+      "exportId": 7,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52580.0,
+      "y": 28696.0,
+      "fieldValues": {
+        "39bbe05e-183e-4aae-abcf-667c43487ffa": {
+          "name": "事件",
+          "value": "Play_sfx_CH04_star_dog"
+        }
+      },
+      "fieldForceShow": {
+        "39bbe05e-183e-4aae-abcf-667c43487ffa": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "5bc499dc-bc96-4d3e-ae32-3431f3d14f37"
+    },
+    {
+      "guid": "c7cbbd37-e572-4546-a79c-48a3b6459ada",
+      "exportId": 3,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51500.0,
+      "y": 28920.0,
+      "fieldValues": {
+        "c8959dfe-9fb4-4d07-bc5c-58f26a90d001": {
+          "name": "武器EntityID",
+          "value": 6
+        }
+      },
+      "fieldForceShow": {
+        "c8959dfe-9fb4-4d07-bc5c-58f26a90d001": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "d6fd4094-fe0d-457d-af56-02557a1e2ec7"
+    },
+    {
+      "guid": "e1ba5827-aa86-44fd-ba2b-566a65e254e1",
+      "exportId": 9,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 52350.0,
+      "y": 29224.0,
+      "description": "1星的弹幕序列",
+      "fieldValues": {
+        "1c8fbb16-55cf-466f-8fb4-0a2f09d47bac": {
+          "name": "保持输入索引",
+          "value": false
+        },
+        "e55f90ae-474d-467f-8fc8-cb63d61d516f": {
+          "name": "序列Json列表",
+          "value": [
+            "CharlieNewStarSkill1"
+          ]
+        },
+        "e34431f3-c44e-4bc9-8e1f-e8f202842b8a": {
+          "name": "发射间隔(s)",
+          "value": 0.0
+        },
+        "79c93869-647d-4f3e-9b60-d0cc8e54c8a5": {
+          "name": "序列概率",
+          "value": []
+        },
+        "1ee86b35-d418-49a6-b5c9-66bb54d5b6bc": {
+          "name": "追踪类型",
+          "value": "089b3261-94d6-4835-bdaf-4e49b9652a3f"
+        },
+        "685b4120-c6a2-4a92-9d74-cb7b5e079523": {
+          "name": "播放动画",
+          "value": false
+        },
+        "bf0929bf-d6d5-4fc6-a586-afb96468177f": {
+          "name": "旋转速度(度/s)",
+          "value": 0.0
+        },
+        "70a46823-760a-44b5-b1d6-a57af155c718": {
+          "name": "发射高度限制下(自顶)",
+          "value": 0.0
+        },
+        "6cc46a27-cfc6-4e68-bb9d-980fa4744d7b": {
+          "name": "发射高度限制上(自顶)",
+          "value": 0.0
+        },
+        "1612bc6a-b234-4511-912e-6146c701f87d": {
+          "name": "发射音效",
+          "value": ""
+        },
+        "ebacdb34-b7db-4565-8792-83785821372e": {
+          "name": "死亡后销毁",
+          "value": false
+        },
+        "16b931dd-07b8-4994-825b-3c9893a07c11": {
+          "name": "循环次数",
+          "value": 1
+        },
+        "1fb5bc18-399e-46ea-955c-09635f35308e": {
+          "name": "震动",
+          "value": false
+        },
+        "cb06bc97-9ad3-452d-b588-755cc79d494c": {
+          "name": "子弹速度乘数",
+          "value": 1.0
+        },
+        "6cc243cd-e272-4042-97e1-a9c91fc99e38": {
+          "name": "子弹间隔乘数",
+          "value": 1.0
+        },
+        "a5055b5c-b1b3-47cf-a496-c8d06a59567e": {
+          "name": "被大招清除",
+          "value": true
+        },
+        "bae6a49b-8d55-4562-8322-acd1e7254600": {
+          "name": "穿透攻击衰减",
+          "value": []
+        },
+        "6113413b-b20d-4710-ab5f-f88b59531882": {
+          "name": "穿透攻击间隔(ms)",
+          "value": 0
+        },
+        "8d163b4b-70b5-4d3f-ac9c-c46a47021dfd": {
+          "name": "单体穿透次数",
+          "value": 0
+        },
+        "bfedcdcb-462b-4a9d-9a23-3a8c6dbafa71": {
+          "name": "最大命中敌人数",
+          "value": 0
+        },
+        "c05ab4fa-15ec-4f1c-b68b-a39359b86091": {
+          "name": "最大衰减次数",
+          "value": 0
+        },
+        "7315d3c2-0d91-49f7-bd0c-f772a45a5dc3": {
+          "name": "叠加发射",
+          "value": false
+        },
+        "6f33aaec-6b16-4ce1-b30c-27c2a154c6b9": {
+          "name": "发射延迟",
+          "value": 0
+        },
+        "a0b201f4-618d-4d94-9b1c-a86b66bff5e4": {
+          "name": "玩家覆写锁敌",
+          "value": false
+        },
+        "4996210e-0620-4f58-b05b-acc2405d0b43": {
+          "name": "额外伤害系数",
+          "value": 0
+        },
+        "a0efd250-49fe-4cba-bf3d-3961d533bde3": {
+          "name": "武器弹幕索引",
+          "value": 0
+        },
+        "77e2816b-d7f3-41a9-9a8f-692bca8511ca": {
+          "name": "武器发射间隔系数",
+          "value": 10000
+        },
+        "3d03a486-ca18-4517-b213-a1705ae0cf2a": {
+          "name": "碰撞检测延迟",
+          "value": 0.0
+        }
+      },
+      "fieldForceShow": {
+        "16b931dd-07b8-4994-825b-3c9893a07c11": true,
+        "e55f90ae-474d-467f-8fc8-cb63d61d516f": true,
+        "4996210e-0620-4f58-b05b-acc2405d0b43": false
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "97f8c99e-1fbf-486f-8406-f42e34a459dc"
+    }
+  ],
+  "portConnections": [
+    {
+      "guid": "2eb27714-046e-4244-9943-61c9c00b73f1_ababf320-faab-4f2a-ba5b-d18665e764ac_e1ba5827-aa86-44fd-ba2b-566a65e254e1_a44e563c-f4d0-421f-b556-bfa5a2e864ea",
+      "outNodeGuid": "2eb27714-046e-4244-9943-61c9c00b73f1",
+      "outPortGuid": "ababf320-faab-4f2a-ba5b-d18665e764ac",
+      "inNodeGuid": "e1ba5827-aa86-44fd-ba2b-566a65e254e1",
+      "inPortGuid": "a44e563c-f4d0-421f-b556-bfa5a2e864ea",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "2eb27714-046e-4244-9943-61c9c00b73f1_efd960a2-d00b-4e30-be1a-0c1b249f1438_5d2fe8a2-aae7-437c-9d8f-5230f0e8376e_a44e563c-f4d0-421f-b556-bfa5a2e864ea",
+      "outNodeGuid": "2eb27714-046e-4244-9943-61c9c00b73f1",
+      "outPortGuid": "efd960a2-d00b-4e30-be1a-0c1b249f1438",
+      "inNodeGuid": "5d2fe8a2-aae7-437c-9d8f-5230f0e8376e",
+      "inPortGuid": "a44e563c-f4d0-421f-b556-bfa5a2e864ea",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "302e53c0-ab0f-4354-9c7f-343af8e287fa_efd960a2-d00b-4e30-be1a-0c1b249f1438_2eb27714-046e-4244-9943-61c9c00b73f1_d4bdbab0-55cc-4752-8084-1ba2c2b3c5c1",
+      "outNodeGuid": "302e53c0-ab0f-4354-9c7f-343af8e287fa",
+      "outPortGuid": "efd960a2-d00b-4e30-be1a-0c1b249f1438",
+      "inNodeGuid": "2eb27714-046e-4244-9943-61c9c00b73f1",
+      "inPortGuid": "d4bdbab0-55cc-4752-8084-1ba2c2b3c5c1",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "5d2fe8a2-aae7-437c-9d8f-5230f0e8376e_c876ce91-a3ce-45c3-80a4-f4bd7d03e7b9_b96db31b-767d-469e-8c2c-f0df53dfae4e_fa30e5e8-acad-493e-a236-fe0606a09a6f",
+      "outNodeGuid": "5d2fe8a2-aae7-437c-9d8f-5230f0e8376e",
+      "outPortGuid": "c876ce91-a3ce-45c3-80a4-f4bd7d03e7b9",
+      "inNodeGuid": "b96db31b-767d-469e-8c2c-f0df53dfae4e",
+      "inPortGuid": "fa30e5e8-acad-493e-a236-fe0606a09a6f",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "e1ba5827-aa86-44fd-ba2b-566a65e254e1_c876ce91-a3ce-45c3-80a4-f4bd7d03e7b9_a03ded27-c263-4295-a8c1-351b933e6512_fa30e5e8-acad-493e-a236-fe0606a09a6f",
+      "outNodeGuid": "e1ba5827-aa86-44fd-ba2b-566a65e254e1",
+      "outPortGuid": "c876ce91-a3ce-45c3-80a4-f4bd7d03e7b9",
+      "inNodeGuid": "a03ded27-c263-4295-a8c1-351b933e6512",
+      "inPortGuid": "fa30e5e8-acad-493e-a236-fe0606a09a6f",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    }
+  ],
+  "paramConnections": [
+    {
+      "guid": "08a07b4c-0086-47e6-94f5-36504050547b_1d0a6537-335d-4a0b-ad20-0fc1f6688a0a_8d703e02-012d-4206-b7a9-d8d4fd478f05_531177a1-6349-41c3-bf1a-40f1dbbbb2c1",
+      "outNodeGuid": "08a07b4c-0086-47e6-94f5-36504050547b",
+      "outParamGuid": "1d0a6537-335d-4a0b-ad20-0fc1f6688a0a",
+      "inNodeGuid": "8d703e02-012d-4206-b7a9-d8d4fd478f05",
+      "inParamGuid": "531177a1-6349-41c3-bf1a-40f1dbbbb2c1",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "19ee5b0b-1b58-4653-baf9-ec8aa4e61a24_1d0a6537-335d-4a0b-ad20-0fc1f6688a0a_2eb27714-046e-4244-9943-61c9c00b73f1_1973b5cf-439d-45ef-a7aa-8958e4c02595",
+      "outNodeGuid": "19ee5b0b-1b58-4653-baf9-ec8aa4e61a24",
+      "outParamGuid": "1d0a6537-335d-4a0b-ad20-0fc1f6688a0a",
+      "inNodeGuid": "2eb27714-046e-4244-9943-61c9c00b73f1",
+      "inParamGuid": "1973b5cf-439d-45ef-a7aa-8958e4c02595",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "399ffa44-b7bc-499d-945f-258524204ae4_7d64461d-4fa6-4896-9e4a-130e328f6bcf_5d2fe8a2-aae7-437c-9d8f-5230f0e8376e_19a02d2f-fb75-4c2e-961f-007f0995949c",
+      "outNodeGuid": "399ffa44-b7bc-499d-945f-258524204ae4",
+      "outParamGuid": "7d64461d-4fa6-4896-9e4a-130e328f6bcf",
+      "inNodeGuid": "5d2fe8a2-aae7-437c-9d8f-5230f0e8376e",
+      "inParamGuid": "19a02d2f-fb75-4c2e-961f-007f0995949c",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "399ffa44-b7bc-499d-945f-258524204ae4_7d64461d-4fa6-4896-9e4a-130e328f6bcf_e1ba5827-aa86-44fd-ba2b-566a65e254e1_19a02d2f-fb75-4c2e-961f-007f0995949c",
+      "outNodeGuid": "399ffa44-b7bc-499d-945f-258524204ae4",
+      "outParamGuid": "7d64461d-4fa6-4896-9e4a-130e328f6bcf",
+      "inNodeGuid": "e1ba5827-aa86-44fd-ba2b-566a65e254e1",
+      "inParamGuid": "19a02d2f-fb75-4c2e-961f-007f0995949c",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "69fe067e-add5-4703-afd6-08191cbcc8cc_39d13365-cfef-4c10-9b5a-78d082df2a96_08a07b4c-0086-47e6-94f5-36504050547b_64a94cd4-d061-4f34-ac2c-ed453179919f",
+      "outNodeGuid": "69fe067e-add5-4703-afd6-08191cbcc8cc",
+      "outParamGuid": "39d13365-cfef-4c10-9b5a-78d082df2a96",
+      "inNodeGuid": "08a07b4c-0086-47e6-94f5-36504050547b",
+      "inParamGuid": "64a94cd4-d061-4f34-ac2c-ed453179919f",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "69fe067e-add5-4703-afd6-08191cbcc8cc_39d13365-cfef-4c10-9b5a-78d082df2a96_19ee5b0b-1b58-4653-baf9-ec8aa4e61a24_64a94cd4-d061-4f34-ac2c-ed453179919f",
+      "outNodeGuid": "69fe067e-add5-4703-afd6-08191cbcc8cc",
+      "outParamGuid": "39d13365-cfef-4c10-9b5a-78d082df2a96",
+      "inNodeGuid": "19ee5b0b-1b58-4653-baf9-ec8aa4e61a24",
+      "inParamGuid": "64a94cd4-d061-4f34-ac2c-ed453179919f",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "8d703e02-012d-4206-b7a9-d8d4fd478f05_391680e0-9a38-44ac-b88a-1eaa8607687e_302e53c0-ab0f-4354-9c7f-343af8e287fa_1973b5cf-439d-45ef-a7aa-8958e4c02595",
+      "outNodeGuid": "8d703e02-012d-4206-b7a9-d8d4fd478f05",
+      "outParamGuid": "391680e0-9a38-44ac-b88a-1eaa8607687e",
+      "inNodeGuid": "302e53c0-ab0f-4354-9c7f-343af8e287fa",
+      "inParamGuid": "1973b5cf-439d-45ef-a7aa-8958e4c02595",
+      "lineColor": 4291624806
+    },
+    {
+      "guid": "c7cbbd37-e572-4546-a79c-48a3b6459ada_6e025a02-229c-4986-88f0-aff8f7502889_8d703e02-012d-4206-b7a9-d8d4fd478f05_c311d97b-ce81-4913-b12d-4b285f27ddcb",
+      "outNodeGuid": "c7cbbd37-e572-4546-a79c-48a3b6459ada",
+      "outParamGuid": "6e025a02-229c-4986-88f0-aff8f7502889",
+      "inNodeGuid": "8d703e02-012d-4206-b7a9-d8d4fd478f05",
+      "inParamGuid": "c311d97b-ce81-4913-b12d-4b285f27ddcb",
+      "lineColor": 4291624806
+    }
+  ],
+  "scriptFields": [],
+  "nodeGroups": [],
+  "subScripts": [],
+  "overrideFieldValues": {}
+}

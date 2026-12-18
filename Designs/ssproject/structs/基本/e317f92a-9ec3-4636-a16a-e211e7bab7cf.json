@@ -1,0 +1,39 @@
+{
+  "guid": "e317f92a-9ec3-4636-a16a-e211e7bab7cf",
+  "name": "StopFrameWaiting",
+  "alias": "停止固定帧等待",
+  "exportId": 968801835,
+  "baseType": "",
+  "group": "基本",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "059e0ecf-2c61-40b1-8d78-11e68681c707",
+      "name": "In",
+      "exportId": 46663316
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "f14ed7de-f08f-4550-a715-b156cfc74958",
+      "name": "Out",
+      "exportId": 691129041,
+      "dataId": 932226152
+    }
+  ],
+  "inParams": [],
+  "width": 140.0,
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    239010532,
+    932226152,
+    132698193
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "description": "停止当前八爪鱼的所有固定帧等待节点",
+  "bgColor": 4284204613
+}

@@ -1,0 +1,25 @@
+{
+  "guid": "199ba15a-0523-4eb4-8f24-137107aa2b3d",
+  "name": "SkillFinish",
+  "alias": "技能结束",
+  "exportId": 671744802,
+  "baseType": "",
+  "group": "技能",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "2632fa16-c642-4e81-bf4b-2d4f0f1cecb5",
+      "name": "In",
+      "exportId": 860580961
+    }
+  ],
+  "outPorts": [],
+  "inParams": [],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [],
+  "outParams": [],
+  "syncFields": [],
+  "bgColor": 4294935808
+}

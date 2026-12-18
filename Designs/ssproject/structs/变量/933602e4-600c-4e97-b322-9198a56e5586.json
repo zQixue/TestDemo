@@ -1,0 +1,114 @@
+{
+  "guid": "933602e4-600c-4e97-b322-9198a56e5586",
+  "name": "VarFPList",
+  "alias": "FP列表变量",
+  "exportId": 1023552254,
+  "baseType": "",
+  "group": "变量",
+  "fields": [
+    {
+      "guid": "564a5560-40b9-4abb-a7e3-596eea055873",
+      "name": "name",
+      "alias": "变量名",
+      "typeGuid": "___string___",
+      "dataId": 690649482
+    },
+    {
+      "guid": "880fcbbd-929a-4c1e-9587-2ffd87bed782",
+      "name": "varId",
+      "alias": "变量Id",
+      "dataId": 140767335
+    },
+    {
+      "guid": "029251d0-fa0c-4f1a-a264-ea56006eeca8",
+      "name": "value",
+      "alias": "值",
+      "typeGuid": "___list___",
+      "innerTypeGuid0": "___ms_xna_fp___",
+      "dataId": 45925475
+    },
+    {
+      "guid": "baa5ddda-f92d-436a-859b-23c0b576eac2",
+      "name": "default",
+      "alias": "默认值",
+      "typeGuid": "___list___",
+      "innerTypeGuid0": "___ms_xna_fp___",
+      "dataId": 177542673
+    },
+    {
+      "guid": "9b1f3fd1-995c-47b9-9041-545519e9a2ee",
+      "name": "group",
+      "alias": "变量组",
+      "typeGuid": "___string___",
+      "dataId": 455782014
+    },
+    {
+      "guid": "744cce15-7b93-4956-a36d-285afc5d5136",
+      "name": "isGlobal",
+      "alias": "全局",
+      "typeGuid": "___bool___",
+      "dataId": 107510510
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "6f81e0a6-15d8-4e40-9691-5b34887bd16f",
+      "name": "Set",
+      "alias": "赋值",
+      "exportId": 2312305
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "1e17b5a0-de3e-422e-b0bd-8318114210fe",
+      "name": "Out",
+      "exportId": 945788296,
+      "dataId": 786845125
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "0b040ce0-11b2-4a27-8c48-8643f85e3812",
+      "name": "group",
+      "alias": "变量组",
+      "exportId": 893204851,
+      "paramType": "string",
+      "bindFieldGuid": "9b1f3fd1-995c-47b9-9041-545519e9a2ee",
+      "dataId": 643021891
+    },
+    {
+      "guid": "3dc186d3-37f8-4fca-9ebd-59750aeae8df",
+      "name": "value",
+      "alias": "值",
+      "exportId": 774135818,
+      "paramType": "List<Microsoft.MathLibs.Math.FP>",
+      "bindFieldGuid": "029251d0-fa0c-4f1a-a264-ea56006eeca8",
+      "dataId": 397312057
+    }
+  ],
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    690649482,
+    45925475,
+    786845125,
+    643021891,
+    455782014,
+    397312057,
+    140767335,
+    107510510,
+    177542673
+  ],
+  "outParams": [
+    {
+      "guid": "16d80828-fceb-46ac-820e-f6232f75af77",
+      "name": "Value",
+      "alias": "获取值",
+      "exportId": 350740036,
+      "paramType": "List<Microsoft.MathLibs.Math.FP>"
+    }
+  ],
+  "syncFields": []
+}

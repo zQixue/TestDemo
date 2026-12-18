@@ -1,0 +1,65 @@
+{
+  "guid": "9b7f87d3-4b3d-4c01-b72a-2762976f6ae2",
+  "name": "Waiting",
+  "alias": "时间等待",
+  "exportId": 519659095,
+  "baseType": "",
+  "group": "基本",
+  "fields": [
+    {
+      "guid": "2e64c102-01b2-49ce-8f85-c805ffb73fc3",
+      "name": "time",
+      "alias": "时长(秒)",
+      "exportId": 239010532,
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 239010532,
+      "highlightEdit": true
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "489992b2-84c0-4b39-9261-8ea2ef7fcd77",
+      "name": "In",
+      "exportId": 286496607
+    },
+    {
+      "guid": "822d5c39-7b42-4ba2-8b6e-ebd6f360f798",
+      "name": "Stop",
+      "exportId": 815967317
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "bdf9e35e-c43d-4b49-810a-53dea9c97617",
+      "name": "Finished",
+      "exportId": 932226152,
+      "dataId": 932226152
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "d36b5e54-9f36-4efa-8b06-b5cc489ae736",
+      "name": "time",
+      "alias": "等待时长(S)",
+      "exportId": 132698193,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "bindFieldGuid": "2e64c102-01b2-49ce-8f85-c805ffb73fc3",
+      "dataId": 132698193
+    }
+  ],
+  "width": 140.0,
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    239010532,
+    932226152,
+    132698193
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "description": "等待时间外部值每帧都在更新输入，不能直接接入，需要先用别的节点转为固定值",
+  "bgColor": 4294901760,
+  "withUpdateLogic": true
+}

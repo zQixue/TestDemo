@@ -1,0 +1,24 @@
+{
+  "guid": "1b9c3345-210e-4f85-937a-7d86de79f2a2",
+  "name": "GuideDialogEnterDirection",
+  "alias": "引导对话框进入方向",
+  "exportId": 491487256,
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "c1c870ca-6c91-41b8-801d-f900c6409ba1",
+      "name": "Left",
+      "alias": "从左进入",
+      "exportId": 0
+    },
+    {
+      "guid": "eeb37aa8-9c1d-43cc-aea8-9714598ed43f",
+      "name": "Right",
+      "alias": "从右进入",
+      "exportId": 1
+    }
+  ],
+  "group": "通用/引导"
+}

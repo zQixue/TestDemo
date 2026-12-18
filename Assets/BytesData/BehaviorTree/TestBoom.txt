@@ -1,0 +1,120 @@
+[          binary version code : 934000198 ]     uint32 | 934000198             
+[     script name : Boomerang __string len ]       int8 | 9                     
+[                         __string content ]     string | Boomerang             
+[                    script id : 525340710 ]     uint32 | 525340710             
+[               script hash id : 525340710 ]     uint32 | 525340710             
+[               agent script var count : 0 ]     uint32 | 0                     
+[                     script var count : 0 ]     uint32 | 0                     
+[                           node count : 9 ]     uint32 | 9                     
+[                             node id : 16 ]     uint32 |     16                
+[                    node type : 359418202 ]     uint32 |     359418202         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                 out port id == 930553456 ]     uint32 |     930553456         
+[             op True.True,link count == 0 ]      int32 |     0                 
+[                 out port id == 922879540 ]     uint32 |     922879540         
+[           op False.False,link count == 0 ]      int32 |     0                 
+[                 in param id == 627291807 ]     uint32 |     627291807         
+[                                  node id ]      int32 |         15            
+[                                 param id ]     uint32 |         784595220     
+[                              node id : 1 ]     uint32 |     1                 
+[                    node type : 834831764 ]     uint32 |     834831764         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                               IsSortByID ]      uint8 |     0                 
+[                 out port id == 966802114 ]     uint32 |     966802114         
+[                            op link count ]     uint32 |     1                 
+[                                  node id ]     uint32 |         17            
+[                                  port id ]     uint32 |         286496607     
+[                             node id : 21 ]     uint32 |     21                
+[                    node type : 519659095 ]     uint32 |     519659095         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                                     time ]      int64 |     42949672960       
+[                 out port id == 932226152 ]     uint32 |     932226152         
+[     op Finished.Finished,link count == 0 ]      int32 |     0                 
+[                 in param id == 132698193 ]     uint32 |     132698193         
+[                                  node id ]      int32 |         18            
+[                                 param id ]     uint32 |         119448883     
+[                             node id : 18 ]     uint32 |     18                
+[                    node type : 286024579 ]     uint32 |     286024579         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                        name __string len ]       int8 |     22                
+[                         __string content ]     string |     BoomerangExtraInterval  
+[                                    varId ]      int32 |     0                 
+[                                    value ]      int64 |     0                 
+[                                  default ]      int64 |     0                 
+[                       group __string len ]       int8 |     12                
+[                         __string content ]     string |     CustomDataFp      
+[                                 isGlobal ]      uint8 |     1                 
+[                 out port id == 537385692 ]     uint32 |     537385692         
+[               op Out.Out,link count == 0 ]      int32 |     0                 
+[                 in param id == 293638797 ]     uint32 |     293638797         
+[          ip group.group,link count == -1 ]      int32 |     -1                
+[                 in param id == 312636406 ]     uint32 |     312636406         
+[          ip value.value,link count == -1 ]      int32 |     -1                
+[                             node id : 17 ]     uint32 |     17                
+[                    node type : 519659095 ]     uint32 |     519659095         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                                     time ]      int64 |     429496729         
+[                 out port id == 932226152 ]     uint32 |     932226152         
+[                            op link count ]     uint32 |     1                 
+[                                  node id ]     uint32 |         16            
+[                                  port id ]     uint32 |         362328972     
+[                 in param id == 132698193 ]     uint32 |     132698193         
+[            ip time.time,link count == -1 ]      int32 |     -1                
+[                              node id : 8 ]     uint32 |     8                 
+[                    node type : 573584682 ]     uint32 |     573584682         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                        name __string len ]       int8 |     23                
+[                         __string content ]     string |     BoomerangExtraJsonIndex  
+[                                    varId ]      int32 |     0                 
+[                                    value ]      int32 |     0                 
+[                                  default ]      int32 |     0                 
+[                       group __string len ]       int8 |     5                 
+[                         __string content ]     string |     WeFly             
+[                                 isGlobal ]      uint8 |     1                 
+[                 out port id == 786845125 ]     uint32 |     786845125         
+[               op Out.Out,link count == 0 ]      int32 |     0                 
+[                 in param id == 643021891 ]     uint32 |     643021891         
+[          ip group.group,link count == -1 ]      int32 |     -1                
+[                 in param id == 397312057 ]     uint32 |     397312057         
+[          ip value.value,link count == -1 ]      int32 |     -1                
+[                             node id : 12 ]     uint32 |     12                
+[                    node type : 359418202 ]     uint32 |     359418202         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                 out port id == 930553456 ]     uint32 |     930553456         
+[             op True.True,link count == 0 ]      int32 |     0                 
+[                 out port id == 922879540 ]     uint32 |     922879540         
+[           op False.False,link count == 0 ]      int32 |     0                 
+[                 in param id == 627291807 ]     uint32 |     627291807         
+[                                  node id ]      int32 |         3             
+[                                 param id ]     uint32 |         292675055     
+[                             node id : 15 ]     uint32 |     15                
+[                    node type : 475153333 ]     uint32 |     475153333         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                                        a ]      int32 |     0                 
+[                                        b ]      int32 |     0                 
+[                 in param id == 354794872 ]     uint32 |     354794872         
+[                  ip a.a,link count == -1 ]      int32 |     -1                
+[                 in param id == 480235403 ]     uint32 |     480235403         
+[                                  node id ]      int32 |         8             
+[                                 param id ]     uint32 |         493819005     
+[                              node id : 3 ]     uint32 |     3                 
+[                    node type : 561881673 ]     uint32 |     561881673         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                         union type : Int ]      uint8 |     101               
+[                                        a ]      int32 |     0                 
+[                         union type : Int ]      uint8 |     101               
+[                                        b ]      int32 |     -1                
+[                 in param id == 459095287 ]     uint32 |     459095287         
+[                  ip a.a,link count == -1 ]      int32 |     -1                
+[                 in param id == 774942250 ]     uint32 |     774942250         
+[                  ip b.b,link count == -1 ]      int32 |     -1                
+[                         module count : 0 ]     uint32 | 0                     

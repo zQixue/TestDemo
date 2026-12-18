@@ -1,0 +1,27 @@
+[          binary version code : 934000198 ]     uint32 | 934000198             
+[   script name : GuideAbsorb __string len ]       int8 | 11                    
+[                         __string content ]     string | GuideAbsorb           
+[                     script id : 31887632 ]     uint32 | 31887632              
+[                script hash id : 31887632 ]     uint32 | 31887632              
+[               agent script var count : 0 ]     uint32 | 0                     
+[                     script var count : 0 ]     uint32 | 0                     
+[                           node count : 2 ]     uint32 | 2                     
+[                              node id : 3 ]     uint32 |     3                 
+[                    node type : 519659095 ]     uint32 |     519659095         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                                     time ]      int64 |     429496729         
+[                 out port id == 932226152 ]     uint32 |     932226152         
+[     op Finished.Finished,link count == 0 ]      int32 |     0                 
+[                 in param id == 132698193 ]     uint32 |     132698193         
+[            ip time.time,link count == -1 ]      int32 |     -1                
+[                              node id : 1 ]     uint32 |     1                 
+[                    node type : 834831764 ]     uint32 |     834831764         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                               IsSortByID ]      uint8 |     0                 
+[                 out port id == 966802114 ]     uint32 |     966802114         
+[                            op link count ]     uint32 |     1                 
+[                                  node id ]     uint32 |         3             
+[                                  port id ]     uint32 |         286496607     
+[                         module count : 0 ]     uint32 | 0                     

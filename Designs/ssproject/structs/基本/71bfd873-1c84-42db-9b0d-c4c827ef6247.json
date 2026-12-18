@@ -1,0 +1,45 @@
+{
+  "guid": "71bfd873-1c84-42db-9b0d-c4c827ef6247",
+  "name": "Switch",
+  "alias": "通路开关",
+  "exportId": 405185464,
+  "baseType": "",
+  "group": "基本",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "07e340c4-52ec-4301-98ea-54074b03dbab",
+      "name": "In",
+      "exportId": 535555196
+    },
+    {
+      "guid": "9e802310-e084-46d0-af94-f2deda77c10a",
+      "name": "Open",
+      "exportId": 746576470
+    },
+    {
+      "guid": "81def5aa-9ca9-418d-b940-9ec981183c5a",
+      "name": "Close",
+      "exportId": 392415467
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "6f4ad6c1-573b-48fe-892f-02e0ae48bb8b",
+      "name": "Out",
+      "exportId": 535700294,
+      "dataId": 535700294
+    }
+  ],
+  "inParams": [],
+  "width": 140.0,
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    535700294
+  ],
+  "outParams": [],
+  "syncFields": []
+}

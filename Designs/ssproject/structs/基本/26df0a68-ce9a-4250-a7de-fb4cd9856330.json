@@ -1,0 +1,41 @@
+{
+  "guid": "26df0a68-ce9a-4250-a7de-fb4cd9856330",
+  "name": "Entry",
+  "alias": "行为树入口",
+  "exportId": 834831764,
+  "baseType": "",
+  "group": "基本",
+  "fields": [
+    {
+      "guid": "e142c266-351a-4e7a-a2aa-d6ada8946fa1",
+      "name": "IsSortByID",
+      "alias": "按ID排序",
+      "typeGuid": "___bool___",
+      "dataId": 389183138
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [
+    {
+      "guid": "6b292114-a718-4293-a778-0e7f017e136e",
+      "name": "Out",
+      "alias": "触发",
+      "exportId": 966802114,
+      "dataId": 966802114
+    }
+  ],
+  "inParams": [],
+  "width": 150.0,
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    966802114,
+    389183138
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "description": "脚本的唯一入口\n按ID排序是指按照ID的顺序执行节点，而不是默认的guid排序",
+  "bgColor": 4294901760
+}

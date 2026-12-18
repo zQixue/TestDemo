@@ -1,0 +1,11 @@
+{
+  "guid": "eda601d5-f5e4-4b3a-ab28-55f65fef26a1",
+  "name": "TestRouge",
+  "alias": "测试肉鸽",
+  "exportId": 166001838,
+  "group": "肉鸽",
+  "category": "player",
+  "tagSet": {
+    "tagGuids": []
+  }
+}

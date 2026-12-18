@@ -1,0 +1,57 @@
+[          binary version code : 934000198 ]     uint32 | 934000198             
+[ script name : AddBuffWeapon __string len ]       int8 | 13                    
+[                         __string content ]     string | AddBuffWeapon         
+[                    script id : 166001838 ]     uint32 | 166001838             
+[               script hash id : 166001838 ]     uint32 | 166001838             
+[               agent script var count : 0 ]     uint32 | 0                     
+[                     script var count : 0 ]     uint32 | 0                     
+[                           node count : 5 ]     uint32 | 5                     
+[                              node id : 1 ]     uint32 |     1                 
+[                    node type : 834831764 ]     uint32 |     834831764         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                               IsSortByID ]      uint8 |     0                 
+[                 out port id == 966802114 ]     uint32 |     966802114         
+[                            op link count ]     uint32 |     1                 
+[                                  node id ]     uint32 |         13            
+[                                  port id ]     uint32 |         362328972     
+[                             node id : 14 ]     uint32 |     14                
+[                    node type : 561881673 ]     uint32 |     561881673         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                         union type : Int ]      uint8 |     101               
+[                                        a ]      int32 |     0                 
+[                         union type : Int ]      uint8 |     101               
+[                                        b ]      int32 |     -1                
+[                 in param id == 459095287 ]     uint32 |     459095287         
+[                  ip a.a,link count == -1 ]      int32 |     -1                
+[                 in param id == 774942250 ]     uint32 |     774942250         
+[                  ip b.b,link count == -1 ]      int32 |     -1                
+[                              node id : 4 ]     uint32 |     4                 
+[                    node type : 263245418 ]     uint32 |     263245418         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                              node id : 6 ]     uint32 |     6                 
+[                    node type : 359418202 ]     uint32 |     359418202         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                 out port id == 930553456 ]     uint32 |     930553456         
+[             op True.True,link count == 0 ]      int32 |     0                 
+[                 out port id == 922879540 ]     uint32 |     922879540         
+[                            op link count ]     uint32 |     1                 
+[                                  node id ]     uint32 |         4             
+[                                  port id ]     uint32 |         730635047     
+[                 in param id == 627291807 ]     uint32 |     627291807         
+[  ip Condition.Condition,link count == -1 ]      int32 |     -1                
+[                             node id : 13 ]     uint32 |     13                
+[                    node type : 359418202 ]     uint32 |     359418202         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                 out port id == 930553456 ]     uint32 |     930553456         
+[             op True.True,link count == 0 ]      int32 |     0                 
+[                 out port id == 922879540 ]     uint32 |     922879540         
+[           op False.False,link count == 0 ]      int32 |     0                 
+[                 in param id == 627291807 ]     uint32 |     627291807         
+[                                  node id ]      int32 |         14            
+[                                 param id ]     uint32 |         292675055     
+[                         module count : 0 ]     uint32 | 0                     

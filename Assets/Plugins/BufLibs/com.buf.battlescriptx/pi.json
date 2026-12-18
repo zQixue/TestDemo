@@ -1,0 +1,15 @@
+{
+    "ToolVersion": "0.2.0",
+    "GUID": "973e6274-a975-42a8-a3d1-eba4614d623c",
+    "Name": "com.buf.battlescriptx",
+    "PackageName": "com.buf.battlescriptx",
+    "Visible": true,
+    "Version": {
+        "major": 0,
+        "minor": 2,
+        "patch": 6,
+        "isPreview": false,
+        "Description": "\r\n# 战斗编辑器 flutter 版本\r\n\r\n该版本的状态编辑器复刻于 buf 中Unity内实现的编辑器\r\n由flutter编写，独立的exe工具\r\n\r\n## 工具位置\r\nhttp://192.168.60.60/svn/MUF/mufproj/branches/Android_Development_3.0/Tools/battleEditor \r\n\r\n## 区别\r\n- 导出数据以及结点触发代码和unity内置版本有区别，不能通用\r\n- 结点参数支持List和Map\r\n- 导出支持自定义（Liquid语法）\r\n\r\n如果需要使用状态编辑器，可评估自由选择编辑器版本\r\n\r\n##change log\r\n###0.2.6 [2020-8-14]\r\n添加行为树框架，实现大刀王五 巡逻-追敌-攻击 的demo \r\n\r\n###0.2.5 [2020-8-6]\r\n添加运行时和unity的交互，支持运行时编辑参数并应用到unity，实时展示\r\n\r\n",
+        "Dependences": []
+    }
+}

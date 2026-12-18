@@ -1,0 +1,29 @@
+{
+  "guid": "92dce82d-f34f-477b-b735-ce0f1458710f",
+  "name": "End",
+  "alias": "行为树结束",
+  "exportId": 263245418,
+  "baseType": "",
+  "group": "基本",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "0f206800-8bf2-4eec-b269-08f708ec6fe4",
+      "name": "In",
+      "exportId": 730635047
+    }
+  ],
+  "outPorts": [],
+  "inParams": [],
+  "width": 150.0,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    966802114
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "description": "脚本的唯一入口",
+  "bgColor": 4294901760
+}

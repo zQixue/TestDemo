@@ -1,0 +1,56 @@
+{
+  "guid": "c07573cd-39ee-4b3d-afee-5f0c4b4c5ba2",
+  "name": "InfiniteLoop",
+  "alias": "无限循环",
+  "exportId": 749181613,
+  "baseType": "",
+  "group": "逻辑",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "ad51c69f-9c61-44cf-bb8c-6b9980b96ab0",
+      "name": "In",
+      "exportId": 841984252
+    },
+    {
+      "guid": "39f2e29a-f670-407e-ad4e-7689874ab526",
+      "name": "Next",
+      "exportId": 212945558
+    },
+    {
+      "guid": "e02a7928-bf05-430a-b940-83308903b087",
+      "name": "Stop",
+      "alias": "结束循环",
+      "exportId": 717564145
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "dcaf1bde-0e0d-4c60-bc28-76a73d1c1ccf",
+      "name": "Tick",
+      "exportId": 51475832,
+      "dataId": 1066723598
+    },
+    {
+      "guid": "15f19295-7ccd-44ee-a220-34c2af57a00b",
+      "name": "Done",
+      "exportId": 682049348,
+      "dataId": 6360138
+    }
+  ],
+  "inParams": [],
+  "width": 120.0,
+  "isSystemNode": true,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    317340445,
+    634070142,
+    1066723598,
+    6360138
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "description": "第一次执行和后续执行的时间轴顺序会有所不同，必要时需要舍弃第一次执行"
+}

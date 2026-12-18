@@ -1,0 +1,66 @@
+[          binary version code : 934000198 ]     uint32 | 934000198             
+[ script name : CharlieDogModule __string len ]       int8 | 16                    
+[                         __string content ]     string | CharlieDogModule      
+[                     script id : 40773773 ]     uint32 | 40773773              
+[                script hash id : 40773773 ]     uint32 | 40773773              
+[               agent script var count : 0 ]     uint32 | 0                     
+[                     script var count : 0 ]     uint32 | 0                     
+[                           node count : 5 ]     uint32 | 5                     
+[                              node id : 2 ]     uint32 |     2                 
+[                    node type : 175323930 ]     uint32 |     175323930         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                         union type : Int ]      uint8 |     101               
+[                                        a ]      int32 |     0                 
+[                         union type : Int ]      uint8 |     101               
+[                                        b ]      int32 |     1                 
+[                in param id == 1002806373 ]     uint32 |     1002806373        
+[                  ip a.a,link count == -1 ]      int32 |     -1                
+[                in param id == 1007289376 ]     uint32 |     1007289376        
+[                  ip b.b,link count == -1 ]      int32 |     -1                
+[                              node id : 8 ]     uint32 |     8                 
+[                    node type : 175323930 ]     uint32 |     175323930         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                         union type : Int ]      uint8 |     101               
+[                                        a ]      int32 |     0                 
+[                         union type : Int ]      uint8 |     101               
+[                                        b ]      int32 |     6                 
+[                in param id == 1002806373 ]     uint32 |     1002806373        
+[                  ip a.a,link count == -1 ]      int32 |     -1                
+[                in param id == 1007289376 ]     uint32 |     1007289376        
+[                  ip b.b,link count == -1 ]      int32 |     -1                
+[                             node id : 12 ]     uint32 |     12                
+[                    node type : 359418202 ]     uint32 |     359418202         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                 out port id == 930553456 ]     uint32 |     930553456         
+[             op True.True,link count == 0 ]      int32 |     0                 
+[                 out port id == 922879540 ]     uint32 |     922879540         
+[           op False.False,link count == 0 ]      int32 |     0                 
+[                 in param id == 627291807 ]     uint32 |     627291807         
+[                                  node id ]      int32 |         8             
+[                                 param id ]     uint32 |         238767015     
+[                             node id : 11 ]     uint32 |     11                
+[                    node type : 359418202 ]     uint32 |     359418202         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                 out port id == 930553456 ]     uint32 |     930553456         
+[                            op link count ]     uint32 |     1                 
+[                                  node id ]     uint32 |         12            
+[                                  port id ]     uint32 |         362328972     
+[                 out port id == 922879540 ]     uint32 |     922879540         
+[           op False.False,link count == 0 ]      int32 |     0                 
+[                 in param id == 627291807 ]     uint32 |     627291807         
+[                                  node id ]      int32 |         5             
+[                                 param id ]     uint32 |         838589631     
+[                              node id : 5 ]     uint32 |     5                 
+[                     node type : 85347451 ]     uint32 |     85347451          
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                 in param id == 603067719 ]     uint32 |     603067719         
+[        ip Input1.Input1,link count == -1 ]      int32 |     -1                
+[                  in param id == 38664858 ]     uint32 |     38664858          
+[                                  node id ]      int32 |         2             
+[                                 param id ]     uint32 |         238767015     
+[                         module count : 0 ]     uint32 | 0                     

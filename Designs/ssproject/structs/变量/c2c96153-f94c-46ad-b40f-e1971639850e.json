@@ -1,0 +1,67 @@
+{
+  "guid": "c2c96153-f94c-46ad-b40f-e1971639850e",
+  "name": "ulongListContain",
+  "alias": "ulong列表包含",
+  "exportId": 150346749,
+  "baseType": "",
+  "group": "变量",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "8d7d7562-61af-446c-a146-27aefbed2335",
+      "name": "In",
+      "exportId": 811772422
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "be6d4e4b-112e-453d-b4af-95f168eb48b5",
+      "name": "True",
+      "exportId": 885925519,
+      "dataId": 159334357
+    },
+    {
+      "guid": "7015537c-c7da-4c42-ab01-7ae5caa916ce",
+      "name": "False",
+      "exportId": 471800708,
+      "dataId": 816491105
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "3fd761e3-73ea-481a-aa69-f1ade5d7529b",
+      "name": "list",
+      "alias": "容器",
+      "exportId": 414081502,
+      "paramType": "List<ulong>",
+      "dataId": 1015205024
+    },
+    {
+      "guid": "fa5a0604-a0af-464c-858c-211cda53d536",
+      "name": "value",
+      "alias": "值",
+      "exportId": 952884318,
+      "paramType": "ulong",
+      "dataId": 615400445
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    896303589,
+    983905599,
+    838656566,
+    1015205024,
+    286900612,
+    470414559,
+    1046584580,
+    592880129,
+    327321623,
+    615400445,
+    159334357,
+    816491105
+  ],
+  "outParams": [],
+  "syncFields": []
+}

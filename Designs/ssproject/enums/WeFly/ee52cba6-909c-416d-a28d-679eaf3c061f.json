@@ -1,0 +1,113 @@
+{
+  "guid": "ee52cba6-909c-416d-a28d-679eaf3c061f",
+  "name": "BulletParam",
+  "alias": "子弹参数",
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "5da0bf8e-41af-4329-bcce-c6af723af253",
+      "name": "SpeedRatio",
+      "alias": "速度系数",
+      "exportId": 0
+    },
+    {
+      "guid": "de2951da-a8fd-42ea-9806-97b1b3833219",
+      "name": "MaxLockRotationSpeed",
+      "alias": "最大索敌角速度",
+      "exportId": 1
+    },
+    {
+      "guid": "55379af2-d796-4f06-998c-e74e663ee6d0",
+      "name": "PenetrateAttackInterval",
+      "alias": "穿透攻击间隔(ms)",
+      "exportId": 2
+    },
+    {
+      "guid": "5415f1bb-56a4-4435-9644-c2f2be002dad",
+      "name": "RotatingBallCdTime",
+      "alias": "旋转球恢复时间(ms)",
+      "exportId": 3
+    },
+    {
+      "guid": "89478397-d21f-403c-88fe-0b78729f9d64",
+      "name": "DamageAttenuation",
+      "alias": "伤害衰减",
+      "exportId": 4
+    },
+    {
+      "guid": "1da08cf5-6f22-4e9c-ac31-890b9d352481",
+      "name": "PenetrateTimes",
+      "alias": "穿透次数",
+      "exportId": 5
+    },
+    {
+      "guid": "65c079e8-57c9-499f-9130-217e1c7a868a",
+      "name": "MaxAttenuationTimes",
+      "alias": "最大伤害衰减次数",
+      "exportId": 6
+    },
+    {
+      "guid": "31b50b1e-03ae-4ef3-938d-3ed867b18958",
+      "name": "MaxHitTimes",
+      "alias": "最大命中敌人数",
+      "exportId": 7
+    },
+    {
+      "guid": "ed772797-18b4-4fce-896d-9f398e4cc6a2",
+      "name": "Speed",
+      "alias": "速度值",
+      "exportId": 8
+    },
+    {
+      "guid": "dbe22cd7-cac8-44fc-9c9e-760ce7f1f8a3",
+      "name": "LifeTime",
+      "alias": "子弹生命时长",
+      "exportId": 9
+    },
+    {
+      "guid": "af5dadc3-78cc-49bf-aa82-ffbc630aa844",
+      "name": "Rotate",
+      "alias": "子弹旋转",
+      "exportId": 10
+    },
+    {
+      "guid": "c3181ddd-0b28-48ee-bb5c-11e6339fc52a",
+      "name": "PenetrateResetable",
+      "alias": "子弹穿透可重置",
+      "exportId": 11
+    },
+    {
+      "guid": "5b057f45-9da5-4434-aef0-9af4cd05f27d",
+      "name": "RotationSpeedRatio",
+      "alias": "旋转速度倍率",
+      "exportId": 12
+    },
+    {
+      "guid": "11dd0203-3cac-4f4b-ad8c-9fb6a18979da",
+      "name": "LifeTimeAddition",
+      "alias": "子弹生命时长增量",
+      "exportId": 13
+    },
+    {
+      "guid": "b5184c98-bab5-418a-bded-5a64a1a04881",
+      "name": "PenetrateBaseRatio",
+      "alias": "穿透倍率: 1/10000",
+      "exportId": 14
+    },
+    {
+      "guid": "e3b881cb-ac97-4b4a-a920-6b8591cd66d8",
+      "name": "BulletLayer",
+      "alias": "子弹层级",
+      "exportId": 15
+    },
+    {
+      "guid": "c9507097-bb93-4162-8756-6c7a20dd1800",
+      "name": "acceSpeed",
+      "alias": "加速度",
+      "exportId": 16
+    }
+  ],
+  "group": "WeFly"
+}

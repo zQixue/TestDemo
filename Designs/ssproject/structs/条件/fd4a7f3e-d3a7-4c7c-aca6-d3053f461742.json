@@ -1,0 +1,55 @@
+{
+  "guid": "fd4a7f3e-d3a7-4c7c-aca6-d3053f461742",
+  "name": "Condition",
+  "alias": "条件判断",
+  "exportId": 359418202,
+  "baseType": "",
+  "group": "条件",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "d4bdbab0-55cc-4752-8084-1ba2c2b3c5c1",
+      "name": "In",
+      "exportId": 362328972
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "efd960a2-d00b-4e30-be1a-0c1b249f1438",
+      "name": "True",
+      "alias": "真",
+      "exportId": 930553456,
+      "dataId": 930553456
+    },
+    {
+      "guid": "ababf320-faab-4f2a-ba5b-d18665e764ac",
+      "name": "False",
+      "alias": "假",
+      "exportId": 922879540,
+      "dataId": 922879540
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "1973b5cf-439d-45ef-a7aa-8958e4c02595",
+      "name": "Condition",
+      "alias": "条件",
+      "exportId": 627291807,
+      "paramType": "bool",
+      "dataId": 627291807
+    }
+  ],
+  "width": 120.0,
+  "isSystemNode": true,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    627291807,
+    930553456,
+    922879540
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "bgColor": 4294901760
+}

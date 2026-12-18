@@ -1,0 +1,11 @@
+{
+  "guid": "c8cf9b93-601f-4841-8c86-dcd0c7516088",
+  "name": "TestModule",
+  "alias": "测试模块",
+  "exportId": 40773773,
+  "group": "",
+  "isModule": true,
+  "tagSet": {
+    "tagGuids": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "guid": "197d44f1-c102-45cd-a8d9-9d0916648bf0",
+  "name": "VarGroup",
+  "alias": "变量组",
+  "exportId": 245545184,
+  "baseType": "",
+  "group": "变量",
+  "fields": [
+    {
+      "guid": "4c0842ff-55ef-4ef2-865e-e2d039da92c9",
+      "name": "name",
+      "alias": "组名",
+      "typeGuid": "___string___",
+      "dataId": 690649482
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [],
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    690649482,
+    45925475,
+    786845125,
+    887339786,
+    74263170
+  ],
+  "outParams": [
+    {
+      "guid": "f8f35ee7-1cc0-4729-885a-a0ae754a127f",
+      "name": "handle",
+      "alias": "组",
+      "exportId": 342933874,
+      "paramType": "string"
+    }
+  ],
+  "syncFields": []
+}

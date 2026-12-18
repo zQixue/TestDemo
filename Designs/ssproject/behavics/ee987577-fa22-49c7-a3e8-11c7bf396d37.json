@@ -1,0 +1,36 @@
+{
+  "guid": "ee987577-fa22-49c7-a3e8-11c7bf396d37",
+  "name": "SkillAgent",
+  "alias": "技能代理",
+  "exportId": 313346220,
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "fields": {
+    "28261853-3d25-43bd-8aaa-b863816fa7ab": {
+      "guid": "28261853-3d25-43bd-8aaa-b863816fa7ab",
+      "name": "PlayerID",
+      "alias": "玩家ID",
+      "index": 0,
+      "exportId": 396933642
+    },
+    "c8def490-ea32-4119-ba9a-392915f55417": {
+      "guid": "c8def490-ea32-4119-ba9a-392915f55417",
+      "name": "Row",
+      "alias": "行",
+      "index": 1,
+      "exportId": 336654698
+    },
+    "cdac974d-8e11-4bd7-9b0c-58dbe976318b": {
+      "guid": "cdac974d-8e11-4bd7-9b0c-58dbe976318b",
+      "name": "Col",
+      "alias": "列",
+      "index": 2,
+      "exportId": 1022709410
+    }
+  },
+  "methods": {},
+  "group": "技能",
+  "exportPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\statescript\\common\\agent",
+  "namespace": "WE.Battle"
+}

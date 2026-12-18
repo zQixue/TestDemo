@@ -1,0 +1,36 @@
+{
+  "guid": "432e790a-d1c0-4efc-b934-23709df52093",
+  "name": "Direction",
+  "alias": "方向",
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "9b73ed7f-3c1d-4b5d-a540-b7368eb07dbf",
+      "name": "Up",
+      "exportId": 0
+    },
+    {
+      "guid": "2f57fc49-4ee2-4f46-b36d-98e5b97436e9",
+      "name": "Down",
+      "exportId": 1
+    },
+    {
+      "guid": "95d6be16-7695-41ea-bc5b-33a21c628350",
+      "name": "Left",
+      "exportId": 2
+    },
+    {
+      "guid": "5a964d2f-0670-402f-b272-8dfb8658064c",
+      "name": "Right",
+      "exportId": 3
+    },
+    {
+      "guid": "3c04a456-e087-40de-b091-736792226ae5",
+      "name": "Center",
+      "exportId": 4
+    }
+  ],
+  "group": "WeFly"
+}

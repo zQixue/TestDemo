@@ -1,0 +1,11 @@
+{
+  "guid": "c0c6057b-92f0-4be6-89ea-d203401fc176",
+  "name": "StoryTalk",
+  "alias": "测试剧情对话",
+  "exportId": 540228764,
+  "group": "剧情",
+  "category": "tutorial",
+  "tagSet": {
+    "tagGuids": []
+  }
+}

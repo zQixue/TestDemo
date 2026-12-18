@@ -1,0 +1,48 @@
+{
+  "guid": "ab26f081-4bf8-4234-9195-f7b55f4e3420",
+  "name": "Float",
+  "alias": "浮点值",
+  "exportId": 1055498866,
+  "baseType": "",
+  "group": "基本",
+  "fields": [
+    {
+      "guid": "9b461134-c579-4e24-bd40-49a526468625",
+      "name": "value",
+      "alias": "值",
+      "exportId": 181503843,
+      "typeGuid": "___float___",
+      "dataId": 181503843
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [],
+  "width": 100.0,
+  "isLogicNode": false,
+  "isViewNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    181503843
+  ],
+  "outParams": [
+    {
+      "guid": "873096a3-b68d-48c3-95a8-ee8432366424",
+      "name": "FloatOut",
+      "alias": "Float",
+      "exportId": 874435800,
+      "paramType": "float"
+    },
+    {
+      "guid": "818a360f-0fbb-4d06-9cf1-cc639d811986",
+      "name": "UnionOut",
+      "alias": "Union",
+      "exportId": 161736878,
+      "paramType": "Union"
+    }
+  ],
+  "syncFields": [],
+  "bgColor": 4292162612
+}

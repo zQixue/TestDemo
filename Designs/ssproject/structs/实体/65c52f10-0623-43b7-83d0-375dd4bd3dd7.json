@@ -1,0 +1,47 @@
+{
+  "guid": "65c52f10-0623-43b7-83d0-375dd4bd3dd7",
+  "name": "GetEntityPos",
+  "alias": "获得实体位置",
+  "exportId": 77280866,
+  "baseType": "",
+  "group": "实体",
+  "fields": [],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "ec24a5c1-48dd-4832-8489-0e3506f122b3",
+      "name": "EntityID",
+      "alias": "实体ID",
+      "exportId": 253145622,
+      "paramType": "ulong",
+      "dataId": 253145622
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    730255377,
+    941706574,
+    321718863,
+    508903431,
+    245914427,
+    975994247,
+    194658142,
+    121496636,
+    253145622
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [
+    {
+      "guid": "e360e49a-9ed2-4bc5-8a34-9125b41c2b72",
+      "name": "EntityPos",
+      "alias": "Entity位置",
+      "exportId": 9528695,
+      "paramType": "Fix64Vector2"
+    }
+  ],
+  "syncFields": []
+}

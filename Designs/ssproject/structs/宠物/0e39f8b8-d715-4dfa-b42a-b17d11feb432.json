@@ -1,0 +1,146 @@
+{
+  "guid": "0e39f8b8-d715-4dfa-b42a-b17d11feb432",
+  "name": "PetGenerateFlameColliderBox",
+  "alias": "生成火焰特效碰撞框（测试宠物）",
+  "exportId": 622558666,
+  "baseType": "",
+  "group": "宠物",
+  "fields": [
+    {
+      "guid": "5b4b4d33-97d0-4bb5-abf0-c683b7863f2c",
+      "name": "CloneDuration",
+      "alias": "生成火焰的持续时间(/1000)",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 929226796
+    },
+    {
+      "guid": "50fa5592-fbb7-4038-9c1b-d9dee57d13f4",
+      "name": "Width",
+      "alias": "碰撞框矩形宽",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 527217769
+    },
+    {
+      "guid": "b1d1ee9a-7b37-4db1-b435-428c1c61fbbc",
+      "name": "Height",
+      "alias": "碰撞框矩形高",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 224393790
+    },
+    {
+      "guid": "11a896d0-dc85-4619-a831-9955908bbae4",
+      "name": "OffsetX",
+      "alias": "碰撞框偏移X",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 464473108
+    },
+    {
+      "guid": "af63ba56-7e1c-4eba-bb63-3fb57f53f3f3",
+      "name": "OffsetY",
+      "alias": "碰撞框偏移Y",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 220556575
+    },
+    {
+      "guid": "980b917a-1758-4c27-8380-e29fd7ebd740",
+      "name": "EffectIDList",
+      "alias": "火焰资源ID列表(随机一个)",
+      "typeGuid": "___list___",
+      "dataId": 372519503
+    },
+    {
+      "guid": "7c364965-c104-4bc4-9b39-1230f74502e4",
+      "name": "DamageDuration",
+      "alias": "伤害间隔（/1000）",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 4223180
+    },
+    {
+      "guid": "8cf96df8-6fee-47e3-b7d7-ffcdd819aab4",
+      "name": "IntersectionSummonID",
+      "alias": "交叉点召唤物ID",
+      "dataId": 983630095
+    },
+    {
+      "guid": "abfa461d-aae8-4b76-8e46-daf4b1a8fbd2",
+      "name": "CollisionBeforeNum",
+      "alias": "交叉碰撞前数量",
+      "dataId": 507656798
+    },
+    {
+      "guid": "3d6afee5-c666-48da-99bd-b20b5ae809d5",
+      "name": "CollisionAfterNum",
+      "alias": "交叉碰撞后数量",
+      "dataId": 445371111
+    },
+    {
+      "guid": "4dd607ee-3820-4506-a4d3-4508e7b3769f",
+      "name": "DamageCoefficient",
+      "alias": "伤害系数（/10000）",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 833478805
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "4588e37d-95c7-4514-bd76-0f4cb59f0bdc",
+      "name": "In",
+      "exportId": 998876645
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "5eddccdf-a65f-422e-8717-37ed307a2682",
+      "name": "Out",
+      "exportId": 213992954,
+      "dataId": 750967604
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "dcb77e38-98a1-4bd6-8f89-a03663cfa23d",
+      "name": "DamageCoefficient",
+      "alias": "伤害系数（/10000）",
+      "exportId": 314219908,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "bindFieldGuid": "4dd607ee-3820-4506-a4d3-4508e7b3769f",
+      "dataId": 314219908
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    419994345,
+    464473108,
+    750967604,
+    386713508,
+    775585757,
+    527217769,
+    224393790,
+    220556575,
+    339980466,
+    50242547,
+    926644783,
+    728107189,
+    232011184,
+    727581455,
+    4223180,
+    970822922,
+    983630095,
+    929226796,
+    583014378,
+    507656798,
+    445371111,
+    372519503,
+    314219908,
+    833478805
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [],
+  "syncFields": [],
+  "description": "太阳神火龙果宠物的生成火焰碰撞框节点",
+  "bgColor": 4294917120,
+  "withUpdateLogic": true
+}

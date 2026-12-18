@@ -1,0 +1,62 @@
+{
+  "guid": "4f5a04e7-62a6-4e2e-b782-fdfbd836a0da",
+  "name": "CompareInt",
+  "alias": "比较大小(int)",
+  "exportId": 475153333,
+  "baseType": "",
+  "group": "计算",
+  "fields": [
+    {
+      "guid": "4b4f61f0-52fc-499d-b647-6c9a2b5989b0",
+      "name": "a",
+      "dataId": 200769393
+    },
+    {
+      "guid": "17e1f56c-bd2f-497a-bd56-c0009424f07b",
+      "name": "b",
+      "dataId": 840206227
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "980c6a40-db76-46da-b105-b57e09bef140",
+      "name": "a",
+      "exportId": 354794872,
+      "paramType": "int",
+      "bindFieldGuid": "4b4f61f0-52fc-499d-b647-6c9a2b5989b0",
+      "dataId": 216684728
+    },
+    {
+      "guid": "09680652-fbb5-46ad-910f-e537c187ad6e",
+      "name": "b",
+      "exportId": 480235403,
+      "paramType": "int",
+      "bindFieldGuid": "17e1f56c-bd2f-497a-bd56-c0009424f07b",
+      "dataId": 322139034
+    }
+  ],
+  "width": 150.0,
+  "isSystemNode": true,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    200769393,
+    840206227,
+    216684728,
+    322139034
+  ],
+  "outParams": [
+    {
+      "guid": "6e025c39-1124-4d42-8827-2051eebe4d36",
+      "name": "result",
+      "alias": "比较结果",
+      "exportId": 784595220,
+      "paramType": "bool"
+    }
+  ],
+  "syncFields": [],
+  "description": "比较两个整数大小\n如果a < b返回true，否则返回false"
+}

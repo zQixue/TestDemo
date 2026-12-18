@@ -1,0 +1,113 @@
+{
+  "guid": "2ef67478-7eae-42de-9580-9e9b27045490",
+  "name": "VarFP",
+  "alias": "FP变量",
+  "exportId": 286024579,
+  "baseType": "",
+  "group": "变量",
+  "fields": [
+    {
+      "guid": "8b98358f-cff2-4cf8-979c-e0c5b614c024",
+      "name": "name",
+      "alias": "变量名",
+      "typeGuid": "___string___",
+      "dataId": 690649482
+    },
+    {
+      "guid": "20e20148-b465-4e1d-b5a2-36f45fa78b06",
+      "name": "varId",
+      "alias": "变量Id",
+      "dataId": 140767335
+    },
+    {
+      "guid": "b0446032-f388-402d-9abc-df8a233bddbe",
+      "name": "value",
+      "alias": "值",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 45925475
+    },
+    {
+      "guid": "8bf559a3-3419-49c6-a4d6-13259080cf0f",
+      "name": "default",
+      "alias": "默认值",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 177542673
+    },
+    {
+      "guid": "18f18de8-0835-4a06-a980-bc010ce9a262",
+      "name": "group",
+      "alias": "变量组",
+      "typeGuid": "___string___",
+      "dataId": 455782014
+    },
+    {
+      "guid": "fc531cdd-9512-4830-bfc1-9ab71aa4e969",
+      "name": "isGlobal",
+      "alias": "全局",
+      "typeGuid": "___bool___",
+      "dataId": 107510510
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "bd2c4f6e-7a43-4e01-b939-5bf338b8b73c",
+      "name": "Set",
+      "alias": "赋值",
+      "exportId": 503382797
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "603f7b86-ed8c-4d3e-bd24-efedaf924f6c",
+      "name": "Out",
+      "exportId": 537385692,
+      "dataId": 786845125
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "6e53cd94-55a6-4344-829a-4ca677bccf06",
+      "name": "group",
+      "alias": "变量组",
+      "exportId": 293638797,
+      "paramType": "string",
+      "bindFieldGuid": "18f18de8-0835-4a06-a980-bc010ce9a262",
+      "dataId": 643021891
+    },
+    {
+      "guid": "d661d231-69a0-449a-8a7c-95d7d25640ee",
+      "name": "value",
+      "alias": "值",
+      "exportId": 312636406,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "bindFieldGuid": "b0446032-f388-402d-9abc-df8a233bddbe",
+      "dataId": 397312057
+    }
+  ],
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    690649482,
+    45925475,
+    786845125,
+    643021891,
+    455782014,
+    397312057,
+    140767335,
+    107510510,
+    177542673
+  ],
+  "outParams": [
+    {
+      "guid": "10ae7186-6209-4d90-84a1-5fefb64dde4d",
+      "name": "Value",
+      "alias": "获取值",
+      "exportId": 119448883,
+      "paramType": "Microsoft.MathLibs.Math.FP"
+    }
+  ],
+  "syncFields": [],
+  "description": "这个节点的out在全局第一帧就会出来，要注意"
+}

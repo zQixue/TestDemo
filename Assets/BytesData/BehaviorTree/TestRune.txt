@@ -1,0 +1,9 @@
+[          binary version code : 934000198 ]     uint32 | 934000198             
+[ script name : AviatorEkkoPassiveRune1 __string len ]       int8 | 23                    
+[                         __string content ]     string | AviatorEkkoPassiveRune1  
+[                    script id : 271156300 ]     uint32 | 271156300             
+[               script hash id : 271156300 ]     uint32 | 271156300             
+[               agent script var count : 0 ]     uint32 | 0                     
+[                     script var count : 0 ]     uint32 | 0                     
+[                           node count : 0 ]     uint32 | 0                     
+[                         module count : 0 ]     uint32 | 0                     

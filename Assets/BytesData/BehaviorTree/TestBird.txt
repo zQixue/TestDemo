@@ -1,0 +1,44 @@
+[          binary version code : 934000198 ]     uint32 | 934000198             
+[      script name : TestBird __string len ]       int8 | 8                     
+[                         __string content ]     string | TestBird              
+[                    script id : 160170369 ]     uint32 | 160170369             
+[               script hash id : 160170369 ]     uint32 | 160170369             
+[               agent script var count : 0 ]     uint32 | 0                     
+[                     script var count : 0 ]     uint32 | 0                     
+[                           node count : 4 ]     uint32 | 4                     
+[                             node id : 13 ]     uint32 |     13                
+[                    node type : 519659095 ]     uint32 |     519659095         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                                     time ]      int64 |     356482285         
+[                 out port id == 932226152 ]     uint32 |     932226152         
+[                            op link count ]     uint32 |     1                 
+[                                  node id ]     uint32 |         2             
+[                                  port id ]     uint32 |         730635047     
+[                 in param id == 132698193 ]     uint32 |     132698193         
+[            ip time.time,link count == -1 ]      int32 |     -1                
+[                              node id : 1 ]     uint32 |     1                 
+[                    node type : 834831764 ]     uint32 |     834831764         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                               IsSortByID ]      uint8 |     0                 
+[                 out port id == 966802114 ]     uint32 |     966802114         
+[                            op link count ]     uint32 |     1                 
+[                                  node id ]     uint32 |         4             
+[                                  port id ]     uint32 |         286496607     
+[                              node id : 4 ]     uint32 |     4                 
+[                    node type : 519659095 ]     uint32 |     519659095         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                                     time ]      int64 |     1610612736        
+[                 out port id == 932226152 ]     uint32 |     932226152         
+[                            op link count ]     uint32 |     1                 
+[                                  node id ]     uint32 |         13            
+[                                  port id ]     uint32 |         286496607     
+[                 in param id == 132698193 ]     uint32 |     132698193         
+[            ip time.time,link count == -1 ]      int32 |     -1                
+[                              node id : 2 ]     uint32 |     2                 
+[                    node type : 263245418 ]     uint32 |     263245418         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                         module count : 0 ]     uint32 | 0                     

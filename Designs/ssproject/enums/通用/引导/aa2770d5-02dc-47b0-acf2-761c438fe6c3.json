@@ -1,0 +1,36 @@
+{
+  "guid": "aa2770d5-02dc-47b0-acf2-761c438fe6c3",
+  "name": "GuideFingerAnimation",
+  "alias": "引导手指动画",
+  "exportId": 385192763,
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "00e75ec3-b26c-4854-9135-762d0bfdd727",
+      "name": "Click_rightup",
+      "alias": "右上",
+      "exportId": 2
+    },
+    {
+      "guid": "f04c3df7-f212-4ca6-9c18-feece809c30a",
+      "name": "Click_rightdown",
+      "alias": "右下",
+      "exportId": 3
+    },
+    {
+      "guid": "e92416ac-9a08-4f9b-b337-53b507c61056",
+      "name": "Click_leftup",
+      "alias": "左上",
+      "exportId": 4
+    },
+    {
+      "guid": "cadd811d-fe35-41d4-b9a8-d0e3cc9a3079",
+      "name": "Click_leftdown",
+      "alias": "左下",
+      "exportId": 5
+    }
+  ],
+  "group": "通用/引导"
+}

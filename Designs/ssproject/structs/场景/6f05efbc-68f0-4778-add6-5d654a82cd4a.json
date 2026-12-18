@@ -1,0 +1,111 @@
+{
+  "guid": "6f05efbc-68f0-4778-add6-5d654a82cd4a",
+  "name": "MapArea",
+  "alias": "场景大小",
+  "exportId": 472493761,
+  "baseType": "",
+  "group": "场景",
+  "fields": [],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    419994345,
+    464473108,
+    750967604,
+    386713508,
+    775585757,
+    527217769,
+    224393790,
+    181824756,
+    316300167,
+    556941444,
+    744967029,
+    364777504,
+    891848268,
+    472885921,
+    866308005,
+    638916957,
+    97582779
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [
+    {
+      "guid": "cbc9c614-6c69-47fc-a994-44862bdeb821",
+      "name": "MapMaxX",
+      "alias": "MapMaxX(战场最大x值)",
+      "exportId": 699650864,
+      "paramType": "Microsoft.MathLibs.Math.FP"
+    },
+    {
+      "guid": "09c41fb2-b811-4629-8b8e-a3131d785b6d",
+      "name": "MapMinX",
+      "alias": "MapMinX(战场最小x值)",
+      "exportId": 200824935,
+      "paramType": "Microsoft.MathLibs.Math.FP"
+    },
+    {
+      "guid": "bea483bf-349c-4665-9251-52785c28845a",
+      "name": "MapMaxY",
+      "alias": "MapMaxY(战场最大y值)",
+      "exportId": 633761908,
+      "paramType": "Microsoft.MathLibs.Math.FP"
+    },
+    {
+      "guid": "483d2bd9-29a1-4b93-b548-562655a3293d",
+      "name": "MapMinY",
+      "alias": "MapMinY(战场最小y值)",
+      "exportId": 364421987,
+      "paramType": "Microsoft.MathLibs.Math.FP"
+    },
+    {
+      "guid": "838f9d22-bf2d-437f-a6e0-30170d5e6816",
+      "name": "MapCenterX",
+      "alias": "MapCenterX(战场中心x值)",
+      "exportId": 284284725,
+      "paramType": "Microsoft.MathLibs.Math.FP"
+    },
+    {
+      "guid": "de70d894-c9bd-48c8-b734-34d9e19b49ca",
+      "name": "MapCenterY",
+      "alias": "MapCenterY(战场中心y值)",
+      "exportId": 1046445676,
+      "paramType": "Microsoft.MathLibs.Math.FP"
+    },
+    {
+      "guid": "d9a0ca28-e15f-435d-a20c-cd839e5e8c8c",
+      "name": "BulletAreaTop",
+      "alias": "子弹区域MapMaxY",
+      "exportId": 124195844,
+      "paramType": "Microsoft.MathLibs.Math.FP"
+    },
+    {
+      "guid": "4d0c5595-62aa-4485-978c-a8fb3a156d01",
+      "name": "BulletAreaBottom",
+      "alias": "子弹区域MapMinY",
+      "exportId": 234908040,
+      "paramType": "Microsoft.MathLibs.Math.FP"
+    },
+    {
+      "guid": "1d6f1f15-1b0d-4f79-9b9c-7b5185a58b4c",
+      "name": "BulletWidthOffset",
+      "alias": "子弹宽度",
+      "exportId": 71691943,
+      "paramType": "Microsoft.MathLibs.Math.FP"
+    },
+    {
+      "guid": "bc2fb8fe-0648-4cde-94f2-ede25ebd15ef",
+      "name": "TopBloodArea",
+      "alias": "血条顶部偏移值",
+      "exportId": 6616701,
+      "paramType": "Microsoft.MathLibs.Math.FP"
+    }
+  ],
+  "syncFields": [],
+  "description": "\n",
+  "bgColor": 4294917120
+}

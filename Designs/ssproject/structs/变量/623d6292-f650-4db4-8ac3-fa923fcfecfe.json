@@ -1,0 +1,50 @@
+{
+  "guid": "623d6292-f650-4db4-8ac3-fa923fcfecfe",
+  "name": "VarFP2Int",
+  "alias": "定点数转Int",
+  "exportId": 981740800,
+  "baseType": "",
+  "group": "变量",
+  "fields": [],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "105863c1-d1e4-4ea8-be43-4f30d96f1e56",
+      "name": "input",
+      "alias": "输入参数",
+      "exportId": 217154747,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "dataId": 551243918
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    690649482,
+    45925475,
+    786845125,
+    578531534,
+    590639501,
+    662495043,
+    371540320,
+    524883243,
+    275953220,
+    506934747,
+    32631832,
+    551243918,
+    239358991,
+    785577098,
+    515935595
+  ],
+  "outParams": [
+    {
+      "guid": "41e56e31-44e0-4f1a-af6e-410cfccaf859",
+      "name": "output",
+      "alias": "输出参数",
+      "exportId": 845489790
+    }
+  ],
+  "syncFields": []
+}

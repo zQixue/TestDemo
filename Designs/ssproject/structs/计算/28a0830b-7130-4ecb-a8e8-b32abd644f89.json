@@ -1,0 +1,63 @@
+{
+  "guid": "28a0830b-7130-4ecb-a8e8-b32abd644f89",
+  "name": "Modulo",
+  "alias": "A%B 取余",
+  "exportId": 1062004885,
+  "baseType": "",
+  "group": "计算",
+  "fields": [
+    {
+      "guid": "4be08d10-e3c0-4e3e-a4a9-be07bf5236a5",
+      "name": "a",
+      "typeGuid": "___union___",
+      "dataId": 407541492
+    },
+    {
+      "guid": "1e33ea5e-b88b-4c2c-bc88-7e355be7c321",
+      "name": "b",
+      "typeGuid": "___union___",
+      "dataId": 253645801
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "3aac5abf-62c0-4a20-9b1c-4628d5e2757f",
+      "name": "a",
+      "exportId": 982241490,
+      "paramType": "Union",
+      "bindFieldGuid": "4be08d10-e3c0-4e3e-a4a9-be07bf5236a5",
+      "dataId": 982241490
+    },
+    {
+      "guid": "8711e79a-8340-403f-bc50-1e9f9ba220c7",
+      "name": "b",
+      "exportId": 377884832,
+      "paramType": "Union",
+      "bindFieldGuid": "1e33ea5e-b88b-4c2c-bc88-7e355be7c321",
+      "dataId": 377884832
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    982241490,
+    377884832,
+    407541492,
+    253645801
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [
+    {
+      "guid": "9ccc58ef-c9f9-4f01-bc5a-19e5963b5bde",
+      "name": "result",
+      "alias": "余",
+      "exportId": 643159892,
+      "paramType": "Union"
+    }
+  ],
+  "syncFields": []
+}

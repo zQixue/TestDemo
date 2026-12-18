@@ -1,0 +1,44 @@
+using System;
+using System.IO;
+using System.Collections.Generic;
+
+using System.Collections;
+using com.buf.battlescriptx;
+#if __CSharpLua__
+using Union = System.Object;
+#endif
+using BehaviorTree.Enum;
+
+namespace com.buf.battlescriptx
+{
+	[StateScriptAttribute(1018373847u)]
+	public partial class BTParallelData : BehavicBaseData
+	{
+
+		public OutPort Port_Out = new OutPort();
+
+        public override void CollectTriggerInInfo(StateScriptNode trigger , StateScript script)
+        {
+
+			Port_Out.CollectTriggerInInfo(trigger , script);
+
+        }
+
+		public override void Load(BinaryReader br)
+		{
+			base.Load(br);
+
+			Port_Out.Load(br);
+
+		}
+
+		#if UNITY_EDITOR && !BATTLE_LOGIC_ONLY
+    	public override void OnInspectorGUI()
+    	{
+
+    	}
+    	#endif
+
+	}
+
+}

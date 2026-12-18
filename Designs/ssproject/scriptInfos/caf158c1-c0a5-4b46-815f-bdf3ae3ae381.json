@@ -1,0 +1,11 @@
+{
+  "guid": "caf158c1-c0a5-4b46-815f-bdf3ae3ae381",
+  "name": "TestPassiveWeaponMonster",
+  "alias": "测试僚机",
+  "exportId": 858216538,
+  "group": "僚机",
+  "category": "player",
+  "tagSet": {
+    "tagGuids": []
+  }
+}

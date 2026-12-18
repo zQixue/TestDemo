@@ -1,0 +1,53 @@
+{
+  "guid": "69860424-ab6c-4293-83d4-f7ee8aea598d",
+  "name": "ScriptController",
+  "alias": "脚本控制",
+  "exportId": 864869498,
+  "baseType": "",
+  "group": "基本",
+  "fields": [
+    {
+      "guid": "92ca095d-debb-4295-9b38-99cf8cf33a30",
+      "name": "script",
+      "alias": "脚本",
+      "exportId": 80490307,
+      "typeGuid": "___script___",
+      "dataId": 80490307
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "237fd52c-110b-4de1-bbd6-e121e66ffc36",
+      "name": "Pause",
+      "alias": "暂停",
+      "exportId": 768963715
+    },
+    {
+      "guid": "79700208-7769-4685-842b-6a5ffecf8a97",
+      "name": "Resume",
+      "alias": "恢复",
+      "exportId": 476873157
+    }
+  ],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "e7bc5379-9927-4bc8-89f2-cb783b6ae04e",
+      "name": "Entity",
+      "alias": "作用实例",
+      "exportId": 100470298,
+      "paramType": "StateScriptEntity",
+      "dataId": 100470298
+    }
+  ],
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    80490307,
+    100470298
+  ],
+  "outParams": [],
+  "syncFields": []
+}

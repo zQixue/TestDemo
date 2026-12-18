@@ -1,0 +1,114 @@
+{
+  "guid": "ec82dbfe-188b-40b5-a831-38be3806fb98",
+  "name": "VarFixVector2",
+  "alias": "FixVec2变量",
+  "exportId": 9011103,
+  "baseType": "",
+  "group": "变量",
+  "fields": [
+    {
+      "guid": "0d133e99-d1a6-44dd-8d5d-d78e6bca7d2a",
+      "name": "name",
+      "alias": "变量名",
+      "typeGuid": "___string___",
+      "dataId": 690649482
+    },
+    {
+      "guid": "fd9d1850-1395-483f-9c4c-789bf5a8980d",
+      "name": "varId",
+      "alias": "变量Id",
+      "dataId": 371540320,
+      "defaultValue": -1
+    },
+    {
+      "guid": "279e91e9-8287-4d8c-b6f9-7f3b7b4cead0",
+      "name": "valuex",
+      "alias": "x值",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 45925475
+    },
+    {
+      "guid": "d0ea1d18-df30-49df-a65a-d000663bb806",
+      "name": "valuey",
+      "alias": "y值",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 506934747
+    },
+    {
+      "guid": "83126d0f-bbee-450e-8f2e-5166af1c50f7",
+      "name": "group",
+      "alias": "变量组",
+      "typeGuid": "___string___",
+      "dataId": 578531534
+    },
+    {
+      "guid": "addc2da6-062a-466d-8a5e-de125a48a4b9",
+      "name": "isGlobal",
+      "alias": "全局",
+      "typeGuid": "___bool___",
+      "dataId": 524883243
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "5f8d2daf-8ae9-4a97-a36e-fe83bff57b42",
+      "name": "Set",
+      "alias": "赋值",
+      "exportId": 198638233
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "18c0a101-6aa7-418d-9abc-7be3e4314572",
+      "name": "Out",
+      "exportId": 355250285,
+      "dataId": 786845125
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "7af64ff3-3f2e-44f5-837b-0b550dda9c85",
+      "name": "valuex",
+      "alias": "x值",
+      "exportId": 899440164,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "bindFieldGuid": "279e91e9-8287-4d8c-b6f9-7f3b7b4cead0",
+      "dataId": 662495043
+    },
+    {
+      "guid": "f71c5db6-0e6f-42d3-b585-f88c3216bd4c",
+      "name": "valuey",
+      "alias": "y值",
+      "exportId": 32631832,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "bindFieldGuid": "d0ea1d18-df30-49df-a65a-d000663bb806",
+      "dataId": 32631832
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    690649482,
+    45925475,
+    786845125,
+    578531534,
+    590639501,
+    662495043,
+    371540320,
+    524883243,
+    275953220,
+    506934747,
+    32631832
+  ],
+  "outParams": [
+    {
+      "guid": "df8b85b5-6dfb-470d-b45f-8146cfea72c8",
+      "name": "Value",
+      "alias": "获取值",
+      "exportId": 757119286,
+      "paramType": "Fix64Vector2"
+    }
+  ],
+  "syncFields": []
+}

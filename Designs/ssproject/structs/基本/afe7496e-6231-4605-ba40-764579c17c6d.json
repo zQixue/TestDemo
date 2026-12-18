@@ -1,0 +1,49 @@
+{
+  "guid": "afe7496e-6231-4605-ba40-764579c17c6d",
+  "name": "Blocker",
+  "alias": "断路器",
+  "exportId": 888685212,
+  "baseType": "",
+  "group": "基本",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "5f101ddd-37e4-4ed1-9cf2-000ed50dbc8d",
+      "name": "In",
+      "exportId": 53141894
+    },
+    {
+      "guid": "289431e5-1932-4ebf-b367-c4b00d56edf2",
+      "name": "Unblock",
+      "alias": "解开断路",
+      "exportId": 139622657
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "dd92d455-cd29-45a1-9c6d-62d319a8f5a1",
+      "name": "Out",
+      "exportId": 352140714,
+      "dataId": 352140714
+    }
+  ],
+  "inParams": [],
+  "width": 140.0,
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    352140714
+  ],
+  "outParams": [
+    {
+      "guid": "f8dd755e-2126-4280-964a-b29e306b1a34",
+      "name": "IsBlocked",
+      "alias": "阻塞",
+      "exportId": 867283316,
+      "paramType": "bool"
+    }
+  ],
+  "syncFields": []
+}

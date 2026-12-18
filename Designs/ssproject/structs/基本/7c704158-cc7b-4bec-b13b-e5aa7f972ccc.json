@@ -1,0 +1,46 @@
+{
+  "guid": "7c704158-cc7b-4bec-b13b-e5aa7f972ccc",
+  "name": "WaitingMultiToOne",
+  "alias": "等待汇集器",
+  "exportId": 295001689,
+  "baseType": "",
+  "group": "基本",
+  "fields": [
+    {
+      "guid": "a214924a-758a-46ce-98d8-0be07b4bdb6d",
+      "name": "Num",
+      "alias": "汇入数量",
+      "dataId": 805934997
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "cbb6f6ae-087a-4662-a3d9-6e1cffa5f26f",
+      "name": "In",
+      "exportId": 1016186724
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "dbc326a6-7065-4710-953b-91eb4cbd5783",
+      "name": "Out",
+      "exportId": 13870263,
+      "dataId": 535700294
+    }
+  ],
+  "inParams": [],
+  "width": 140.0,
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    535700294,
+    685153944,
+    805934997
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "description": "将多路数据的输入，等待全部完成后，汇集到一起进行输出",
+  "withUpdateLogic": true
+}

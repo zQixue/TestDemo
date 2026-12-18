@@ -1,0 +1,32 @@
+{
+  "guid": "5c9392f2-b73f-4744-96e9-532b87490d21",
+  "name": "Module",
+  "alias": "模块",
+  "exportId": 888941447,
+  "baseType": "",
+  "group": "基本",
+  "fields": [
+    {
+      "guid": "89e6eb69-e57f-43dd-93fa-a9cf047947c6",
+      "name": "module",
+      "alias": "模块脚本",
+      "exportId": 267472313,
+      "typeGuid": "___script___",
+      "dataId": 267472313
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [],
+  "width": 300.0,
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    267472313
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "bgColor": 4279511506
+}

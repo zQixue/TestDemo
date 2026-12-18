@@ -1,0 +1,65 @@
+{
+  "guid": "03f51b36-8213-4d98-a707-75a8ad1cf84c",
+  "name": "WaitBulletFirstCollisionEvent",
+  "alias": "等待子弹第一次击中事件",
+  "exportId": 952448841,
+  "baseType": "",
+  "group": "肉鸽",
+  "fields": [
+    {
+      "guid": "bd9eb7f1-f97b-44b5-ba7b-5ea31ee12f05",
+      "name": "CD",
+      "alias": "冷却时间",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 133444856
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "728da4d8-b96f-4df9-a4a5-1fac5e812436",
+      "name": "In",
+      "exportId": 789328310
+    },
+    {
+      "guid": "59a888b2-d69e-446b-b360-d9d8b92390e9",
+      "name": "Stop",
+      "exportId": 1028679439
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "f51e8cb7-e8ec-41cb-88d3-da2c6eb76aaa",
+      "name": "Out",
+      "exportId": 841282594,
+      "dataId": 460987875
+    }
+  ],
+  "inParams": [],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    184256479,
+    364935595,
+    598710136,
+    834086897,
+    990519277,
+    214327472,
+    460987875,
+    578667950,
+    133444856
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [
+    {
+      "guid": "19a60ed4-4d5a-4ed6-85a5-9e065a939df4",
+      "name": "MonsterEntityID",
+      "alias": "击中怪物EntityID",
+      "exportId": 3512285
+    }
+  ],
+  "syncFields": [],
+  "bgColor": 4282612211,
+  "withUpdateLogic": true
+}

@@ -1,0 +1,63 @@
+{
+  "guid": "c3481531-045f-451f-b02a-f2d355827c36",
+  "name": "Add",
+  "alias": "A+B",
+  "exportId": 864796424,
+  "baseType": "",
+  "group": "计算",
+  "fields": [
+    {
+      "guid": "3f48a0da-f946-4ceb-8ddb-2edff3c9a779",
+      "name": "a",
+      "typeGuid": "___union___",
+      "dataId": 200769393
+    },
+    {
+      "guid": "cc01f811-9865-4a89-9b10-95bebcc6df89",
+      "name": "b",
+      "typeGuid": "___union___",
+      "dataId": 840206227
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "3b5b1fd9-ff18-4849-88e5-47bb4fac34d3",
+      "name": "a",
+      "exportId": 216684728,
+      "paramType": "Union",
+      "bindFieldGuid": "3f48a0da-f946-4ceb-8ddb-2edff3c9a779",
+      "dataId": 216684728
+    },
+    {
+      "guid": "356bcd36-0754-445b-9597-a20edfd400b2",
+      "name": "b",
+      "exportId": 322139034,
+      "paramType": "Union",
+      "bindFieldGuid": "cc01f811-9865-4a89-9b10-95bebcc6df89",
+      "dataId": 322139034
+    }
+  ],
+  "width": 150.0,
+  "isSystemNode": true,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    200769393,
+    840206227,
+    216684728,
+    322139034
+  ],
+  "outParams": [
+    {
+      "guid": "94593815-630d-48bc-8160-8651739dc90b",
+      "name": "result",
+      "alias": "和",
+      "exportId": 283523799,
+      "paramType": "Union"
+    }
+  ],
+  "syncFields": []
+}

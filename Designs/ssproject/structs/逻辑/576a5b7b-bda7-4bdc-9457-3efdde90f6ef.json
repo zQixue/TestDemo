@@ -1,0 +1,68 @@
+{
+  "guid": "576a5b7b-bda7-4bdc-9457-3efdde90f6ef",
+  "name": "Loop",
+  "alias": "循环",
+  "exportId": 833721390,
+  "baseType": "",
+  "group": "逻辑",
+  "fields": [
+    {
+      "guid": "19fdaec8-1014-415e-849e-945bbdcc6517",
+      "name": "count",
+      "alias": "循环次数",
+      "exportId": 317340445,
+      "dataId": 317340445
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "229964d0-34a0-4805-ab2b-4c47fbfcba00",
+      "name": "In",
+      "exportId": 218448153
+    },
+    {
+      "guid": "ef8ef5fa-0bab-4ed1-9935-619b1f981f96",
+      "name": "Next",
+      "exportId": 188386067
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "12ca6c6a-efcf-4c8e-8bcc-c1b7835849e7",
+      "name": "Tick",
+      "exportId": 1066723598,
+      "dataId": 1066723598
+    },
+    {
+      "guid": "10e4f67e-1d57-45a8-9e99-6038aaa269a6",
+      "name": "Done",
+      "exportId": 6360138,
+      "dataId": 6360138
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "87b7c783-002b-4cd2-93af-0362f12429f8",
+      "name": "count",
+      "alias": "循环次数",
+      "exportId": 634070142,
+      "paramType": "int",
+      "bindFieldGuid": "19fdaec8-1014-415e-849e-945bbdcc6517",
+      "dataId": 634070142
+    }
+  ],
+  "width": 120.0,
+  "isSystemNode": true,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    317340445,
+    634070142,
+    1066723598,
+    6360138
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "description": "第一次执行和后续执行的时间轴顺序会有所不同，必要时需要舍弃第一次执行"
+}

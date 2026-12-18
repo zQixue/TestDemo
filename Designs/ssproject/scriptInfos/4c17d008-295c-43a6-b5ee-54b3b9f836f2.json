@@ -1,0 +1,11 @@
+{
+  "guid": "4c17d008-295c-43a6-b5ee-54b3b9f836f2",
+  "name": "TestAttack",
+  "alias": "测试角色大招",
+  "exportId": 715079468,
+  "group": "主角",
+  "category": "player",
+  "tagSet": {
+    "tagGuids": []
+  }
+}

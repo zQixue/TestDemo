@@ -1,0 +1,51 @@
+{
+  "guid": "24c2701a-a847-4ed7-a1ad-f16549fd6c57",
+  "name": "ClearWeaponHitCount",
+  "alias": "清除武器累计击中次数",
+  "exportId": 402182915,
+  "baseType": "",
+  "group": "武器",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "3b56bd02-d591-4b11-9c9a-4b7b1f2397c7",
+      "name": "In",
+      "exportId": 847842692
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "e168ae19-8120-4556-83d6-f5c42d61eb56",
+      "name": "Out",
+      "exportId": 716806555,
+      "dataId": 989431088
+    }
+  ],
+  "inParams": [],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    730255377,
+    941706574,
+    321718863,
+    625967219,
+    92928100,
+    989431088,
+    791130201,
+    863209809,
+    699378222,
+    114609633,
+    862308021,
+    202392551,
+    590831318,
+    773482430,
+    721514936,
+    697395363,
+    271864790
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [],
+  "syncFields": []
+}

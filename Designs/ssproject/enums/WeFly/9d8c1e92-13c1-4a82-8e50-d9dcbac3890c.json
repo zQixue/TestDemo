@@ -1,0 +1,75 @@
+{
+  "guid": "9d8c1e92-13c1-4a82-8e50-d9dcbac3890c",
+  "name": "BulletHomingType",
+  "alias": "子弹追踪类型",
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "089b3261-94d6-4835-bdaf-4e49b9652a3f",
+      "name": "Line",
+      "alias": "直线",
+      "enumValue": 0
+    },
+    {
+      "guid": "8a886006-77c7-49db-9939-6d7b07534fd7",
+      "name": "TargetOnce",
+      "alias": "追踪一次",
+      "exportId": 1
+    },
+    {
+      "guid": "4f192693-d637-4915-9092-7f39695e1bbc",
+      "name": "TargetUpdate",
+      "alias": "追踪更新",
+      "exportId": 2
+    },
+    {
+      "guid": "73c90c85-01db-46b9-acff-7d14bb821a74",
+      "name": "MoveAlong",
+      "alias": "沿当前方向",
+      "exportId": 3
+    },
+    {
+      "guid": "07d0f5fe-1014-46b7-a5ab-dfd28f8ca35f",
+      "name": "BoundNormal",
+      "alias": "垂直于版边",
+      "exportId": 4,
+      "hint": "最近版边的法线方向"
+    },
+    {
+      "guid": "2e6377bf-cb86-43ee-8f62-5061ca238495",
+      "name": "SourceTrackingUpdate",
+      "alias": "追踪发射者（追到后死亡）",
+      "exportId": 5,
+      "hint": "子弹会飞向发射者"
+    },
+    {
+      "guid": "ba2e54b4-167f-49fa-909e-638be25177c0",
+      "name": "TargetDifferentEnemy",
+      "alias": "追踪更新（优先不同的敌人）",
+      "exportId": 6,
+      "hint": "当敌人大于1个时，会优先不同的敌人"
+    },
+    {
+      "guid": "3a196322-1708-4444-8835-a01383971621",
+      "name": "SourceTrackingUpdateNoDead",
+      "alias": "追踪发射者（不死亡）",
+      "exportId": 7,
+      "hint": "子弹飞向发射者（到达后不死亡）"
+    },
+    {
+      "guid": "35e39015-bde3-477a-8727-c6c7d2fba290",
+      "name": "TargetOnceBoss",
+      "alias": "追踪一次(优先Boss)",
+      "exportId": 8
+    },
+    {
+      "guid": "77324b95-0aac-45d8-a03c-03958aef51ae",
+      "name": "TargetUpdateBoss",
+      "alias": "追踪更新(优先Boss)",
+      "exportId": 9
+    }
+  ],
+  "group": "WeFly"
+}

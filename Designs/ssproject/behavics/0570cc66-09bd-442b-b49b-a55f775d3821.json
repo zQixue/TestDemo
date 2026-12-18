@@ -1,0 +1,28 @@
+{
+  "guid": "0570cc66-09bd-442b-b49b-a55f775d3821",
+  "name": "MonsterAgent",
+  "alias": "怪物Agent",
+  "exportId": 873618679,
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "fields": {
+    "a4c00bc4-7702-4777-96f7-b7e752a729c2": {
+      "guid": "a4c00bc4-7702-4777-96f7-b7e752a729c2",
+      "name": "MonsterID",
+      "alias": "怪物ID",
+      "index": 0,
+      "exportId": 425847338
+    },
+    "fd4d9f14-d0af-4966-9b4d-575f06a4ebd5": {
+      "guid": "fd4d9f14-d0af-4966-9b4d-575f06a4ebd5",
+      "name": "PathID",
+      "alias": "路径ID",
+      "index": 1,
+      "exportId": 939222971
+    }
+  },
+  "methods": {},
+  "exportPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\agent",
+  "namespace": "WE.Battle.Logic"
+}

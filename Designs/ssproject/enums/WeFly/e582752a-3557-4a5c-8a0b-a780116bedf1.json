@@ -1,0 +1,53 @@
+{
+  "guid": "e582752a-3557-4a5c-8a0b-a780116bedf1",
+  "name": "CollisionLayer",
+  "alias": "碰撞层级",
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "f0c27ba0-7b48-41af-8753-62b0b2036c12",
+      "name": "Cat1",
+      "alias": "主角",
+      "enumValue": 1
+    },
+    {
+      "guid": "f50bdcef-dfb5-4940-bcf5-b2249d5369c4",
+      "name": "Cat2",
+      "alias": "怪物",
+      "enumValue": 2
+    },
+    {
+      "guid": "59cacc55-c1fd-41dc-8086-5ccd25af6d3a",
+      "name": "Cat3",
+      "alias": "怪物子弹",
+      "enumValue": 4
+    },
+    {
+      "guid": "8035f6bd-79a2-4708-9c90-45e2bcd23b31",
+      "name": "Cat4",
+      "alias": "主角子弹",
+      "enumValue": 8
+    },
+    {
+      "guid": "0c1dea68-6a06-40fa-9445-1ba5d48d0b6b",
+      "name": "Cat5",
+      "alias": "符文道具",
+      "enumValue": 16
+    },
+    {
+      "guid": "ac5d941b-58e5-4ff5-83dc-1a332f6edc2c",
+      "name": "Cat6",
+      "alias": "拍碰撞(已失效)",
+      "enumValue": 32
+    },
+    {
+      "guid": "a5bd2b16-75d8-4bd3-afa3-85827e76053b",
+      "name": "Cat7",
+      "alias": "玩家和敌人都生效",
+      "enumValue": 64
+    }
+  ],
+  "group": "WeFly"
+}

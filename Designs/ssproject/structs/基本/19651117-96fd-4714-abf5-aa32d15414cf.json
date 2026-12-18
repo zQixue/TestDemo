@@ -1,0 +1,63 @@
+{
+  "guid": "19651117-96fd-4714-abf5-aa32d15414cf",
+  "name": "FrameWaiting",
+  "alias": "固定帧等待",
+  "exportId": 511796329,
+  "baseType": "",
+  "group": "基本",
+  "fields": [
+    {
+      "guid": "c5c58b5d-6120-4625-9df7-3f07c1166559",
+      "name": "TargetFrameNum",
+      "alias": "目标帧数",
+      "dataId": 239010532,
+      "highlightEdit": true
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "e0258ddf-84e5-4dec-803e-393598264e54",
+      "name": "In",
+      "exportId": 65882183
+    },
+    {
+      "guid": "8dc15b03-d453-4adb-b6c6-d7318c03358c",
+      "name": "Stop",
+      "exportId": 246827415
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "d6e53dc5-108c-481b-afd1-4122decaf116",
+      "name": "Finished",
+      "exportId": 860289170,
+      "dataId": 932226152
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "4f3fe5f1-b33d-4597-9d94-368dd8914407",
+      "name": "time",
+      "alias": "等待时长(S)",
+      "exportId": 344670451,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "dataId": 132698193
+    }
+  ],
+  "width": 140.0,
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    239010532,
+    932226152,
+    132698193,
+    331112217
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "description": "固定帧等待节点，1帧默认是0.02s执行一次",
+  "bgColor": 4284204613,
+  "withUpdateLogic": true
+}

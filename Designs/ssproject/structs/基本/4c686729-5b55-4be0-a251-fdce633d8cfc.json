@@ -1,0 +1,40 @@
+{
+  "guid": "4c686729-5b55-4be0-a251-fdce633d8cfc",
+  "name": "StopWaiting",
+  "alias": "停止等待",
+  "exportId": 688661388,
+  "baseType": "",
+  "group": "基本",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "ca9298ab-582a-4ce8-841f-d0fd948297bc",
+      "name": "In",
+      "exportId": 970297636
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "b2a536e3-1370-4665-8ac6-9fb19e5d2361",
+      "name": "Out",
+      "exportId": 145205476,
+      "dataId": 932226152
+    }
+  ],
+  "inParams": [],
+  "width": 140.0,
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    239010532,
+    932226152,
+    132698193
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "description": "等待时间外部值每帧都在更新输入，不能直接接入，需要先用别的节点转为固定值",
+  "bgColor": 4284204613,
+  "withUpdateLogic": true
+}

@@ -1,0 +1,23 @@
+{
+  "guid": "7308db13-aa20-44c4-8cf8-1e7ca165b696",
+  "name": "GuideEnum",
+  "alias": "引导相关",
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "1b5ab1e8-7edd-4ca7-aba8-bea42831fd24",
+      "name": "Guide1",
+      "alias": "引导枚举1",
+      "exportId": 0
+    },
+    {
+      "guid": "1d43e2a1-1391-4835-a3e5-969fb7ea789d",
+      "name": "Guide2",
+      "alias": "引导枚举2",
+      "exportId": 1
+    }
+  ],
+  "group": "通用/引导枚举"
+}

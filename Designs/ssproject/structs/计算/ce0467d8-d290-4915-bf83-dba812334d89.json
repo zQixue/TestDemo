@@ -1,0 +1,64 @@
+{
+  "guid": "ce0467d8-d290-4915-bf83-dba812334d89",
+  "name": "Less",
+  "alias": "小于",
+  "exportId": 365061586,
+  "baseType": "",
+  "group": "计算",
+  "fields": [
+    {
+      "guid": "fbfca7d5-1357-40b9-bf1e-e10897121b46",
+      "name": "a",
+      "typeGuid": "___union___",
+      "dataId": 200769393
+    },
+    {
+      "guid": "9e71e708-108e-426f-a62e-805af3a9d2a5",
+      "name": "b",
+      "typeGuid": "___union___",
+      "dataId": 840206227
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "46437547-3ef7-4827-856a-474993c1743d",
+      "name": "a",
+      "exportId": 578678107,
+      "paramType": "Union",
+      "bindFieldGuid": "fbfca7d5-1357-40b9-bf1e-e10897121b46",
+      "dataId": 216684728
+    },
+    {
+      "guid": "4cb036a1-57f5-4cda-9349-867266b82879",
+      "name": "b",
+      "exportId": 190122161,
+      "paramType": "Union",
+      "bindFieldGuid": "9e71e708-108e-426f-a62e-805af3a9d2a5",
+      "dataId": 322139034
+    }
+  ],
+  "width": 150.0,
+  "isSystemNode": true,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    200769393,
+    840206227,
+    216684728,
+    322139034,
+    651668246
+  ],
+  "outParams": [
+    {
+      "guid": "94d9e4df-f564-4451-9dd4-2be1152ccda1",
+      "name": "result",
+      "alias": "比较结果",
+      "exportId": 413955490,
+      "paramType": "bool"
+    }
+  ],
+  "syncFields": []
+}

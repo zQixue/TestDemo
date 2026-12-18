@@ -1,0 +1,12 @@
+{
+  "guid": "958c968d-f402-49e3-a124-f4741b51b4d7",
+  "name": "SeasonCommon",
+  "alias": "赛季通用部分",
+  "exportId": 492801656,
+  "group": "引导",
+  "isModule": true,
+  "category": "tutorial",
+  "tagSet": {
+    "tagGuids": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "guid": "131b78c0-5591-42be-9e8c-da7f5ec4d943",
+  "name": "GetEntityLayer",
+  "alias": "获得实体的层级",
+  "exportId": 590403478,
+  "baseType": "",
+  "group": "实体",
+  "fields": [],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    730255377,
+    941706574,
+    321718863,
+    508903431,
+    245914427,
+    975994247,
+    194658142,
+    121496636,
+    253145622,
+    1020417083
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [
+    {
+      "guid": "25a1aa28-2301-4eb4-a11c-e92e7816e388",
+      "name": "Layer",
+      "alias": "层级",
+      "exportId": 850959154
+    }
+  ],
+  "syncFields": []
+}

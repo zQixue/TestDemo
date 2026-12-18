@@ -1,0 +1,76 @@
+{% if type == "___var___"%}
+{% if extraType == "INVALID"%}Var(INVALID){%endif%}
+{% if extraType == 0%}{{name}}{%endif%}
+{% if extraType == 1%}({{fieldType}})ss.GetScriptVar({{hash}}){%endif%}
+{% if extraType == 2%}(bb as I{{extra}}).{{name}}{%endif%}
+{%endif%}
+
+{% if type == "___param___"%}({{fieldType}})prms[{{index}}]{%if fieldType == "Vector2"%}.GetV2(){%endif%}{%if fieldType == "Vector3"%}.GetV3(){%endif%}{%endif%}
+{% if type == "___bool___"%}({{expr}}){%endif%}
+{% if type == "___return___"%}return (Union){{expr}};{%endif%}
+{% if type == "___condition___"%}({{expr}}){%endif%}
+{% if type == "___conditionexpr___"%}({{a}} {{op}} {{b}}){%endif%}
+{% if type == "___logic___"%}({{a}} {{op}} {{b}}){%endif%}
+{% if type == "___not___"%}(!{{expr}}){%endif%}
+{% if type == "___arithmetic___"%}({{a}} {{op}} {{b}}){%endif%}
+{% if type == "___minus___"%}(-{{expr}}){%endif%}
+{% if type == "___math___"%}{{mathFunc}}({{expr}}){%endif%}
+{% if type == "___constint___"%}{{val}}{%endif%}
+{% if type == "___constfloat___"%}{{val}}f{%endif%}
+{% if type == "___constbool___"%}{% if val == 0%}false{%else%}true{%endif%}{%endif%}
+
+{% if type == "___vector3___"%}new Vector3({{x}},{{y}},{{z}}){%endif%}
+{% if type == "___setVar___"%}
+{% if var.extraType == "INVALID"%}SetVar(INVALID){%endif%}
+{% if var.extraType == 0%}{{var.name}} = {{expr}};{%endif%}
+{% if var.extraType == 1%}ss.SetScriptVar({{var.hash}} , {{expr}});{%endif%}
+{% if var.extraType == 2%}(bb as I{{var.extra}}).{{var.name}}= {{expr}};{%endif%}
+{%endif%}
+{% if type == "___vector2___"%}new Vector2({{x}},{{y}}){%endif%}
+{% if type == "___dvector2___"%}new DVector2({{x}},{{y}},{{z}}){%endif%}
+{% if type == "___vector2d___"%}new Vector2d({{x}},{{y}},{{z}}){%endif%}
+{% if type == "___vector3d___"%}new Vector3d({{x}},{{y}},{{z}}){%endif%}
+
+
+
+{% if type == "___if___"%}if ({{expr}}) {
+{{block}}
+}
+{% for elseIf in elseIfs  %}else if ({{elseIf.expr}}){
+{{elseIf.block}}
+}{%endfor%}
+{% if lastElse != null%}else {
+{{lastElse}}
+}{%endif%}
+{%endif%}
+{% if type == "___for___"%}
+	{% if var.extraType == "INVALID"%}
+	for(INVALID)
+	{%endif%}
+	{% if var.extraType == 0%}
+	for ({{var.name}} = {{start}} ; {{var.name}} < {{end}} ; {{var.name}}={{var.name}} + 1){
+		{{block}}
+	}
+	{%endif%}
+	{% if var.extraType == 1%}
+	for (ss.SetScriptVar({{var.hash}}, {{start}}) ; ({{var.fieldType}})ss.GetScriptVar({{var.hash}}) < {{end}} ; ss.SetScriptVar({{var.hash}} ,({{var.fieldType}})ss.GetScriptVar({{var.hash}}) + 1){
+		{{block}}
+	}
+	{%endif%}	
+	{% if var.extraType == 2%}
+	for ((bb as I{{var.extra}}).{{var.name}} = {{start}} ; (bb as I{{var.extra}}).{{var.name}} < {{end}} ; (bb as I{{var.extra}}).{{var.name}} = (bb as I{{var.extra}}).{{var.name}} + 1){
+		{{block}}
+	}
+	{%endif%}	
+{%endif%}
+
+{% if type == "___while___"%}while({{expr}}){
+{{block}}
+};{%endif%}
+
+{% if type == "___do_while___"%}do{
+{{block}}
+}while({{expr}});{%endif%}
+
+
+

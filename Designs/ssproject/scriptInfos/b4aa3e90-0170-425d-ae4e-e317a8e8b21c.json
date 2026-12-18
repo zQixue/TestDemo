@@ -1,0 +1,11 @@
+{
+  "guid": "b4aa3e90-0170-425d-ae4e-e317a8e8b21c",
+  "name": "TestBird",
+  "alias": "测试怪物",
+  "exportId": 160170369,
+  "group": "怪物",
+  "category": "daemon",
+  "tagSet": {
+    "tagGuids": []
+  }
+}

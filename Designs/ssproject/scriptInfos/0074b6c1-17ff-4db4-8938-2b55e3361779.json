@@ -1,0 +1,11 @@
+{
+  "guid": "0074b6c1-17ff-4db4-8938-2b55e3361779",
+  "name": "TestBoom",
+  "alias": "测试武器",
+  "exportId": 525340710,
+  "group": "武器",
+  "category": "player",
+  "tagSet": {
+    "tagGuids": []
+  }
+}

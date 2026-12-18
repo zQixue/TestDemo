@@ -1,0 +1,73 @@
+{
+  "guid": "b1fad2da-e734-43bd-8f4b-a713500494e7",
+  "name": "CheckEntityDead",
+  "alias": "实体是否死亡",
+  "exportId": 16178468,
+  "baseType": "",
+  "group": "实体",
+  "fields": [
+    {
+      "guid": "61c96f41-0c1e-40d2-8a70-cc666f8a1627",
+      "name": "EntityType",
+      "alias": "实体类型",
+      "typeGuid": "22ef2a6d-2e29-43df-aabf-bb4dc10946bc",
+      "dataId": 754790777,
+      "defaultValue": "1d01ebb1-f25f-4f59-bb43-2c01fba4cbc3"
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "3c6c6e68-a67a-4845-8f7c-45249af699f7",
+      "name": "In",
+      "exportId": 236580475
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "b066254f-9fa0-46b4-b9dc-f070614f07d9",
+      "name": "Living",
+      "alias": " 活",
+      "exportId": 616047821,
+      "dataId": 616047821
+    },
+    {
+      "guid": "8b8135bd-4810-43be-a25a-9e6e0c965a61",
+      "name": "Dead",
+      "alias": "死",
+      "exportId": 212138076,
+      "dataId": 212138076
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "5d58ff2c-8219-4772-b77e-1005f46173e3",
+      "name": "EntityID",
+      "alias": "实体ID",
+      "exportId": 1003075453,
+      "paramType": "ulong",
+      "dataId": 1003075453
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    730255377,
+    941706574,
+    321718863,
+    508903431,
+    245914427,
+    975994247,
+    194658142,
+    121496636,
+    253145622,
+    1003075453,
+    754790777,
+    616047821,
+    212138076
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [],
+  "syncFields": []
+}

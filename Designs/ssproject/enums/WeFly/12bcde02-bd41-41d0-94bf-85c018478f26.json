@@ -1,0 +1,23 @@
+{
+  "guid": "12bcde02-bd41-41d0-94bf-85c018478f26",
+  "name": "DashType",
+  "alias": "冲刺类型",
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "fde7575a-3a60-4289-9cff-8730ac49ffbc",
+      "name": "ToTarget",
+      "alias": "向目标点冲刺",
+      "exportId": 0
+    },
+    {
+      "guid": "995a16a3-26a1-43e9-9d2f-52ea4da90563",
+      "name": "ByDirection",
+      "alias": "沿当前方向冲刺",
+      "exportId": 1
+    }
+  ],
+  "group": "WeFly"
+}

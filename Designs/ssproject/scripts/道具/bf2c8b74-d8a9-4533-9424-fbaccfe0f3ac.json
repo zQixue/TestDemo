@@ -1,0 +1,87 @@
+{
+  "guid": "d64d81eb-d905-46cc-b96b-037a91972a82",
+  "name": "AviatorEkkoPassiveRune1",
+  "alias": "飞行家艾克被动大招金色符文",
+  "exportId": 271156300,
+  "nodes": [
+    {
+      "guid": "15acfded-6402-4623-a2f2-d11a5c9a6acd",
+      "exportId": 5,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51120.0,
+      "y": 28768.0,
+      "fieldValues": {
+        "5b2e90de-3a65-4c7a-aaa4-98cb8a189008": {
+          "name": "事件名称",
+          "value": "飞行家艾克金色符文"
+        }
+      },
+      "fieldForceShow": {
+        "5b2e90de-3a65-4c7a-aaa4-98cb8a189008": true
+      },
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "25223d50-0b82-43bc-b9e7-f8ef551c34ba"
+    },
+    {
+      "guid": "2fd8c230-264e-4d62-b226-3a888cf8b456",
+      "exportId": 3,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 51490.0,
+      "y": 28736.0,
+      "fieldValues": {},
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "92dce82d-f34f-477b-b735-ce0f1458710f"
+    },
+    {
+      "guid": "3ad7c997-02c8-4f6f-b1be-442a3530176f",
+      "exportId": 1,
+      "dynamicFieldOutPorts": {},
+      "dynamicFieldInParams": {},
+      "x": 50750.0,
+      "y": 28760.0,
+      "fieldValues": {
+        "e142c266-351a-4e7a-a2aa-d6ada8946fa1": {
+          "name": "按ID排序",
+          "value": false
+        }
+      },
+      "fieldForceShow": {},
+      "sops": [],
+      "soports": [],
+      "moduleInterfaces": {},
+      "nodeTypeGuid": "26df0a68-ce9a-4250-a7de-fb4cd9856330"
+    }
+  ],
+  "portConnections": [
+    {
+      "guid": "15acfded-6402-4623-a2f2-d11a5c9a6acd_040e4931-a8f0-4fd2-98c8-fc67b3dc9239_2fd8c230-264e-4d62-b226-3a888cf8b456_0f206800-8bf2-4eec-b269-08f708ec6fe4",
+      "outNodeGuid": "15acfded-6402-4623-a2f2-d11a5c9a6acd",
+      "outPortGuid": "040e4931-a8f0-4fd2-98c8-fc67b3dc9239",
+      "inNodeGuid": "2fd8c230-264e-4d62-b226-3a888cf8b456",
+      "inPortGuid": "0f206800-8bf2-4eec-b269-08f708ec6fe4",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    },
+    {
+      "guid": "3ad7c997-02c8-4f6f-b1be-442a3530176f_6b292114-a718-4293-a778-0e7f017e136e_15acfded-6402-4623-a2f2-d11a5c9a6acd_37dd494e-519f-4242-ad03-eabee3e12f6a",
+      "outNodeGuid": "3ad7c997-02c8-4f6f-b1be-442a3530176f",
+      "outPortGuid": "6b292114-a718-4293-a778-0e7f017e136e",
+      "inNodeGuid": "15acfded-6402-4623-a2f2-d11a5c9a6acd",
+      "inPortGuid": "37dd494e-519f-4242-ad03-eabee3e12f6a",
+      "sopGuid": "",
+      "lineColor": 4278229452
+    }
+  ],
+  "paramConnections": [],
+  "scriptFields": [],
+  "nodeGroups": [],
+  "subScripts": [],
+  "overrideFieldValues": {}
+}

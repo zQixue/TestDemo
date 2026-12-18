@@ -1,0 +1,81 @@
+{
+  "guid": "004028ce-abf0-4f32-8f5d-bfad8cd4414c",
+  "name": "BlackBoardString",
+  "alias": "黑板变量String",
+  "exportId": 52004027,
+  "baseType": "",
+  "group": "通用",
+  "fields": [
+    {
+      "guid": "74defafb-9c51-4b52-8240-779bed0445fb",
+      "name": "VarName",
+      "alias": "变量名",
+      "typeGuid": "___string___",
+      "dataId": 527412741,
+      "defaultValue": ""
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "93d278b1-a28f-43ac-aafe-aaee28b5864a",
+      "name": "In",
+      "alias": "赋值",
+      "exportId": 295890655
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "d5332a7a-c4df-404f-bc01-455ba206dfdb",
+      "name": "Out",
+      "exportId": 645674414,
+      "dataId": 455732456
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "7b6458fd-d572-4741-9c7d-d4b3ecc3480a",
+      "name": "inParam",
+      "alias": "输入参数",
+      "exportId": 322748817,
+      "paramType": "string",
+      "dataId": 288533763
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    970478943,
+    946210973,
+    1038594399,
+    246568013,
+    118316687,
+    908718401,
+    9756903,
+    661025298,
+    336035311,
+    539922298,
+    70080736,
+    288533763,
+    822856060,
+    248443691,
+    760685094,
+    350411393,
+    855215109,
+    527412741,
+    455732456
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [
+    {
+      "guid": "cb4b4c97-157b-45ef-bb53-e348b24f96d3",
+      "name": "outParam",
+      "alias": "输出参数",
+      "exportId": 606414886,
+      "paramType": "string"
+    }
+  ],
+  "syncFields": [],
+  "bgColor": 4282612211
+}

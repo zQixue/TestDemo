@@ -1,0 +1,60 @@
+{
+  "guid": "a8d749f1-a3eb-4fcd-9a7c-3e2dcfa37574",
+  "name": "SubtractionInt",
+  "alias": "A-B(int)",
+  "exportId": 721536589,
+  "baseType": "",
+  "group": "计算",
+  "fields": [
+    {
+      "guid": "46120ba1-4180-4a9a-b79a-70415babba33",
+      "name": "a",
+      "dataId": 200769393
+    },
+    {
+      "guid": "63581baf-ceaf-4771-a925-b2d05c0f7909",
+      "name": "b",
+      "dataId": 840206227
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "9b0b0a82-f519-4446-9c33-7879421d3e69",
+      "name": "a",
+      "exportId": 358890990,
+      "paramType": "int",
+      "bindFieldGuid": "46120ba1-4180-4a9a-b79a-70415babba33",
+      "dataId": 216684728
+    },
+    {
+      "guid": "3993abb3-9015-4969-bd0e-dd87476a901e",
+      "name": "b",
+      "exportId": 748074604,
+      "paramType": "int",
+      "bindFieldGuid": "63581baf-ceaf-4771-a925-b2d05c0f7909",
+      "dataId": 322139034
+    }
+  ],
+  "width": 150.0,
+  "isSystemNode": true,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    200769393,
+    840206227,
+    216684728,
+    322139034
+  ],
+  "outParams": [
+    {
+      "guid": "b0422c26-5d3a-4f9e-a1c4-414f74b4109a",
+      "name": "result",
+      "alias": "差",
+      "exportId": 119288419
+    }
+  ],
+  "syncFields": []
+}

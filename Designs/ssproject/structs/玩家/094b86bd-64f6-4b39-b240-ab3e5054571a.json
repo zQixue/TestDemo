@@ -1,0 +1,143 @@
+{
+  "guid": "094b86bd-64f6-4b39-b240-ab3e5054571a",
+  "name": "PlayerCollisionBulletReflection",
+  "alias": "玩家碰撞怪物子弹反弹节点",
+  "exportId": 365266733,
+  "baseType": "",
+  "group": "玩家",
+  "fields": [
+    {
+      "guid": "66ea470d-e1ca-4884-acdc-1831ec22fdd1",
+      "name": "Radius",
+      "alias": "碰撞框半径",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 289240937
+    },
+    {
+      "guid": "e8eb1aec-6801-4f54-8638-30928fb5878d",
+      "name": "IsPinkBullet",
+      "alias": "粉弹是否反弹",
+      "typeGuid": "___bool___",
+      "dataId": 644541733
+    },
+    {
+      "guid": "1b891660-f6e7-46ce-b909-5f52298b4f21",
+      "name": "EffectID",
+      "alias": "特效ID",
+      "dataId": 615866656
+    },
+    {
+      "guid": "92071dfa-4d6b-4d77-a7de-95da852cf0b2",
+      "name": "OffestX",
+      "alias": "x轴偏移",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 254319184
+    },
+    {
+      "guid": "fadf7441-6ef4-4e98-a88e-e2a7e609f5e2",
+      "name": "OffestY",
+      "alias": "y轴偏移",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 769685746
+    },
+    {
+      "guid": "27332294-6c5d-4aac-9b3b-f996bf875a66",
+      "name": "IsEntity",
+      "alias": "是否挂载",
+      "typeGuid": "___bool___",
+      "dataId": 44750117
+    },
+    {
+      "guid": "493834fb-b54e-4e3e-a144-1e23d05008f8",
+      "name": "Duration",
+      "alias": "基础持续时间",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 907202353
+    },
+    {
+      "guid": "c457e92b-b8d6-46f3-bf17-9b7310aa3e92",
+      "name": "AddDuration",
+      "alias": "每次增加的时间（如果存在）",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 106268665
+    },
+    {
+      "guid": "00c3d3c3-efca-4a7c-8185-66527f5e3eb9",
+      "name": "RatioValue",
+      "alias": "倍率（/1000）",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 81669959
+    },
+    {
+      "guid": "3ec576a8-8b6d-46fb-92a9-930d82b06d48",
+      "name": "MaxDistance",
+      "alias": "最大距离(/1000)",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 284593264
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "099eeba1-9ad1-45f2-b49d-1cfcb817b8a7",
+      "name": "In",
+      "exportId": 222172058
+    },
+    {
+      "guid": "c23f03b5-a53f-4d7b-9785-e1c5f08e6b10",
+      "name": "Stop",
+      "exportId": 57841084
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "e38c015f-8016-447d-ba23-d98aec1231e7",
+      "name": "Out",
+      "exportId": 671290407,
+      "dataId": 265677296
+    }
+  ],
+  "inParams": [],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    1042962317,
+    371349734,
+    556815705,
+    317254058,
+    1063763336,
+    265677296,
+    489832980,
+    130140523,
+    289240937,
+    154891039,
+    644541733,
+    1030757843,
+    816327880,
+    80882981,
+    397029603,
+    429064761,
+    847848394,
+    245135555,
+    129575856,
+    763553247,
+    297686707,
+    237576011,
+    560138773,
+    615866656,
+    254319184,
+    769685746,
+    44750117,
+    907202353,
+    106268665,
+    81669959,
+    284593264
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [],
+  "syncFields": [],
+  "description": "玩家碰撞弹射\n说明：主要用于使怪物子弹碰到玩家需要反方向移动",
+  "bgColor": 4294917120,
+  "withUpdateLogic": true
+}

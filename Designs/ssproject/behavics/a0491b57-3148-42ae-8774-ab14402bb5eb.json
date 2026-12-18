@@ -1,0 +1,13 @@
+{
+  "guid": "a0491b57-3148-42ae-8774-ab14402bb5eb",
+  "name": "GameObject",
+  "alias": "Unity游戏对象",
+  "exportId": 921776209,
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "fields": {},
+  "methods": {},
+  "namespace": "UnityEngine",
+  "needExportCode": false
+}

@@ -1,0 +1,29 @@
+{
+  "guid": "0ae0ed4c-2d9b-4e05-ab23-d56bcdff1ef2",
+  "name": "TestEnum",
+  "alias": "测试枚举",
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "ee72fec0-2c89-478e-9e26-d53d6752aed4",
+      "name": "None",
+      "alias": "测试默认",
+      "enumValue": 0
+    },
+    {
+      "guid": "6b1c7cff-638d-476f-aa43-15901a6a4728",
+      "name": "Enum1",
+      "alias": "枚举1",
+      "enumValue": 1
+    },
+    {
+      "guid": "8085acb7-eccd-451b-a462-4a3cbb250c8e",
+      "name": "Enum2",
+      "alias": "枚举1",
+      "enumValue": 2
+    }
+  ],
+  "group": "通用/普通枚举"
+}

@@ -1,0 +1,77 @@
+{
+  "scripts": [],
+  "scriptTemplates": [
+    {
+      "guid": "ac6e9793-2d14-4a71-ae08-880b0db900b8",
+      "group": "",
+      "isTemplate": true
+    }
+  ],
+  "hidePort": true,
+  "groupSave": true,
+  "showScriptNameAtLast": false,
+  "exportTxtInfo": true,
+  "useObjectTable": true,
+  "useNewExportPathRule": true,
+  "forceSaveNodePosition": true,
+  "scriptModules": {},
+  "behavicAgentProject": {
+    "guid": "88f0c3ed-72e1-4dd7-bb27-5a468f0b5cc9",
+    "enums": {}
+  },
+  "globalScriptVars": {},
+  "resourceLists": {},
+  "tagCamp": {
+    "tags": {
+      "681b890b-3c60-41b5-ae65-192bbc21a7be": {
+        "guid": "681b890b-3c60-41b5-ae65-192bbc21a7be",
+        "name": "AI",
+        "alias": "AI"
+      },
+      "fba63b07-f831-4b58-a585-39202aa1b078": {
+        "guid": "fba63b07-f831-4b58-a585-39202aa1b078",
+        "name": "test"
+      }
+    }
+  },
+  "csharpConfig": {
+    "defaultNodeExportPath": "..\\..\\Assets\\Scripts\\GameScripts\\Common\\BehaviorTree\\treeNode",
+    "defaultGenExportPath": "..\\..\\Assets\\Scripts\\GameScripts\\Common\\BehaviorTree\\treeGen",
+    "logicGenExportPath": "..\\..\\Assets\\Scripts\\GameScripts\\BattleScript\\Logic\\BehaviorTree\\treeGen",
+    "logicNodeExportPath": "..\\..\\Assets\\Scripts\\GameScripts\\BattleScript\\Logic\\BehaviorTree\\treeNode",
+    "nodeCodeExportPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\statescript\\node",
+    "logicNodeCodeExportPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\statescript\\node",
+    "viewNodeCodeExportPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\statescript\\node",
+    "codeExportPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\statescript\\gen",
+    "logicCodeExportPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\statescript\\gen",
+    "viewCodeExportPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\statescript\\gen",
+    "templatePath": "..\\..\\Tools\\battleEditor\\sstemplate\\csharp"
+  },
+  "luaConfig": {
+    "active": false,
+    "nodeCodeExportPath": "..\\..\\Assets\\Scripts\\lua\\GameScripts\\battlescriptx\\general\\common\\node",
+    "logicNodeCodeExportPath": "..\\..\\Assets\\Scripts\\lua\\GameScripts\\battlescriptx\\general\\common\\node",
+    "viewNodeCodeExportPath": "..\\..\\Assets\\Scripts\\lua\\GameScripts\\battlescriptx\\general\\common\\node",
+    "codeExportPath": "..\\..\\Assets\\Scripts\\lua\\GameScripts\\battlescriptx\\general\\common\\gen",
+    "logicCodeExportPath": "..\\..\\Assets\\Scripts\\lua\\GameScripts\\battlescriptx\\general\\common\\gen",
+    "viewCodeExportPath": "..\\..\\Assets\\Scripts\\lua\\GameScripts\\battlescriptx\\general\\common\\gen",
+    "templatePath": "..\\..\\Tools\\battleEditor\\sstemplate\\lua"
+  },
+  "exportExtraConfigs": [],
+  "byteExportPath": "..\\..\\Assets\\BytesData\\BehaviorTree",
+  "ignoreTypes": {
+    "int": true,
+    "float": true,
+    "double": true,
+    "bool": true,
+    "uint": true,
+    "long": true,
+    "ulong": true,
+    "Vector3": true,
+    "Vector2": true,
+    "Quaternion": true,
+    "Color": true,
+    "Union": true
+  },
+  "binaryVersionCode": 934000198
+}

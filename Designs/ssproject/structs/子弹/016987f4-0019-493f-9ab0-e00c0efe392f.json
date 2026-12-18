@@ -1,0 +1,53 @@
+{
+  "guid": "016987f4-0019-493f-9ab0-e00c0efe392f",
+  "name": "ModifyBulletDamageAttenuation",
+  "alias": "修改子弹穿透伤害衰减",
+  "exportId": 625510284,
+  "baseType": "",
+  "group": "子弹",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "e9a64188-b6d2-498b-847e-c4180a2ced08",
+      "name": "In",
+      "exportId": 661971307
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "3787d567-e593-4260-ab54-21e023809a4d",
+      "name": "Out",
+      "exportId": 123577479,
+      "dataId": 989431088
+    }
+  ],
+  "inParams": [],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    730255377,
+    941706574,
+    321718863,
+    625967219,
+    92928100,
+    989431088,
+    791130201,
+    863209809,
+    699378222,
+    114609633,
+    862308021,
+    202392551,
+    590831318,
+    773482430,
+    721514936,
+    697395363,
+    271864790,
+    430252047,
+    770983232
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [],
+  "syncFields": []
+}

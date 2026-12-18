@@ -1,0 +1,261 @@
+[          binary version code : 934000198 ]     uint32 | 934000198             
+[ script name : DraculaPassiveWeaponMonster __string len ]       int8 | 27                    
+[                         __string content ]     string | DraculaPassiveWeaponMonster  
+[                    script id : 858216538 ]     uint32 | 858216538             
+[               script hash id : 858216538 ]     uint32 | 858216538             
+[               agent script var count : 0 ]     uint32 | 0                     
+[                     script var count : 0 ]     uint32 | 0                     
+[                          node count : 19 ]     uint32 | 19                    
+[                             node id : 18 ]     uint32 |     18                
+[                    node type : 721536589 ]     uint32 |     721536589         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                                        a ]      int32 |     0                 
+[                                        b ]      int32 |     1                 
+[                 in param id == 358890990 ]     uint32 |     358890990         
+[                                  node id ]      int32 |         19            
+[                                 param id ]     uint32 |         493819005     
+[                 in param id == 748074604 ]     uint32 |     748074604         
+[                  ip b.b,link count == -1 ]      int32 |     -1                
+[                             node id : 25 ]     uint32 |     25                
+[                    node type : 940161263 ]     uint32 |     940161263         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                                 CalcType ]      int32 |     3                 
+[                                   ParamA ]      int64 |     1288490188800     
+[                                   ParamB ]      int64 |     0                 
+[                 in param id == 721653007 ]     uint32 |     721653007         
+[        ip ParamA.ParamA,link count == -1 ]      int32 |     -1                
+[                 in param id == 671706816 ]     uint32 |     671706816         
+[                                  node id ]      int32 |         26            
+[                                 param id ]     uint32 |         118609219     
+[                             node id : 28 ]     uint32 |     28                
+[                    node type : 981740800 ]     uint32 |     981740800         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                 in param id == 217154747 ]     uint32 |     217154747         
+[                                  node id ]      int32 |         25            
+[                                 param id ]     uint32 |         1069192312    
+[                             node id : 27 ]     uint32 |     27                
+[                    node type : 573584682 ]     uint32 |     573584682         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                        name __string len ]       int8 |     18                
+[                         __string content ]     string |     随从持续时间            
+[                                    varId ]      int32 |     5020              
+[                                    value ]      int32 |     600               
+[                                  default ]      int32 |     600               
+[                       group __string len ]       int8 |     0                 
+[                         __string content ]     string |                       
+[                                 isGlobal ]      uint8 |     0                 
+[                 out port id == 786845125 ]     uint32 |     786845125         
+[               op Out.Out,link count == 0 ]      int32 |     0                 
+[                 in param id == 643021891 ]     uint32 |     643021891         
+[          ip group.group,link count == -1 ]      int32 |     -1                
+[                 in param id == 397312057 ]     uint32 |     397312057         
+[          ip value.value,link count == -1 ]      int32 |     -1                
+[                             node id : 15 ]     uint32 |     15                
+[                    node type : 475153333 ]     uint32 |     475153333         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                                        a ]      int32 |     0                 
+[                                        b ]      int32 |     1                 
+[                 in param id == 354794872 ]     uint32 |     354794872         
+[                                  node id ]      int32 |         17            
+[                                 param id ]     uint32 |         493819005     
+[                 in param id == 480235403 ]     uint32 |     480235403         
+[                  ip b.b,link count == -1 ]      int32 |     -1                
+[                              node id : 1 ]     uint32 |     1                 
+[                    node type : 519659095 ]     uint32 |     519659095         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                                     time ]      int64 |     2289217568        
+[                 out port id == 932226152 ]     uint32 |     932226152         
+[                            op link count ]     uint32 |     2                 
+[                                  node id ]     uint32 |         16            
+[                                  port id ]     uint32 |         362328972     
+[                                  node id ]     uint32 |         10            
+[                                  port id ]     uint32 |         65882183      
+[                 in param id == 132698193 ]     uint32 |     132698193         
+[            ip time.time,link count == -1 ]      int32 |     -1                
+[                             node id : 24 ]     uint32 |     24                
+[                    node type : 573584682 ]     uint32 |     573584682         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                        name __string len ]       int8 |     18                
+[                         __string content ]     string |     随从持续时间            
+[                                    varId ]      int32 |     5020              
+[                                    value ]      int32 |     0                 
+[                                  default ]      int32 |     0                 
+[                       group __string len ]       int8 |     0                 
+[                         __string content ]     string |                       
+[                                 isGlobal ]      uint8 |     0                 
+[                 out port id == 786845125 ]     uint32 |     786845125         
+[               op Out.Out,link count == 0 ]      int32 |     0                 
+[                 in param id == 643021891 ]     uint32 |     643021891         
+[          ip group.group,link count == -1 ]      int32 |     -1                
+[                 in param id == 397312057 ]     uint32 |     397312057         
+[          ip value.value,link count == -1 ]      int32 |     -1                
+[                             node id : 22 ]     uint32 |     22                
+[                    node type : 573584682 ]     uint32 |     573584682         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                        name __string len ]       int8 |     18                
+[                         __string content ]     string |     随从持续时间            
+[                                    varId ]      int32 |     5020              
+[                                    value ]      int32 |     0                 
+[                                  default ]      int32 |     0                 
+[                       group __string len ]       int8 |     0                 
+[                         __string content ]     string |                       
+[                                 isGlobal ]      uint8 |     0                 
+[                 out port id == 786845125 ]     uint32 |     786845125         
+[               op Out.Out,link count == 0 ]      int32 |     0                 
+[                 in param id == 643021891 ]     uint32 |     643021891         
+[          ip group.group,link count == -1 ]      int32 |     -1                
+[                 in param id == 397312057 ]     uint32 |     397312057         
+[                                  node id ]      int32 |         18            
+[                                 param id ]     uint32 |         119288419     
+[                             node id : 19 ]     uint32 |     19                
+[                    node type : 573584682 ]     uint32 |     573584682         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                        name __string len ]       int8 |     18                
+[                         __string content ]     string |     随从持续时间            
+[                                    varId ]      int32 |     5020              
+[                                    value ]      int32 |     0                 
+[                                  default ]      int32 |     0                 
+[                       group __string len ]       int8 |     0                 
+[                         __string content ]     string |                       
+[                                 isGlobal ]      uint8 |     0                 
+[                 out port id == 786845125 ]     uint32 |     786845125         
+[               op Out.Out,link count == 0 ]      int32 |     0                 
+[                 in param id == 643021891 ]     uint32 |     643021891         
+[          ip group.group,link count == -1 ]      int32 |     -1                
+[                 in param id == 397312057 ]     uint32 |     397312057         
+[          ip value.value,link count == -1 ]      int32 |     -1                
+[                             node id : 23 ]     uint32 |     23                
+[                    node type : 573584682 ]     uint32 |     573584682         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                        name __string len ]       int8 |     18                
+[                         __string content ]     string |     随从持续时间            
+[                                    varId ]      int32 |     5020              
+[                                    value ]      int32 |     0                 
+[                                  default ]      int32 |     0                 
+[                       group __string len ]       int8 |     0                 
+[                         __string content ]     string |                       
+[                                 isGlobal ]      uint8 |     0                 
+[                 out port id == 786845125 ]     uint32 |     786845125         
+[               op Out.Out,link count == 0 ]      int32 |     0                 
+[                 in param id == 643021891 ]     uint32 |     643021891         
+[          ip group.group,link count == -1 ]      int32 |     -1                
+[                 in param id == 397312057 ]     uint32 |     397312057         
+[                                  node id ]      int32 |         20            
+[                                 param id ]     uint32 |         119288419     
+[                             node id : 10 ]     uint32 |     10                
+[                    node type : 511796329 ]     uint32 |     511796329         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                           TargetFrameNum ]      int32 |     8                 
+[                 out port id == 860289170 ]     uint32 |     860289170         
+[                            op link count ]     uint32 |     1                 
+[                                  node id ]     uint32 |         10            
+[                                  port id ]     uint32 |         65882183      
+[                 in param id == 344670451 ]     uint32 |     344670451         
+[            ip time.time,link count == -1 ]      int32 |     -1                
+[                             node id : 21 ]     uint32 |     21                
+[                    node type : 511796329 ]     uint32 |     511796329         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                           TargetFrameNum ]      int32 |     1                 
+[                 out port id == 860289170 ]     uint32 |     860289170         
+[                            op link count ]     uint32 |     1                 
+[                                  node id ]     uint32 |         16            
+[                                  port id ]     uint32 |         362328972     
+[                 in param id == 344670451 ]     uint32 |     344670451         
+[            ip time.time,link count == -1 ]      int32 |     -1                
+[                              node id : 6 ]     uint32 |     6                 
+[                    node type : 942880900 ]     uint32 |     942880900         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                 out port id == 330446928 ]     uint32 |     330446928         
+[                            op link count ]     uint32 |     1                 
+[                                  node id ]     uint32 |         5             
+[                                  port id ]     uint32 |         286496607     
+[                             node id : 20 ]     uint32 |     20                
+[                    node type : 721536589 ]     uint32 |     721536589         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                                        a ]      int32 |     0                 
+[                                        b ]      int32 |     -12               
+[                 in param id == 358890990 ]     uint32 |     358890990         
+[                                  node id ]      int32 |         24            
+[                                 param id ]     uint32 |         493819005     
+[                 in param id == 748074604 ]     uint32 |     748074604         
+[                                  node id ]      int32 |         28            
+[                                 param id ]     uint32 |         845489790     
+[                             node id : 16 ]     uint32 |     16                
+[                    node type : 359418202 ]     uint32 |     359418202         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                 out port id == 930553456 ]     uint32 |     930553456         
+[                            op link count ]     uint32 |     1                 
+[                                  node id ]     uint32 |         6             
+[                                  port id ]     uint32 |         298485059     
+[                 out port id == 922879540 ]     uint32 |     922879540         
+[                            op link count ]     uint32 |     2                 
+[                                  node id ]     uint32 |         21            
+[                                  port id ]     uint32 |         65882183      
+[                                  node id ]     uint32 |         22            
+[                                  port id ]     uint32 |         561907250     
+[                 in param id == 627291807 ]     uint32 |     627291807         
+[                                  node id ]      int32 |         15            
+[                                 param id ]     uint32 |         784595220     
+[                             node id : 17 ]     uint32 |     17                
+[                    node type : 573584682 ]     uint32 |     573584682         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                        name __string len ]       int8 |     18                
+[                         __string content ]     string |     随从持续时间            
+[                                    varId ]      int32 |     5020              
+[                                    value ]      int32 |     0                 
+[                                  default ]      int32 |     0                 
+[                       group __string len ]       int8 |     0                 
+[                         __string content ]     string |                       
+[                                 isGlobal ]      uint8 |     0                 
+[                 out port id == 786845125 ]     uint32 |     786845125         
+[               op Out.Out,link count == 0 ]      int32 |     0                 
+[                 in param id == 643021891 ]     uint32 |     643021891         
+[          ip group.group,link count == -1 ]      int32 |     -1                
+[                 in param id == 397312057 ]     uint32 |     397312057         
+[          ip value.value,link count == -1 ]      int32 |     -1                
+[                              node id : 8 ]     uint32 |     8                 
+[                    node type : 834831764 ]     uint32 |     834831764         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                               IsSortByID ]      uint8 |     0                 
+[                 out port id == 966802114 ]     uint32 |     966802114         
+[                            op link count ]     uint32 |     2                 
+[                                  node id ]     uint32 |         1             
+[                                  port id ]     uint32 |         286496607     
+[                                  node id ]     uint32 |         27            
+[                                  port id ]     uint32 |         561907250     
+[                             node id : 26 ]     uint32 |     26                
+[                   node type : 1025460816 ]     uint32 |     1025460816        
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                                 IsDivide ]      uint8 |     0                 
+[                              IsDivide100 ]      uint8 |     0                 
+[                            IsDivede10000 ]      uint8 |     0                 
+[                 in param id == 551243918 ]     uint32 |     551243918         
+[          ip input.input,link count == -1 ]      int32 |     -1                
+[                              node id : 5 ]     uint32 |     5                 
+[                    node type : 519659095 ]     uint32 |     519659095         
+[                                    group ]      int32 |     0                 
+[                                   非时间线节点 ]       int8 |     0                 
+[                                     time ]      int64 |     2147483648        
+[                 out port id == 932226152 ]     uint32 |     932226152         
+[     op Finished.Finished,link count == 0 ]      int32 |     0                 
+[                 in param id == 132698193 ]     uint32 |     132698193         
+[            ip time.time,link count == -1 ]      int32 |     -1                
+[                         module count : 0 ]     uint32 | 0                     

@@ -1,0 +1,35 @@
+{
+  "guid": "6d335c8b-6697-4d77-8ec2-a6cde43080ed",
+  "name": "CalcType",
+  "alias": "计算类型",
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "5182ceea-ab14-46e2-a677-74d34833c5f0",
+      "name": "Add",
+      "alias": "加",
+      "enumValue": 0
+    },
+    {
+      "guid": "43818b4a-0f49-40b7-8f3d-7785700891eb",
+      "name": "Sub",
+      "alias": "减",
+      "enumValue": 1
+    },
+    {
+      "guid": "c90755ac-7edb-420a-aa79-896d6f222cfe",
+      "name": "Mul",
+      "alias": "乘",
+      "enumValue": 2
+    },
+    {
+      "guid": "10fe7450-3fc6-4bd8-a61f-9d694368a6ef",
+      "name": "Div",
+      "alias": "除",
+      "enumValue": 3
+    }
+  ],
+  "group": "WeFly"
+}

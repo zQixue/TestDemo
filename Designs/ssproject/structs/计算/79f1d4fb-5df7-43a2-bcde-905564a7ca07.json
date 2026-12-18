@@ -1,0 +1,63 @@
+{
+  "guid": "79f1d4fb-5df7-43a2-bcde-905564a7ca07",
+  "name": "Subtraction",
+  "alias": "A-B",
+  "exportId": 515813394,
+  "baseType": "",
+  "group": "计算",
+  "fields": [
+    {
+      "guid": "7c454a02-3bcc-4dfe-bc55-81e667c31a90",
+      "name": "a",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 200769393
+    },
+    {
+      "guid": "5d8d66b6-eed9-42e1-90f1-0c8d3797f732",
+      "name": "b",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 840206227
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "2a361692-65ae-4844-bec6-5ccb8b241ed4",
+      "name": "a",
+      "exportId": 320551667,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "bindFieldGuid": "7c454a02-3bcc-4dfe-bc55-81e667c31a90",
+      "dataId": 216684728
+    },
+    {
+      "guid": "e85154c1-69a1-4770-af3d-02f23e725c80",
+      "name": "b",
+      "exportId": 841930557,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "bindFieldGuid": "5d8d66b6-eed9-42e1-90f1-0c8d3797f732",
+      "dataId": 322139034
+    }
+  ],
+  "width": 150.0,
+  "isSystemNode": true,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    200769393,
+    840206227,
+    216684728,
+    322139034
+  ],
+  "outParams": [
+    {
+      "guid": "410724c9-9c5e-4d0b-8629-17d792df9366",
+      "name": "result",
+      "alias": "差",
+      "exportId": 592546929,
+      "paramType": "Microsoft.MathLibs.Math.FP"
+    }
+  ],
+  "syncFields": []
+}

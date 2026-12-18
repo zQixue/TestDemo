@@ -1,0 +1,17 @@
+{
+    "name": "com.buf.battlescriptx.runtime",
+    "rootNamespace": "",
+    "references": [
+        "GUID:fa10614afd3499741b77b04ae4b245f2",
+        "GUID:13740ebb8682ca9429964a6edda2fa7f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

@@ -1,0 +1,95 @@
+{
+  "guid": "65a81843-7ecf-4efe-a038-d257cad7a0bd",
+  "name": "ulongListAdd",
+  "alias": "ulong列表添加元素",
+  "exportId": 888045954,
+  "baseType": "",
+  "group": "变量",
+  "fields": [
+    {
+      "guid": "c950a883-6959-4ba4-ad3b-ef8ee248adbe",
+      "name": "isDistinct",
+      "alias": "去重",
+      "typeGuid": "___bool___",
+      "dataId": 45019594
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "a19bf84b-c312-4a04-ac72-689e3d1c5f20",
+      "name": "In",
+      "exportId": 397368079
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "a2b52bbd-eaad-41f2-93ff-9acc90e88a5a",
+      "name": "True",
+      "exportId": 599542263,
+      "dataId": 159334357
+    },
+    {
+      "guid": "ece1428a-063c-423f-ad51-b6fff008562e",
+      "name": "False",
+      "exportId": 761890659,
+      "dataId": 761890659
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "bde070bd-4864-4932-8f9a-1a23467325cc",
+      "name": "list",
+      "alias": "容器",
+      "exportId": 608085014,
+      "paramType": "List<ulong>",
+      "dataId": 1015205024
+    },
+    {
+      "guid": "4abea89f-b912-4c74-8fd3-1e9d37a480b9",
+      "name": "value",
+      "alias": "值",
+      "exportId": 615400445,
+      "paramType": "ulong",
+      "dataId": 615400445
+    },
+    {
+      "guid": "e155134c-781e-4464-9e48-4a0b3b4df441",
+      "name": "isDistinct",
+      "alias": "去重",
+      "exportId": 846274432,
+      "paramType": "bool",
+      "bindFieldGuid": "c950a883-6959-4ba4-ad3b-ef8ee248adbe",
+      "dataId": 846274432
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    896303589,
+    983905599,
+    838656566,
+    1015205024,
+    286900612,
+    470414559,
+    1046584580,
+    592880129,
+    327321623,
+    615400445,
+    159334357,
+    45019594,
+    846274432,
+    761890659
+  ],
+  "outParams": [
+    {
+      "guid": "b154ba12-3c3c-406a-9dd8-87c18e457a37",
+      "name": "outList",
+      "alias": "输出",
+      "exportId": 33310360,
+      "paramType": "List<ulong>"
+    }
+  ],
+  "syncFields": [],
+  "description": "去重: 列表已存在的元素将不会重复添加"
+}

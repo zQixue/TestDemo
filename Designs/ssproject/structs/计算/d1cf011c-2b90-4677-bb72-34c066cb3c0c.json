@@ -1,0 +1,65 @@
+{
+  "guid": "d1cf011c-2b90-4677-bb72-34c066cb3c0c",
+  "name": "Divide",
+  "alias": "A/B 除",
+  "exportId": 584266160,
+  "baseType": "",
+  "group": "计算",
+  "fields": [
+    {
+      "guid": "a2320bf8-5fb1-4aa6-a995-9b14d653e5d3",
+      "name": "a",
+      "typeGuid": "___union___",
+      "dataId": 200769393
+    },
+    {
+      "guid": "eaeead8c-171b-4866-b248-6fa0b04ba9d5",
+      "name": "b",
+      "typeGuid": "___union___",
+      "dataId": 840206227
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "d491b5e1-ba09-4164-9bbc-8d52b6814ea9",
+      "name": "a",
+      "exportId": 899657128,
+      "paramType": "Union",
+      "bindFieldGuid": "a2320bf8-5fb1-4aa6-a995-9b14d653e5d3",
+      "dataId": 281558506
+    },
+    {
+      "guid": "51095e1f-1439-46ae-8691-53953b643dfd",
+      "name": "b",
+      "exportId": 606503643,
+      "paramType": "Union",
+      "bindFieldGuid": "eaeead8c-171b-4866-b248-6fa0b04ba9d5",
+      "dataId": 236222388
+    }
+  ],
+  "width": 150.0,
+  "isSystemNode": true,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    200769393,
+    840206227,
+    216684728,
+    322139034,
+    281558506,
+    236222388
+  ],
+  "outParams": [
+    {
+      "guid": "9ff6caf0-2ec4-48b8-b963-3451eee86863",
+      "name": "result",
+      "alias": "除",
+      "exportId": 640099488,
+      "paramType": "Union"
+    }
+  ],
+  "syncFields": []
+}

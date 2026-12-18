@@ -1,0 +1,23 @@
+{
+  "guid": "3f590f86-1d91-43ef-8879-d0f039705bb1",
+  "name": "ColliderType",
+  "alias": "碰撞体类型",
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "items": [
+    {
+      "guid": "4687a77f-a222-4cb6-96c6-337410c4861a",
+      "name": "Box",
+      "alias": "矩形",
+      "enumValue": 0
+    },
+    {
+      "guid": "a22efcd6-c39f-4f09-b85e-efdd71adb39f",
+      "name": "Circle",
+      "alias": "圆形",
+      "enumValue": 1
+    }
+  ],
+  "group": "WeFly"
+}

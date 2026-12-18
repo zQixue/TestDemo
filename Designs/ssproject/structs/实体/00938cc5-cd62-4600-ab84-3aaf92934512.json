@@ -1,0 +1,94 @@
+{
+  "guid": "00938cc5-cd62-4600-ab84-3aaf92934512",
+  "name": "EntityPositionDetect",
+  "alias": "实体位置检测",
+  "exportId": 904683116,
+  "baseType": "",
+  "group": "实体",
+  "fields": [
+    {
+      "guid": "aa45acfc-cda9-4b41-a8f0-30e54712dc08",
+      "name": "IsAdsorb",
+      "alias": "是否吸附",
+      "typeGuid": "___bool___",
+      "dataId": 155997953,
+      "defaultValue": false
+    },
+    {
+      "guid": "18505aee-93a4-48d9-a966-e0c490308de6",
+      "name": "DetectX",
+      "alias": "检测X坐标",
+      "typeGuid": "___bool___",
+      "dataId": 300364353,
+      "defaultValue": true
+    },
+    {
+      "guid": "c2d41016-abde-4a39-be53-a1ee43cef36b",
+      "name": "PosX",
+      "alias": "目标X坐标",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 108631113
+    },
+    {
+      "guid": "d4ffbab2-8899-4462-8725-3b4e86e4341c",
+      "name": "DetectY",
+      "alias": "检测Y坐标",
+      "typeGuid": "___bool___",
+      "dataId": 1036064484,
+      "defaultValue": true
+    },
+    {
+      "guid": "cc751a86-a839-4bb8-a1b7-4934166728da",
+      "name": "PosY",
+      "alias": "目标Y坐标",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 23977018
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "1ebc61eb-7a3d-456e-9200-463092904b28",
+      "name": "In",
+      "exportId": 97162505
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "6d9acbcc-25c2-4597-a1d8-94d984a72bd3",
+      "name": "Out",
+      "exportId": 970080188,
+      "dataId": 469114518
+    }
+  ],
+  "inParams": [],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    730255377,
+    941706574,
+    321718863,
+    508903431,
+    245914427,
+    975994247,
+    990015856,
+    712117957,
+    293069000,
+    1033796610,
+    944661612,
+    893034360,
+    108631113,
+    23977018,
+    155997953,
+    1023962425,
+    469114518,
+    300364353,
+    1036064484
+  ],
+  "forceExportGenPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\gen",
+  "forceExportNodePath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\node",
+  "outParams": [],
+  "syncFields": [],
+  "description": "实体位置检测",
+  "withUpdateLogic": true
+}

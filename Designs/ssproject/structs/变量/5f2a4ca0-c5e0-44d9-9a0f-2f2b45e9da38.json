@@ -1,0 +1,37 @@
+{
+  "guid": "5f2a4ca0-c5e0-44d9-9a0f-2f2b45e9da38",
+  "name": "VarPointList",
+  "alias": "点位列表",
+  "exportId": 936377598,
+  "baseType": "",
+  "group": "变量",
+  "fields": [],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "b68b5eaf-b0b7-416a-aa33-991a0f4ffcc7",
+      "name": "inPointList",
+      "alias": "输入",
+      "exportId": 896303589,
+      "paramType": "List<Fix64Vector2>",
+      "dataId": 896303589
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    896303589
+  ],
+  "outParams": [
+    {
+      "guid": "b343ac5a-f1f7-4811-88d8-1e44bed8e6dd",
+      "name": "outPointList",
+      "alias": "输出",
+      "exportId": 77673511,
+      "paramType": "List<Fix64Vector2>"
+    }
+  ],
+  "syncFields": []
+}

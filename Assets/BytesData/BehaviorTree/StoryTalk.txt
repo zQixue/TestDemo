@@ -1,0 +1,9 @@
+[          binary version code : 934000198 ]     uint32 | 934000198             
+[     script name : StoryTalk __string len ]       int8 | 9                     
+[                         __string content ]     string | StoryTalk             
+[                    script id : 540228764 ]     uint32 | 540228764             
+[               script hash id : 540228764 ]     uint32 | 540228764             
+[               agent script var count : 0 ]     uint32 | 0                     
+[                     script var count : 0 ]     uint32 | 0                     
+[                           node count : 0 ]     uint32 | 0                     
+[                         module count : 0 ]     uint32 | 0                     

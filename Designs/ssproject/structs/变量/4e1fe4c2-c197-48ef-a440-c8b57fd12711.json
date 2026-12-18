@@ -1,0 +1,97 @@
+{
+  "guid": "4e1fe4c2-c197-48ef-a440-c8b57fd12711",
+  "name": "VarUlongList",
+  "alias": "ulong列表",
+  "exportId": 323423305,
+  "baseType": "",
+  "group": "变量",
+  "fields": [
+    {
+      "guid": "1af7f515-d1c5-4387-9809-5c5ed0d7c305",
+      "name": "name",
+      "alias": "变量名",
+      "typeGuid": "___string___",
+      "dataId": 286900612
+    },
+    {
+      "guid": "309b716e-038d-45ad-99d4-fa0814690404",
+      "name": "varId",
+      "alias": "变量Id",
+      "dataId": 470414559
+    },
+    {
+      "guid": "6d8067b3-fd7b-43b6-942c-a6d03bb6c715",
+      "name": "group",
+      "alias": "变量组",
+      "typeGuid": "___string___",
+      "dataId": 592880129
+    },
+    {
+      "guid": "25ce77fe-d8b8-44c8-82f3-4383216dccf9",
+      "name": "isGlobal",
+      "alias": "全局",
+      "typeGuid": "___bool___",
+      "dataId": 327321623
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "2547800d-a0f9-4785-8ad0-b5647ce8ab3a",
+      "name": "Set",
+      "alias": "赋值",
+      "exportId": 601764309
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "efb24c4b-68bc-4251-bdd4-fafacbdad81e",
+      "name": "Out",
+      "exportId": 159334357,
+      "dataId": 159334357
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "ad960619-9410-4126-9404-3553023917b6",
+      "name": "group",
+      "alias": "变量组",
+      "exportId": 838656566,
+      "paramType": "string",
+      "bindFieldGuid": "6d8067b3-fd7b-43b6-942c-a6d03bb6c715",
+      "dataId": 838656566
+    },
+    {
+      "guid": "4af17d4b-fd91-4faf-8bb7-bc02342f4e72",
+      "name": "value",
+      "alias": "值",
+      "exportId": 1015205024,
+      "paramType": "List<ulong>",
+      "dataId": 1015205024
+    }
+  ],
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    896303589,
+    983905599,
+    838656566,
+    1015205024,
+    286900612,
+    470414559,
+    1046584580,
+    592880129,
+    327321623,
+    159334357
+  ],
+  "outParams": [
+    {
+      "guid": "1618179b-36b9-4920-b299-c472695c424f",
+      "name": "outList",
+      "alias": "输出",
+      "exportId": 361305744,
+      "paramType": "List<ulong>"
+    }
+  ],
+  "syncFields": []
+}

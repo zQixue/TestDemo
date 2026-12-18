@@ -1,0 +1,113 @@
+{
+  "guid": "c35db331-d0cf-43cc-9d82-10c3348e9d07",
+  "name": "VarIntList",
+  "alias": "int列表变量",
+  "exportId": 90921239,
+  "baseType": "",
+  "group": "变量",
+  "fields": [
+    {
+      "guid": "0981b083-b08a-4260-bc98-170a5c4e67e3",
+      "name": "name",
+      "alias": "变量名",
+      "typeGuid": "___string___",
+      "dataId": 690649482
+    },
+    {
+      "guid": "d0d56754-950c-40dd-9526-1b44b37e7d53",
+      "name": "varId",
+      "alias": "变量Id",
+      "dataId": 140767335
+    },
+    {
+      "guid": "63484a0d-89fd-4931-9bfb-06387a860a40",
+      "name": "value",
+      "alias": "值",
+      "typeGuid": "___list___",
+      "dataId": 45925475
+    },
+    {
+      "guid": "b67d60d8-2a47-4ede-bed6-94bd8ddb2f1d",
+      "name": "default",
+      "alias": "默认值",
+      "typeGuid": "___list___",
+      "dataId": 177542673
+    },
+    {
+      "guid": "fe32be46-c54f-48e6-870c-6766389ba72a",
+      "name": "group",
+      "alias": "变量组",
+      "typeGuid": "___string___",
+      "dataId": 455782014
+    },
+    {
+      "guid": "b6ab1cbb-cdcf-42df-aed5-836685bc49f1",
+      "name": "isGlobal",
+      "alias": "全局",
+      "typeGuid": "___bool___",
+      "dataId": 107510510
+    }
+  ],
+  "inPorts": [
+    {
+      "guid": "a0b7902e-22ae-4bd3-b1e4-2cc706006763",
+      "name": "Set",
+      "alias": "赋值",
+      "exportId": 696771438
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "dfb385da-66f5-4782-9384-4ef949622a7b",
+      "name": "Out",
+      "exportId": 1054191056,
+      "dataId": 786845125
+    }
+  ],
+  "inParams": [
+    {
+      "guid": "d0617bb1-aba1-41f9-afba-9f8495f2190b",
+      "name": "group",
+      "alias": "变量组",
+      "exportId": 896869041,
+      "paramType": "string",
+      "bindFieldGuid": "fe32be46-c54f-48e6-870c-6766389ba72a",
+      "dataId": 643021891
+    },
+    {
+      "guid": "ed29941e-2b48-4e7b-b55a-6588f14fdbad",
+      "name": "value",
+      "alias": "值",
+      "exportId": 660914615,
+      "paramType": "List<int>",
+      "bindFieldGuid": "63484a0d-89fd-4931-9bfb-06387a860a40",
+      "dataId": 397312057
+    }
+  ],
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    690649482,
+    45925475,
+    786845125,
+    643021891,
+    455782014,
+    397312057,
+    140767335,
+    107510510,
+    177542673
+  ],
+  "outParams": [
+    {
+      "guid": "a68e450b-f49e-4f92-a031-a6750c35e4c5",
+      "name": "Value",
+      "alias": "获取值",
+      "exportId": 718161310,
+      "paramType": "List<int>"
+    }
+  ],
+  "syncFields": [],
+  "bgColor": 4294901760
+}

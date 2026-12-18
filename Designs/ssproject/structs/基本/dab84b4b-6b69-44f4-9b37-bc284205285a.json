@@ -1,0 +1,44 @@
+{
+  "guid": "dab84b4b-6b69-44f4-9b37-bc284205285a",
+  "name": "FrameTick",
+  "alias": "逻辑 Tick",
+  "exportId": 805871042,
+  "baseType": "",
+  "group": "基本",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "bc21787c-8308-4c23-b2e3-11d6cc043ab7",
+      "name": "In",
+      "exportId": 863087056
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "0675ef8a-4f0e-466e-8380-00cd4f8c9cc7",
+      "name": "OnTick",
+      "exportId": 628580952,
+      "dataId": 628580952
+    },
+    {
+      "guid": "9de7cd42-74c7-4226-9f78-c12759c9e409",
+      "name": "OnLocalPlayerTick",
+      "alias": "本地玩家触发",
+      "exportId": 664006000,
+      "dataId": 664006000
+    }
+  ],
+  "inParams": [],
+  "width": 130.0,
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    628580952,
+    664006000
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "withUpdateLogic": true
+}

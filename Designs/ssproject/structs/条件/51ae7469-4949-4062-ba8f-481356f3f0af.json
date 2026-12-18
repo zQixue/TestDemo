@@ -1,0 +1,64 @@
+{
+  "guid": "51ae7469-4949-4062-ba8f-481356f3f0af",
+  "name": "ParamCondition",
+  "alias": "条件参数",
+  "exportId": 714704026,
+  "baseType": "",
+  "group": "条件",
+  "fields": [],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "123ba60b-a3e5-40e5-bd49-82151c9a178d",
+      "name": "True",
+      "alias": "真输入",
+      "exportId": 64135549,
+      "paramType": "Union",
+      "dataId": 64135549
+    },
+    {
+      "guid": "6abb46bb-50d7-438e-9fb3-57f91b3f01f3",
+      "name": "False",
+      "alias": "假输入",
+      "exportId": 395637166,
+      "paramType": "Union",
+      "dataId": 395637166
+    },
+    {
+      "guid": "1000810d-6994-4cbd-8590-14cb6a9f7c78",
+      "name": "Condition",
+      "alias": "条件",
+      "exportId": 400074477,
+      "paramType": "bool",
+      "dataId": 400074477
+    }
+  ],
+  "width": 120.0,
+  "isSystemNode": true,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    64135549,
+    395637166,
+    400074477
+  ],
+  "outParams": [
+    {
+      "guid": "1ba919f1-ba36-4c5e-aab5-7e202feed2c9",
+      "name": "Result",
+      "alias": "u",
+      "exportId": 655229507,
+      "paramType": "Union"
+    },
+    {
+      "guid": "7d516059-9a2a-41df-8c7e-b16640637953",
+      "name": "Float",
+      "alias": "f",
+      "exportId": 458007144,
+      "paramType": "float"
+    }
+  ],
+  "syncFields": []
+}

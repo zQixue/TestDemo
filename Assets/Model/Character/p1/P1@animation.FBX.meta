@@ -1,0 +1,2396 @@
+fileFormatVersion: 2
+guid: a64678189d7bf4e428b57391d40710c7
+ModelImporter:
+  serializedVersion: 21300
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: 1001
+  - first:
+      1: 100002
+    second: 1002
+  - first:
+      1: 100004
+    second: 1003
+  - first:
+      1: 100006
+    second: //RootNode
+  - first:
+      1: 100008
+    second: weapon
+  - first:
+      1: 100010
+    second: wing
+  - first:
+      1: 100012
+    second: 1004
+  - first:
+      1: 100014
+    second: 1005
+  - first:
+      1: 100016
+    second: 1006
+  - first:
+      1: 100018
+    second: 1007
+  - first:
+      1: 100020
+    second: 1008
+  - first:
+      1: 100022
+    second: 1009
+  - first:
+      1: 100024
+    second: 1501
+  - first:
+      1: 100026
+    second: 1502
+  - first:
+      1: 100028
+    second: 1503
+  - first:
+      1: 100030
+    second: 1504
+  - first:
+      1: 100032
+    second: 1505
+  - first:
+      1: 100034
+    second: 1506
+  - first:
+      1: 100036
+    second: 1010
+  - first:
+      1: 100038
+    second: 1507
+  - first:
+      1: 100040
+    second: 1508
+  - first:
+      1: 100042
+    second: 1509
+  - first:
+      1: 100044
+    second: 1510
+  - first:
+      1: 100046
+    second: 1511
+  - first:
+      1: 100048
+    second: 1512
+  - first:
+      1: 100050
+    second: dao
+  - first:
+      1: 100052
+    second: wp1
+  - first:
+      1: 100054
+    second: pCylinder10
+  - first:
+      1: 100056
+    second: Pokemon_male_01
+  - first:
+      1: 100058
+    second: Bip001
+  - first:
+      1: 100060
+    second: Bip001 Head
+  - first:
+      1: 100062
+    second: Bip001 L Calf
+  - first:
+      1: 100064
+    second: Bip001 L Clavicle
+  - first:
+      1: 100066
+    second: Bip001 L Finger0
+  - first:
+      1: 100068
+    second: Bip001 L Finger01
+  - first:
+      1: 100070
+    second: Bip001 L Finger1
+  - first:
+      1: 100072
+    second: Bip001 L Finger11
+  - first:
+      1: 100074
+    second: Bip001 L Finger2
+  - first:
+      1: 100076
+    second: Bip001 L Finger21
+  - first:
+      1: 100078
+    second: Bip001 L Finger3
+  - first:
+      1: 100080
+    second: Bip001 L Finger31
+  - first:
+      1: 100082
+    second: Bip001 L Finger4
+  - first:
+      1: 100084
+    second: Bip001 L Finger41
+  - first:
+      1: 100086
+    second: Bip001 L Foot
+  - first:
+      1: 100088
+    second: Bip001 L Forearm
+  - first:
+      1: 100090
+    second: Bip001 L Hand
+  - first:
+      1: 100092
+    second: Bip001 L Thigh
+  - first:
+      1: 100094
+    second: Bip001 L Toe0
+  - first:
+      1: 100096
+    second: Bip001 L UpperArm
+  - first:
+      1: 100098
+    second: Bip001 Neck
+  - first:
+      1: 100100
+    second: Bip001 Pelvis
+  - first:
+      1: 100102
+    second: Bip001 R Calf
+  - first:
+      1: 100104
+    second: Bip001 R Clavicle
+  - first:
+      1: 100106
+    second: Bip001 R Finger0
+  - first:
+      1: 100108
+    second: Bip001 R Finger01
+  - first:
+      1: 100110
+    second: Bip001 R Finger1
+  - first:
+      1: 100112
+    second: Bip001 R Finger11
+  - first:
+      1: 100114
+    second: Bip001 R Finger2
+  - first:
+      1: 100116
+    second: Bip001 R Finger21
+  - first:
+      1: 100118
+    second: Bip001 R Finger3
+  - first:
+      1: 100120
+    second: Bip001 R Finger31
+  - first:
+      1: 100122
+    second: Bip001 R Finger4
+  - first:
+      1: 100124
+    second: Bip001 R Finger41
+  - first:
+      1: 100126
+    second: Bip001 R Foot
+  - first:
+      1: 100128
+    second: Bip001 R Forearm
+  - first:
+      1: 100130
+    second: Bip001 R Hand
+  - first:
+      1: 100132
+    second: Bip001 R Thigh
+  - first:
+      1: 100134
+    second: Bip001 R Toe0
+  - first:
+      1: 100136
+    second: Bip001 R UpperArm
+  - first:
+      1: 100138
+    second: Bip001 Spine
+  - first:
+      1: 100140
+    second: Bip001 Spine1
+  - first:
+      1: 100142
+    second: FxArtifact
+  - first:
+      1: 100144
+    second: FxBody
+  - first:
+      1: 100146
+    second: FxCloak
+  - first:
+      1: 100148
+    second: FxFootLeft
+  - first:
+      1: 100150
+    second: FxFootRight
+  - first:
+      1: 100152
+    second: FxHandLeft
+  - first:
+      1: 100154
+    second: FxHandRight
+  - first:
+      1: 100156
+    second: FxHead
+  - first:
+      1: 100158
+    second: FxHP
+  - first:
+      1: 100160
+    second: FxOrnaments
+  - first:
+      1: 100162
+    second: FxRoot
+  - first:
+      1: 100164
+    second: FxWeaponA
+  - first:
+      1: 100166
+    second: FxWing
+  - first:
+      1: 100168
+    second: WQ_bone_01
+  - first:
+      1: 100170
+    second: Role100014_B001
+  - first:
+      1: 100172
+    second: Role100014_H001
+  - first:
+      1: 100174
+    second: Weapon110014
+  - first:
+      1: 100176
+    second: Wing
+  - first:
+      4: 400000
+    second: 1001
+  - first:
+      4: 400002
+    second: 1002
+  - first:
+      4: 400004
+    second: 1003
+  - first:
+      4: 400006
+    second: //RootNode
+  - first:
+      4: 400008
+    second: weapon
+  - first:
+      4: 400010
+    second: wing
+  - first:
+      4: 400012
+    second: 1004
+  - first:
+      4: 400014
+    second: 1005
+  - first:
+      4: 400016
+    second: 1006
+  - first:
+      4: 400018
+    second: 1007
+  - first:
+      4: 400020
+    second: 1008
+  - first:
+      4: 400022
+    second: 1009
+  - first:
+      4: 400024
+    second: 1501
+  - first:
+      4: 400026
+    second: 1502
+  - first:
+      4: 400028
+    second: 1503
+  - first:
+      4: 400030
+    second: 1504
+  - first:
+      4: 400032
+    second: 1505
+  - first:
+      4: 400034
+    second: 1506
+  - first:
+      4: 400036
+    second: 1010
+  - first:
+      4: 400038
+    second: 1507
+  - first:
+      4: 400040
+    second: 1508
+  - first:
+      4: 400042
+    second: 1509
+  - first:
+      4: 400044
+    second: 1510
+  - first:
+      4: 400046
+    second: 1511
+  - first:
+      4: 400048
+    second: 1512
+  - first:
+      4: 400050
+    second: dao
+  - first:
+      4: 400052
+    second: wp1
+  - first:
+      4: 400054
+    second: pCylinder10
+  - first:
+      4: 400056
+    second: Pokemon_male_01
+  - first:
+      4: 400058
+    second: Bip001
+  - first:
+      4: 400060
+    second: Bip001 Head
+  - first:
+      4: 400062
+    second: Bip001 L Calf
+  - first:
+      4: 400064
+    second: Bip001 L Clavicle
+  - first:
+      4: 400066
+    second: Bip001 L Finger0
+  - first:
+      4: 400068
+    second: Bip001 L Finger01
+  - first:
+      4: 400070
+    second: Bip001 L Finger1
+  - first:
+      4: 400072
+    second: Bip001 L Finger11
+  - first:
+      4: 400074
+    second: Bip001 L Finger2
+  - first:
+      4: 400076
+    second: Bip001 L Finger21
+  - first:
+      4: 400078
+    second: Bip001 L Finger3
+  - first:
+      4: 400080
+    second: Bip001 L Finger31
+  - first:
+      4: 400082
+    second: Bip001 L Finger4
+  - first:
+      4: 400084
+    second: Bip001 L Finger41
+  - first:
+      4: 400086
+    second: Bip001 L Foot
+  - first:
+      4: 400088
+    second: Bip001 L Forearm
+  - first:
+      4: 400090
+    second: Bip001 L Hand
+  - first:
+      4: 400092
+    second: Bip001 L Thigh
+  - first:
+      4: 400094
+    second: Bip001 L Toe0
+  - first:
+      4: 400096
+    second: Bip001 L UpperArm
+  - first:
+      4: 400098
+    second: Bip001 Neck
+  - first:
+      4: 400100
+    second: Bip001 Pelvis
+  - first:
+      4: 400102
+    second: Bip001 R Calf
+  - first:
+      4: 400104
+    second: Bip001 R Clavicle
+  - first:
+      4: 400106
+    second: Bip001 R Finger0
+  - first:
+      4: 400108
+    second: Bip001 R Finger01
+  - first:
+      4: 400110
+    second: Bip001 R Finger1
+  - first:
+      4: 400112
+    second: Bip001 R Finger11
+  - first:
+      4: 400114
+    second: Bip001 R Finger2
+  - first:
+      4: 400116
+    second: Bip001 R Finger21
+  - first:
+      4: 400118
+    second: Bip001 R Finger3
+  - first:
+      4: 400120
+    second: Bip001 R Finger31
+  - first:
+      4: 400122
+    second: Bip001 R Finger4
+  - first:
+      4: 400124
+    second: Bip001 R Finger41
+  - first:
+      4: 400126
+    second: Bip001 R Foot
+  - first:
+      4: 400128
+    second: Bip001 R Forearm
+  - first:
+      4: 400130
+    second: Bip001 R Hand
+  - first:
+      4: 400132
+    second: Bip001 R Thigh
+  - first:
+      4: 400134
+    second: Bip001 R Toe0
+  - first:
+      4: 400136
+    second: Bip001 R UpperArm
+  - first:
+      4: 400138
+    second: Bip001 Spine
+  - first:
+      4: 400140
+    second: Bip001 Spine1
+  - first:
+      4: 400142
+    second: FxArtifact
+  - first:
+      4: 400144
+    second: FxBody
+  - first:
+      4: 400146
+    second: FxCloak
+  - first:
+      4: 400148
+    second: FxFootLeft
+  - first:
+      4: 400150
+    second: FxFootRight
+  - first:
+      4: 400152
+    second: FxHandLeft
+  - first:
+      4: 400154
+    second: FxHandRight
+  - first:
+      4: 400156
+    second: FxHead
+  - first:
+      4: 400158
+    second: FxHP
+  - first:
+      4: 400160
+    second: FxOrnaments
+  - first:
+      4: 400162
+    second: FxRoot
+  - first:
+      4: 400164
+    second: FxWeaponA
+  - first:
+      4: 400166
+    second: FxWing
+  - first:
+      4: 400168
+    second: WQ_bone_01
+  - first:
+      4: 400170
+    second: Role100014_B001
+  - first:
+      4: 400172
+    second: Role100014_H001
+  - first:
+      4: 400174
+    second: Weapon110014
+  - first:
+      4: 400176
+    second: Wing
+  - first:
+      23: 2300000
+    second: dao
+  - first:
+      33: 3300000
+    second: dao
+  - first:
+      43: 4300000
+    second: 1001
+  - first:
+      43: 4300002
+    second: 1002
+  - first:
+      43: 4300004
+    second: 1003
+  - first:
+      43: 4300006
+    second: 1004
+  - first:
+      43: 4300008
+    second: 1502
+  - first:
+      43: 4300010
+    second: 1009
+  - first:
+      43: 4300012
+    second: 1006
+  - first:
+      43: 4300014
+    second: 1005
+  - first:
+      43: 4300016
+    second: 1008
+  - first:
+      43: 4300018
+    second: 1007
+  - first:
+      43: 4300020
+    second: 1501
+  - first:
+      43: 4300022
+    second: 1503
+  - first:
+      43: 4300024
+    second: 1504
+  - first:
+      43: 4300026
+    second: 1505
+  - first:
+      43: 4300028
+    second: 1506
+  - first:
+      43: 4300030
+    second: 1512
+  - first:
+      43: 4300032
+    second: 1508
+  - first:
+      43: 4300034
+    second: 1010
+  - first:
+      43: 4300036
+    second: 1507
+  - first:
+      43: 4300038
+    second: 1510
+  - first:
+      43: 4300040
+    second: 1511
+  - first:
+      43: 4300042
+    second: 1509
+  - first:
+      43: 4300044
+    second: dao
+  - first:
+      43: 4300046
+    second: wp1
+  - first:
+      43: 4300048
+    second: pCylinder10
+  - first:
+      43: 4300050
+    second: Pokemon_male_01
+  - first:
+      43: 4300052
+    second: Weapon110014
+  - first:
+      43: 4300054
+    second: Role100014_H001
+  - first:
+      43: 4300056
+    second: Role100014_B001
+  - first:
+      74: 7400000
+    second: Take 001
+  - first:
+      74: 7400002
+    second: stand_fight
+  - first:
+      74: 7400004
+    second: stand
+  - first:
+      74: 7400006
+    second: move
+  - first:
+      74: 7400008
+    second: behit1
+  - first:
+      74: 7400010
+    second: death
+  - first:
+      74: 7400012
+    second: attack1
+  - first:
+      74: 7400014
+    second: attack2
+  - first:
+      74: 7400016
+    second: attack3
+  - first:
+      74: 7400018
+    second: skill7
+  - first:
+      74: 7400020
+    second: skill9
+  - first:
+      74: 7400022
+    second: skill1
+  - first:
+      74: 7400024
+    second: skill3
+  - first:
+      74: 7400026
+    second: attack4
+  - first:
+      74: 7400028
+    second: skill4
+  - first:
+      74: 7400030
+    second: enter
+  - first:
+      74: 7400032
+    second: rideup
+  - first:
+      74: 7400034
+    second: ridedown
+  - first:
+      74: 7400036
+    second: stand_ride
+  - first:
+      74: 7400038
+    second: move_ride
+  - first:
+      74: 7400040
+    second: pick
+  - first:
+      74: 7400042
+    second: jump3
+  - first:
+      74: 7400044
+    second: jump
+  - first:
+      74: 7400046
+    second: move_hold
+  - first:
+      74: 7400048
+    second: stand_hold
+  - first:
+      74: 7400050
+    second: speed
+  - first:
+      74: 7400052
+    second: fly
+  - first:
+      74: 7400054
+    second: fly_2
+  - first:
+      74: 7400056
+    second: fly_1
+  - first:
+      74: 7400058
+    second: fly_3
+  - first:
+      74: 7400060
+    second: fly2
+  - first:
+      74: 7400062
+    second: fly1
+  - first:
+      74: 7400064
+    second: fly3
+  - first:
+      74: 7400066
+    second: show
+  - first:
+      74: 7400068
+    second: idle1
+  - first:
+      74: 7400070
+    second: jump2
+  - first:
+      74: 7400072
+    second: rideup
+  - first:
+      74: 7400074
+    second: rideoff
+  - first:
+      74: 7400076
+    second: run
+  - first:
+      74: 7400078
+    second: ridestand
+  - first:
+      74: 7400080
+    second: stand_ride2
+  - first:
+      74: 7400082
+    second: ridemove
+  - first:
+      74: 7400084
+    second: move_ride2
+  - first:
+      74: 7400086
+    second: stand_ride3
+  - first:
+      74: 7400088
+    second: move_ride3
+  - first:
+      74: 7400090
+    second: move_unarmed
+  - first:
+      74: 7400092
+    second: t_pose
+  - first:
+      74: 7400094
+    second: exchange3_stand2_stand1
+  - first:
+      74: 7400096
+    second: stand3
+  - first:
+      74: 7400098
+    second: attack1_2_pro
+  - first:
+      74: 7400100
+    second: attack1_1
+  - first:
+      74: 7400102
+    second: attack1_2
+  - first:
+      74: 7400104
+    second: attack1_3
+  - first:
+      74: 7400106
+    second: jump4
+  - first:
+      74: 7400108
+    second: jump5
+  - first:
+      74: 7400110
+    second: sprint
+  - first:
+      74: 7400112
+    second: injured1
+  - first:
+      74: 7400114
+    second: injured2
+  - first:
+      74: 7400116
+    second: death
+  - first:
+      74: 7400118
+    second: stand2
+  - first:
+      74: 7400120
+    second: getup
+  - first:
+      74: 7400122
+    second: exchange1_stand2_run
+  - first:
+      74: 7400124
+    second: exchange2_run_stand2
+  - first:
+      74: 7400126
+    second: exchange4_stand1_stand2
+  - first:
+      74: 7400128
+    second: gather1
+  - first:
+      74: 7400130
+    second: gather2
+  - first:
+      74: 7400132
+    second: gather3
+  - first:
+      74: 7400134
+    second: mountstand1
+  - first:
+      74: 7400136
+    second: mountstand3
+  - first:
+      74: 7400138
+    second: mountrun
+  - first:
+      74: 7400140
+    second: slip
+  - first:
+      74: 7400142
+    second: get mount
+  - first:
+      74: 7400144
+    second: ready
+  - first:
+      74: 7400146
+    second: walk
+  - first:
+      74: 7400148
+    second: change
+  - first:
+      74: 7400150
+    second: talk
+  - first:
+      74: 7400152
+    second: idle2
+  - first:
+      74: 7400154
+    second: behit2
+  - first:
+      74: 7400156
+    second: exit
+  - first:
+      74: 7400158
+    second: jump1
+  - first:
+      74: 7400160
+    second: flyspeed
+  - first:
+      74: 7400162
+    second: flystand
+  - first:
+      74: 7400164
+    second: flyidle
+  - first:
+      74: 7400166
+    second: flyup
+  - first:
+      74: 7400168
+    second: flydown
+  - first:
+      74: 7400170
+    second: attack1end
+  - first:
+      74: 7400172
+    second: attack2end
+  - first:
+      74: 7400174
+    second: skill6
+  - first:
+      74: 7400176
+    second: idle
+  - first:
+      74: 7400178
+    second: skill8
+  - first:
+      74: 7400180
+    second: skill2
+  - first:
+      74: 7400182
+    second: flymove
+  - first:
+      74: 7400184
+    second: rideup02
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      111: 11100000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: 1001
+  - first:
+      137: 13700002
+    second: 1002
+  - first:
+      137: 13700004
+    second: 1003
+  - first:
+      137: 13700006
+    second: 1004
+  - first:
+      137: 13700008
+    second: 1005
+  - first:
+      137: 13700010
+    second: 1006
+  - first:
+      137: 13700012
+    second: 1007
+  - first:
+      137: 13700014
+    second: 1008
+  - first:
+      137: 13700016
+    second: 1009
+  - first:
+      137: 13700018
+    second: 1501
+  - first:
+      137: 13700020
+    second: 1502
+  - first:
+      137: 13700022
+    second: 1503
+  - first:
+      137: 13700024
+    second: 1504
+  - first:
+      137: 13700026
+    second: 1505
+  - first:
+      137: 13700028
+    second: 1506
+  - first:
+      137: 13700030
+    second: 1010
+  - first:
+      137: 13700032
+    second: 1507
+  - first:
+      137: 13700034
+    second: 1508
+  - first:
+      137: 13700036
+    second: 1509
+  - first:
+      137: 13700038
+    second: 1510
+  - first:
+      137: 13700040
+    second: 1511
+  - first:
+      137: 13700042
+    second: 1512
+  - first:
+      137: 13700044
+    second: wp1
+  - first:
+      137: 13700046
+    second: pCylinder10
+  - first:
+      137: 13700048
+    second: Pokemon_male_01
+  - first:
+      137: 13700050
+    second: Role100014_B001
+  - first:
+      137: 13700052
+    second: Role100014_H001
+  - first:
+      137: 13700054
+    second: Weapon110014
+  - first:
+      41386430: 2186277476908879412
+    second: ImportLogs
+  externalObjects: {}
+  materials:
+    materialImportMode: 0
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 1
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0
+    animationPositionError: 0
+    animationScaleError: 0
+    animationWrapMode: 0
+    extraExposedTransformPaths:
+    - FxCloak
+    - FxWing
+    - FxRoot
+    - FxFootLeft
+    - FxFootRight
+    - FxHandRight
+    - FxHandLeft
+    - FxOrnaments
+    - FxArtifact
+    - FxWeaponA
+    - FxWeaponB
+    - FxRide
+    - FxBody
+    - FxHP
+    - Wing
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: stand
+      takeName: 
+      internalID: 0
+      firstFrame: 5
+      lastFrame: 59
+      wrapMode: 2
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: jump
+      takeName: 
+      internalID: 0
+      firstFrame: 75
+      lastFrame: 110
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: move
+      takeName: 
+      internalID: 0
+      firstFrame: 150
+      lastFrame: 176
+      wrapMode: 2
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: stand_hold
+      takeName: 
+      internalID: 0
+      firstFrame: 220
+      lastFrame: 280
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: move_hold
+      takeName: 
+      internalID: 0
+      firstFrame: 285
+      lastFrame: 309
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: pick
+      takeName: 
+      internalID: 0
+      firstFrame: 580
+      lastFrame: 648
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: rideup
+      takeName: 
+      internalID: 0
+      firstFrame: 1130
+      lastFrame: 1146
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: ridestand
+      takeName: 
+      internalID: 0
+      firstFrame: 860
+      lastFrame: 920
+      wrapMode: 2
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: ridemove
+      takeName: 
+      internalID: 0
+      firstFrame: 940
+      lastFrame: 980
+      wrapMode: 2
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: ridedown
+      takeName: 
+      internalID: 0
+      firstFrame: 1160
+      lastFrame: 1175
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: death
+      takeName: 
+      internalID: 0
+      firstFrame: 219
+      lastFrame: 277
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: attack1
+      takeName: 
+      internalID: 0
+      firstFrame: 301
+      lastFrame: 317
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: attack2
+      takeName: 
+      internalID: 0
+      firstFrame: 340
+      lastFrame: 356
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: attack3
+      takeName: 
+      internalID: 0
+      firstFrame: 501
+      lastFrame: 520
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: attack4
+      takeName: 
+      internalID: 0
+      firstFrame: 380
+      lastFrame: 409
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: skill9
+      takeName: 
+      internalID: 0
+      firstFrame: 1000
+      lastFrame: 1024
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: skill1
+      takeName: 
+      internalID: 0
+      firstFrame: 1658
+      lastFrame: 1679
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: skill3
+      takeName: 
+      internalID: 0
+      firstFrame: 535
+      lastFrame: 570
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: skill7
+      takeName: 
+      internalID: 0
+      firstFrame: 422
+      lastFrame: 458
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: skill4
+      takeName: 
+      internalID: 0
+      firstFrame: 1071
+      lastFrame: 1113
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: speed
+      takeName: 
+      internalID: 0
+      firstFrame: 1060
+      lastFrame: 1075
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: behit1
+      takeName: 
+      internalID: 0
+      firstFrame: 190
+      lastFrame: 206
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: enter
+      takeName: 
+      internalID: 0
+      firstFrame: 740
+      lastFrame: 795
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: ready
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 73
+      lastFrame: 137
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: walk
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 1104
+      lastFrame: 1128
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: change
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 975
+      lastFrame: 1049
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: talk
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 515
+      lastFrame: 555
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: behit2
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 1085
+      lastFrame: 1095
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: exit
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 155
+      lastFrame: 166
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: jump1
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 115
+      lastFrame: 150
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: jump2
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 155
+      lastFrame: 190
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: flyspeed
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 73
+      lastFrame: 137
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: flystand
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 5
+      lastFrame: 59
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: flyidle
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 5
+      lastFrame: 59
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: flyup
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 1464
+      lastFrame: 1508
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: flydown
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 1464
+      lastFrame: 1508
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: attack1end
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 318
+      lastFrame: 330
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: attack2end
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 357
+      lastFrame: 365
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: skill6
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 1658
+      lastFrame: 1730
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: idle
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 1761
+      lastFrame: 1884
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: skill8
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 1680
+      lastFrame: 1730
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: skill2
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 671
+      lastFrame: 714
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: flymove
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 1900
+      lastFrame: 1964
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: rideup02
+      takeName: Take 001
+      internalID: 0
+      firstFrame: 1130
+      lastFrame: 1143
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 2
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 0
+    importBlendShapes: 0
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 2
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,37 @@
+{
+  "guid": "03b90640-4db3-43c2-bf4d-6b5da870888c",
+  "name": "EntityAgent",
+  "alias": "实体Agent",
+  "exportId": 1056409724,
+  "innerTypeGuid0": "___int___",
+  "innerTypeGuid1": "___int___",
+  "flag": 8,
+  "fields": {
+    "c1805859-c911-488c-bf5b-9d07f95d7fd1": {
+      "guid": "c1805859-c911-488c-bf5b-9d07f95d7fd1",
+      "name": "EntityType",
+      "alias": "实体类型",
+      "index": 0,
+      "exportId": 674704919,
+      "typeGuid": "22ef2a6d-2e29-43df-aabf-bb4dc10946bc",
+      "defaultValue": "e26189f9-c3fb-4e79-9270-5c0144935bdc"
+    },
+    "36ac336f-8225-4eeb-9bf8-5c477798094f": {
+      "guid": "36ac336f-8225-4eeb-9bf8-5c477798094f",
+      "name": "EntityID",
+      "alias": "实体ID",
+      "index": 1,
+      "exportId": 811238062
+    },
+    "ac2e842c-0ecd-4055-9179-fa2ee79923f5": {
+      "guid": "ac2e842c-0ecd-4055-9179-fa2ee79923f5",
+      "name": "Param",
+      "alias": "参数",
+      "index": 2,
+      "exportId": 207775791
+    }
+  },
+  "methods": {},
+  "exportPath": "..\\..\\Assets\\Scripts\\w1code\\Scripts\\GameScripts\\Battle\\Logic\\StateScript\\agent",
+  "namespace": "WE.Battle.Logic"
+}

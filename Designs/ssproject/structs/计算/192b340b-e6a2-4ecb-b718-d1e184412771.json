@@ -1,0 +1,64 @@
+{
+  "guid": "192b340b-e6a2-4ecb-b718-d1e184412771",
+  "name": "Compare",
+  "alias": "比较大小",
+  "exportId": 822721772,
+  "baseType": "",
+  "group": "计算",
+  "fields": [
+    {
+      "guid": "7e68eb21-0f75-4fdd-8b91-dd2a17164a59",
+      "name": "a",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 200769393
+    },
+    {
+      "guid": "d1d5117c-a7a9-482f-9e8a-9d4528d124ef",
+      "name": "b",
+      "typeGuid": "___ms_xna_fp___",
+      "dataId": 840206227
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "ff940edc-9535-434a-b07f-34c6868970b7",
+      "name": "a",
+      "exportId": 806588962,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "bindFieldGuid": "7e68eb21-0f75-4fdd-8b91-dd2a17164a59",
+      "dataId": 216684728
+    },
+    {
+      "guid": "7a61dd9e-970d-45ab-80b5-2bbad7762301",
+      "name": "b",
+      "exportId": 848160519,
+      "paramType": "Microsoft.MathLibs.Math.FP",
+      "bindFieldGuid": "d1d5117c-a7a9-482f-9e8a-9d4528d124ef",
+      "dataId": 322139034
+    }
+  ],
+  "width": 150.0,
+  "isSystemNode": true,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    200769393,
+    840206227,
+    216684728,
+    322139034
+  ],
+  "outParams": [
+    {
+      "guid": "58614a22-b9b9-4353-b4a8-bc2efb6a4fe1",
+      "name": "result",
+      "alias": "比较结果",
+      "exportId": 26276955,
+      "paramType": "bool"
+    }
+  ],
+  "syncFields": [],
+  "description": "比较两个定点数大小\n\n如果a < b返回true，否则返回false\n\n这个节点主要用与概率判断"
+}

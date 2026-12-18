@@ -1,0 +1,87 @@
+{
+  "guid": "13d45184-06d6-4404-a5a7-0fc4dd15bf54",
+  "name": "CombineString",
+  "alias": "拼接字符串",
+  "exportId": 492063333,
+  "baseType": "",
+  "group": "字符串",
+  "fields": [
+    {
+      "guid": "f6712378-5eb9-421f-b3f0-90d3606daca3",
+      "name": "input1",
+      "alias": "输入1",
+      "typeGuid": "___string___",
+      "dataId": 200769393
+    },
+    {
+      "guid": "4c101924-b1b3-44be-b47f-fd583e16c47f",
+      "name": "input2",
+      "alias": "输入2",
+      "typeGuid": "___string___",
+      "dataId": 932332671
+    },
+    {
+      "guid": "beefcbe5-44eb-4de7-8777-b5022e9eabcf",
+      "name": "input3",
+      "alias": "输入3",
+      "typeGuid": "___string___",
+      "dataId": 564398588
+    }
+  ],
+  "inPorts": [],
+  "outPorts": [],
+  "inParams": [
+    {
+      "guid": "1f05a482-86da-437b-be55-6a1ecd6afc31",
+      "name": "input1",
+      "alias": "输入1",
+      "exportId": 917997115,
+      "paramType": "string",
+      "bindFieldGuid": "f6712378-5eb9-421f-b3f0-90d3606daca3",
+      "dataId": 216684728
+    },
+    {
+      "guid": "211fa5e5-a9d5-4c21-86f7-b8f3ca5f36a4",
+      "name": "input2",
+      "alias": "输入2",
+      "exportId": 844506190,
+      "paramType": "string",
+      "bindFieldGuid": "4c101924-b1b3-44be-b47f-fd583e16c47f",
+      "dataId": 844506190
+    },
+    {
+      "guid": "c61f3eb9-ce6c-455c-9dde-b9edee58f90b",
+      "name": "input3",
+      "alias": "输入3",
+      "exportId": 747830609,
+      "paramType": "string",
+      "bindFieldGuid": "beefcbe5-44eb-4de7-8777-b5022e9eabcf",
+      "dataId": 747830609
+    }
+  ],
+  "width": 130.0,
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    200769393,
+    840206227,
+    216684728,
+    322139034,
+    844506190,
+    747830609,
+    932332671,
+    564398588
+  ],
+  "outParams": [
+    {
+      "guid": "ebd055cf-8f1b-47c4-8d92-537aaeb83f01",
+      "name": "result",
+      "alias": "字符串",
+      "exportId": 977311454,
+      "paramType": "string"
+    }
+  ],
+  "syncFields": []
+}

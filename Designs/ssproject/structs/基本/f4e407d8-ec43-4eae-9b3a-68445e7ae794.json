@@ -1,0 +1,36 @@
+{
+  "guid": "f4e407d8-ec43-4eae-9b3a-68445e7ae794",
+  "name": "MultiToOne",
+  "alias": "汇集器",
+  "exportId": 942880900,
+  "baseType": "",
+  "group": "基本",
+  "fields": [],
+  "inPorts": [
+    {
+      "guid": "8eb5d507-0df3-4394-92e7-c53d5e617f94",
+      "name": "In",
+      "exportId": 298485059
+    }
+  ],
+  "outPorts": [
+    {
+      "guid": "c90a269b-0872-497c-84b8-74314a0ab5d7",
+      "name": "Out",
+      "exportId": 330446928,
+      "dataId": 535700294
+    }
+  ],
+  "inParams": [],
+  "width": 140.0,
+  "isLogicNode": false,
+  "tagSet": {
+    "tagGuids": []
+  },
+  "dataHashs": [
+    535700294
+  ],
+  "outParams": [],
+  "syncFields": [],
+  "description": "将多路数据的输入，汇集到一起进行输出"
+}

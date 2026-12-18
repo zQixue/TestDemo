@@ -1,0 +1,11 @@
+{
+  "guid": "abcc9256-b720-41db-b4d1-423c76a751cf",
+  "name": "TestBigboom",
+  "alias": "测试子弹",
+  "exportId": 975262104,
+  "group": "子弹",
+  "category": "bullet",
+  "tagSet": {
+    "tagGuids": []
+  }
+}
