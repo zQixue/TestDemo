@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "com.buf.battlescriptx", "com.buf.battlescriptx.csproj", "{b5a18232-07ac-2ccd-cb7c-1e45a1103d6e}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "com.buf.battlescriptx.runtime", "com.buf.battlescriptx.runtime.csproj", "{73bc8114-c263-e294-2f2f-685b863ba82a}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-firstpass", "Assembly-CSharp-firstpass.csproj", "{b640f016-d24c-00dc-73ee-70933c155a26}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathLibs.Math", "MathLibs.Math.csproj", "{e8b4d73c-1d79-5c3b-e178-cd27724ca6d6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{b12dca41-752f-898f-e487-7b9089ce2b97}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{58e3661b-079a-62ef-ff4e-a619fd9b3a5b}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor-firstpass", "Assembly-CSharp-Editor-firstpass.csproj", "{0fd422e2-aa3e-7c4f-b689-cee057fe918d}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{b5a18232-07ac-2ccd-cb7c-1e45a1103d6e}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{b5a18232-07ac-2ccd-cb7c-1e45a1103d6e}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73bc8114-c263-e294-2f2f-685b863ba82a}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73bc8114-c263-e294-2f2f-685b863ba82a}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{b640f016-d24c-00dc-73ee-70933c155a26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{b640f016-d24c-00dc-73ee-70933c155a26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{e8b4d73c-1d79-5c3b-e178-cd27724ca6d6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{e8b4d73c-1d79-5c3b-e178-cd27724ca6d6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{b12dca41-752f-898f-e487-7b9089ce2b97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{b12dca41-752f-898f-e487-7b9089ce2b97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58e3661b-079a-62ef-ff4e-a619fd9b3a5b}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58e3661b-079a-62ef-ff4e-a619fd9b3a5b}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0fd422e2-aa3e-7c4f-b689-cee057fe918d}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0fd422e2-aa3e-7c4f-b689-cee057fe918d}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
