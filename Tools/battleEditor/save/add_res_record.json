@@ -1,0 +1,354 @@
+{
+  "name": ".",
+  "realPath": ".",
+  "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android",
+  "indentLevel": 0,
+  "priority": 1024,
+  "override": false,
+  "files": [],
+  "dirs": [
+    {
+      "name": "art",
+      "realPath": "Art",
+      "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Art",
+      "indentLevel": 1,
+      "priority": 1024,
+      "override": false,
+      "files": [
+        {
+          "name": "art/lanresobj_en_add.unity3d",
+          "realPath": "Art/LanResObj_en_add.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Art\\LanResObj_en_add.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        }
+      ],
+      "dirs": []
+    },
+    {
+      "name": "document",
+      "realPath": "Document",
+      "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document",
+      "indentLevel": 1,
+      "priority": 1024,
+      "override": false,
+      "files": [
+        {
+          "name": "document/addlanguagearabic.unity3d",
+          "realPath": "Document/AddLanguageArabic.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageArabic.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagebahasamelayu.unity3d",
+          "realPath": "Document/AddLanguageBahasaMelayu.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageBahasaMelayu.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageburmese.unity3d",
+          "realPath": "Document/AddLanguageBurmese.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageBurmese.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageburmeseu.unity3d",
+          "realPath": "Document/AddLanguageBurmeseU.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageBurmeseU.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagecn.unity3d",
+          "realPath": "Document/AddLanguageCN.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageCN.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagecntraditional.unity3d",
+          "realPath": "Document/AddLanguageCNTraditional.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageCNTraditional.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageczech.unity3d",
+          "realPath": "Document/AddLanguageCzech.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageCzech.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagedutch.unity3d",
+          "realPath": "Document/AddLanguageDutch.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageDutch.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageen.unity3d",
+          "realPath": "Document/AddLanguageEN.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageEN.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagefrench.unity3d",
+          "realPath": "Document/AddLanguageFrench.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageFrench.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagegerman.unity3d",
+          "realPath": "Document/AddLanguageGerman.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageGerman.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagehindi.unity3d",
+          "realPath": "Document/AddLanguageHindi.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageHindi.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagehugarian.unity3d",
+          "realPath": "Document/AddLanguageHugarian.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageHugarian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageindonesian.unity3d",
+          "realPath": "Document/AddLanguageIndonesian.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageIndonesian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageitalian.unity3d",
+          "realPath": "Document/AddLanguageItalian.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageItalian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagejapan.unity3d",
+          "realPath": "Document/AddLanguageJapan.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageJapan.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagekhmer.unity3d",
+          "realPath": "Document/AddLanguageKhmer.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageKhmer.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagekorean.unity3d",
+          "realPath": "Document/AddLanguageKorean.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageKorean.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagepolish.unity3d",
+          "realPath": "Document/AddLanguagePolish.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguagePolish.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagepor.unity3d",
+          "realPath": "Document/AddLanguagePOR.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguagePOR.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageromanian.unity3d",
+          "realPath": "Document/AddLanguageRomanian.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageRomanian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagerussian.unity3d",
+          "realPath": "Document/AddLanguageRussian.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageRussian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagespanish.unity3d",
+          "realPath": "Document/AddLanguageSpanish.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageSpanish.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagetagalog.unity3d",
+          "realPath": "Document/AddLanguageTagalog.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageTagalog.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagethai.unity3d",
+          "realPath": "Document/AddLanguageThai.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageThai.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageturkish.unity3d",
+          "realPath": "Document/AddLanguageTurkish.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageTurkish.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagevietnamese.unity3d",
+          "realPath": "Document/AddLanguageVietnamese.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\Document\\AddLanguageVietnamese.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        }
+      ],
+      "dirs": []
+    },
+    {
+      "name": "ui",
+      "realPath": "UI",
+      "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\UI",
+      "indentLevel": 1,
+      "priority": 1024,
+      "override": false,
+      "files": [
+        {
+          "name": "ui/atlas_achievementbase_add.unity3d",
+          "realPath": "UI/Atlas_AchievementBase_add.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\UI\\Atlas_AchievementBase_add.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "ui/atlas_activitytest2_add.unity3d",
+          "realPath": "UI/Atlas_ActivityTest2_add.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\UI\\Atlas_ActivityTest2_add.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "ui/atlas_activitytest_add.unity3d",
+          "realPath": "UI/Atlas_ActivityTest_add.unity3d",
+          "path": "c:\\work\\muf\\mufproj\\branch\\dev3.0\\tools\\octopus\\save\\..\\..\\..\\res_version\\Android\\UI\\Atlas_ActivityTest_add.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        }
+      ],
+      "dirs": []
+    }
+  ]
+}

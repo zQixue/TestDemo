@@ -1,0 +1,5 @@
+{
+  "bankPath": "..\\..\\..\\MLWwise\\moba\\GeneratedSoundBanks",
+  "wwiseVersion": "2015",
+  "splitPattern": "vo_\\d+|Play_\\d+"
+}

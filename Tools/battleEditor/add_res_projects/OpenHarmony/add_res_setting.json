@@ -1,0 +1,11 @@
+{
+  "extendPath": "",
+  "workingPath": "..\\..\\..\\..\\res_version\\OpenHarmony",
+  "extensions": "bnk;wem;unity3d",
+  "useZip": false,
+  "ftpAddress": "192.168.15.118",
+  "ftpPort": 8989,
+  "ftpUser": "python",
+  "ftpPassword": "123456",
+  "useMD5": true
+}

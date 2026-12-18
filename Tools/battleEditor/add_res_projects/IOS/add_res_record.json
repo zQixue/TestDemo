@@ -1,0 +1,614 @@
+{
+  "name": ".",
+  "realPath": ".",
+  "path": "c:/work/muf/mufproj/mufproj/res_version/android",
+  "indentLevel": 0,
+  "priority": 1024,
+  "override": false,
+  "files": [],
+  "dirs": [
+    {
+      "name": "art",
+      "realPath": "Art",
+      "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Art",
+      "indentLevel": 1,
+      "priority": 1024,
+      "override": false,
+      "files": [
+        {
+          "name": "art/lanresobj_en_add.unity3d",
+          "realPath": "Art/LanResObj_en_add.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Art\\LanResObj_en_add.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        }
+      ],
+      "dirs": []
+    },
+    {
+      "name": "document",
+      "realPath": "Document",
+      "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document",
+      "indentLevel": 1,
+      "priority": 1024,
+      "override": false,
+      "files": [
+        {
+          "name": "document/addlanguagearabic.unity3d",
+          "realPath": "Document/AddLanguageArabic.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageArabic.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagebahasamelayu.unity3d",
+          "realPath": "Document/AddLanguageBahasaMelayu.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageBahasaMelayu.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageburmese.unity3d",
+          "realPath": "Document/AddLanguageBurmese.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageBurmese.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageburmeseu.unity3d",
+          "realPath": "Document/AddLanguageBurmeseU.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageBurmeseU.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagecn.unity3d",
+          "realPath": "Document/AddLanguageCN.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageCN.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagecntraditional.unity3d",
+          "realPath": "Document/AddLanguageCNTraditional.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageCNTraditional.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageczech.unity3d",
+          "realPath": "Document/AddLanguageCzech.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageCzech.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagedutch.unity3d",
+          "realPath": "Document/AddLanguageDutch.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageDutch.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageen.unity3d",
+          "realPath": "Document/AddLanguageEN.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageEN.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagefrench.unity3d",
+          "realPath": "Document/AddLanguageFrench.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageFrench.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagegerman.unity3d",
+          "realPath": "Document/AddLanguageGerman.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageGerman.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagehindi.unity3d",
+          "realPath": "Document/AddLanguageHindi.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageHindi.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagehugarian.unity3d",
+          "realPath": "Document/AddLanguageHugarian.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageHugarian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageindonesian.unity3d",
+          "realPath": "Document/AddLanguageIndonesian.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageIndonesian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageitalian.unity3d",
+          "realPath": "Document/AddLanguageItalian.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageItalian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagejapan.unity3d",
+          "realPath": "Document/AddLanguageJapan.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageJapan.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagekhmer.unity3d",
+          "realPath": "Document/AddLanguageKhmer.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageKhmer.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagekorean.unity3d",
+          "realPath": "Document/AddLanguageKorean.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageKorean.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagepolish.unity3d",
+          "realPath": "Document/AddLanguagePolish.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguagePolish.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagepor.unity3d",
+          "realPath": "Document/AddLanguagePOR.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguagePOR.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageromanian.unity3d",
+          "realPath": "Document/AddLanguageRomanian.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageRomanian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagerussian.unity3d",
+          "realPath": "Document/AddLanguageRussian.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageRussian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagespanish.unity3d",
+          "realPath": "Document/AddLanguageSpanish.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageSpanish.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagetagalog.unity3d",
+          "realPath": "Document/AddLanguageTagalog.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageTagalog.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagethai.unity3d",
+          "realPath": "Document/AddLanguageThai.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageThai.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguageturkish.unity3d",
+          "realPath": "Document/AddLanguageTurkish.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageTurkish.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/addlanguagevietnamese.unity3d",
+          "realPath": "Document/AddLanguageVietnamese.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AddLanguageVietnamese.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagearabic.unity3d",
+          "realPath": "Document/AllLanguageArabic.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageArabic.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagebahasamelayu.unity3d",
+          "realPath": "Document/AllLanguageBahasaMelayu.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageBahasaMelayu.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguageburmese.unity3d",
+          "realPath": "Document/AllLanguageBurmese.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageBurmese.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguageburmeseu.unity3d",
+          "realPath": "Document/AllLanguageBurmeseU.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageBurmeseU.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagecn.unity3d",
+          "realPath": "Document/AllLanguageCN.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageCN.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagecntraditional.unity3d",
+          "realPath": "Document/AllLanguageCNTraditional.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageCNTraditional.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguageczech.unity3d",
+          "realPath": "Document/AllLanguageCzech.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageCzech.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagedutch.unity3d",
+          "realPath": "Document/AllLanguageDutch.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageDutch.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagefrench.unity3d",
+          "realPath": "Document/AllLanguageFrench.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageFrench.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagegerman.unity3d",
+          "realPath": "Document/AllLanguageGerman.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageGerman.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagehindi.unity3d",
+          "realPath": "Document/AllLanguageHindi.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageHindi.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagehugarian.unity3d",
+          "realPath": "Document/AllLanguageHugarian.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageHugarian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguageindonesian.unity3d",
+          "realPath": "Document/AllLanguageIndonesian.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageIndonesian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguageitalian.unity3d",
+          "realPath": "Document/AllLanguageItalian.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageItalian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagejapan.unity3d",
+          "realPath": "Document/AllLanguageJapan.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageJapan.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagekhmer.unity3d",
+          "realPath": "Document/AllLanguageKhmer.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageKhmer.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagekorean.unity3d",
+          "realPath": "Document/AllLanguageKorean.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageKorean.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagepolish.unity3d",
+          "realPath": "Document/AllLanguagePolish.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguagePolish.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagepor.unity3d",
+          "realPath": "Document/AllLanguagePOR.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguagePOR.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguageromanian.unity3d",
+          "realPath": "Document/AllLanguageRomanian.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageRomanian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagerussian.unity3d",
+          "realPath": "Document/AllLanguageRussian.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageRussian.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagespanish.unity3d",
+          "realPath": "Document/AllLanguageSpanish.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageSpanish.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagetagalog.unity3d",
+          "realPath": "Document/AllLanguageTagalog.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageTagalog.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagethai.unity3d",
+          "realPath": "Document/AllLanguageThai.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageThai.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguageturkish.unity3d",
+          "realPath": "Document/AllLanguageTurkish.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageTurkish.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "document/alllanguagevietnamese.unity3d",
+          "realPath": "Document/AllLanguageVietnamese.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\Document\\AllLanguageVietnamese.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        }
+      ],
+      "dirs": []
+    },
+    {
+      "name": "ui",
+      "realPath": "UI",
+      "path": "c:/work/muf/mufproj/mufproj/res_version/android\\UI",
+      "indentLevel": 1,
+      "priority": 1024,
+      "override": false,
+      "files": [
+        {
+          "name": "ui/atlas_achievementbase_add.unity3d",
+          "realPath": "UI/Atlas_AchievementBase_add.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\UI\\Atlas_AchievementBase_add.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "ui/atlas_activitytest2_add.unity3d",
+          "realPath": "UI/Atlas_ActivityTest2_add.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\UI\\Atlas_ActivityTest2_add.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        },
+        {
+          "name": "ui/atlas_activitytest_add.unity3d",
+          "realPath": "UI/Atlas_ActivityTest_add.unity3d",
+          "path": "c:/work/muf/mufproj/mufproj/res_version/android\\UI\\Atlas_ActivityTest_add.unity3d",
+          "indentLevel": 0,
+          "priority": 1024,
+          "override": false,
+          "description": "",
+          "tags": []
+        }
+      ],
+      "dirs": []
+    }
+  ]
+}

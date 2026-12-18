@@ -1,0 +1,60 @@
+{
+  "targetFiles": [
+    {
+      "path": "..\\..\\Assets\\Document\\Skill.csv",
+      "group": "",
+      "active": true
+    },
+    {
+      "path": "..\\..\\Assets\\Document\\CommonEffect.csv",
+      "group": "",
+      "active": true
+    },
+    {
+      "path": "..\\..\\Assets\\Document\\Effect.csv",
+      "group": "",
+      "active": true
+    },
+    {
+      "path": "..\\..\\Assets\\Document\\Trigger.csv",
+      "group": "",
+      "active": true
+    },
+    {
+      "path": "..\\..\\Assets\\CustomMode\\MagicChess\\Document\\MCTrigger.csv",
+      "group": "",
+      "active": true
+    }
+  ],
+  "startVersion": "210544",
+  "endVersion": "211565",
+  "targetVersion": "111",
+  "targetDirs": [
+    {
+      "path": "..\\..\\Assets\\Document",
+      "group": "",
+      "active": true
+    },
+    {
+      "path": "..\\..\\Assets\\CustomMode\\ArenaMode\\Document",
+      "group": "",
+      "active": true
+    },
+    {
+      "path": "..\\..\\Assets\\CustomMode\\DefenceMode\\Document",
+      "group": "",
+      "active": true
+    },
+    {
+      "path": "..\\..\\Assets\\CustomMode\\MagicChess\\Document",
+      "group": "",
+      "active": true
+    },
+    {
+      "path": "..\\..\\Assets\\CustomMode\\PartyMode\\Document",
+      "group": "",
+      "active": true
+    }
+  ],
+  "exportPath": "..\\..\\Assets\\Document"
+}

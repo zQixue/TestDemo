@@ -1,0 +1,13 @@
+F:\Project\OtherProject\TestDemo\Tools\Blender\make_low_poly_tree.py:26: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+00:01.109  render           | Saved: 'F:\Project\OtherProject\TestDemo\Tools\Blender\Output\LowPolyTree_preview.png'
+Info: Saved as "LowPolyTree.blend"
+
+FBX export starting... 'F:\\Project\\OtherProject\\TestDemo\\Assets\\Model\\BlenderTree\\LowPolyTree.fbx'
+export finished in 0.0057 sec.
+TREE_EXPORT_OK F:\Project\OtherProject\TestDemo\Assets\Model\BlenderTree\LowPolyTree.fbx
+TREE_POLYGONS 520
+TREE_MATERIALS 2
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

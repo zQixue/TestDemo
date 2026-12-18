@@ -108,8 +108,6 @@ InitTestScene*.unity*
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
 
-# Project-specific: large external tools / generated data / temp files
-/HybridCLRData/
-/Tools/
+# Project-specific: temp files
 /.idea/
 /.tmpfiles/

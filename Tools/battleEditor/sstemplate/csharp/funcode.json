@@ -1,0 +1,137 @@
+{
+  "namespace" : "buf.battlescriptx",
+  "extension": "cs",
+  "operates": {
+    "and" : "&&",
+    "or" : "||",
+    "mod" : "%",
+    "div" : "/",
+    "X" : "*"
+  },
+  "fieldMaps": [
+    {
+      "srcName": "Int",
+      "dstName": "int",      
+      "binaryReader" : "ReadInt32",
+      "defaultValueTemplate": ""
+    },
+    {
+      "srcName": "UInt",
+      "dstName": "uint",      
+      "binaryReader" : "ReadUInt32",
+      "defaultValueTemplate": ""
+    },
+    {
+      "srcName": "Float",
+      "dstName": "float",
+      "binaryReader" : "ReadSingle",
+      "defaultValueTemplate": "{{value}}f"
+    },
+    {
+      "srcName": "Double",
+      "dstName": "double",
+      "binaryReader" : "ReadDouble",
+      "defaultValueTemplate": "{{value}}"
+    },    
+    {
+      "srcName": "Bool",
+      "dstName": "bool",
+      "binaryReader" : "ReadBoolean",
+      "defaultValueTemplate": ""
+    },
+    {
+      "srcName": "Script",
+      "dstName": "int",
+      "binaryReader" : "ReadInt32",
+      "defaultValueTemplate": "{{value}}"
+    },
+    {
+      "srcName": "Agent",
+      "dstName": "int",
+      "binaryReader" : "ReadInt32",
+      "defaultValueTemplate": "{{value}}"
+    },    
+    {
+      "srcName": "String",
+      "dstName": "string",
+      "binaryReader" : "ReadString",
+      "defaultValueTemplate": "\"{{value}}\""
+    },  
+    {
+      "srcName": "Map",
+      "dstName": "Dictionary<{{params.innerType2.exportType}} , {{params.innerType1.exportType}}>",      
+      "defaultValueTemplate": "new Dictionary<{{params.type.innerType2.exportType}} , {{params.type.innerType1.exportType}}>()"
+    },    
+    {
+      "srcName": "List",
+      "dstName": "List<{{params.innerType1.exportType}}>",      
+      "defaultValueTemplate": "new List<{{params.type.innerType1.exportType}}>()"
+    },
+    {
+      "srcName": "Union",
+      "dstName": "Union",     
+      "binaryReader" : "ReadUnion",             
+      "defaultValueTemplate": "(Union)0"
+    },    
+    {
+      "srcName": "Vector3d",
+      "dstName": "Vector3d",     
+      "binaryReader" : "ReadVector3d",             
+      "defaultValueTemplate": "Vector3d.zero"
+    },
+    {
+      "srcName": "Vector3dd",
+      "dstName": "Vector3dd",     
+      "binaryReader" : "BinaryReaderUtil.ReadVector3dd",             
+      "defaultValueTemplate": "Vector3dd.zero"
+    },   
+    {
+      "srcName": "Vector2d",
+      "dstName": "Vector2d",    
+      "binaryReader" : "ReadVector2d",           
+      "defaultValueTemplate": "Vector2d.zero"
+    },      
+    {
+      "srcName": "Vector2dd",
+      "dstName": "Vector2dd",    
+      "binaryReader" : "BinaryReaderUtil.ReadVector2dd",           
+      "defaultValueTemplate": "Vector2dd.zero"
+    }, 
+    {
+      "srcName": "DVector2d",
+      "dstName": "DVector2d",    
+      "binaryReader" : "BinaryReaderUtil.ReadDVector2d",           
+      "defaultValueTemplate": "DVector2d.zero"
+    },     
+    {
+      "srcName": "AgentVar",
+      "dstName": "int",    
+      "binaryReader" : "ReadInt32",           
+      "defaultValueTemplate": "0"
+    }, 
+    {
+      "srcName": "ScriptVar",
+      "dstName": "int",    
+      "binaryReader" : "ReadInt32",           
+      "defaultValueTemplate": "0"
+    },  
+    {
+      "srcName": "Function",
+      "dstName": "int",    
+      "binaryReader" : "ReadInt32",           
+      "defaultValueTemplate": "0"
+    },      
+    {
+      "srcName": "Quaternion",
+      "dstName": "Quaternion",  
+      "binaryReader" : "BinaryReaderUtil.ReadQuaternion",             
+      "defaultValueTemplate": "Quaternion.identity"
+    },    
+    {
+      "srcName": "Color",
+      "dstName": "UnityEngine.Color",            
+      "binaryReader" : "BinaryReaderUtil.ReadColor",  
+      "defaultValueTemplate": "Color.white"
+    }  
+  ]
+}

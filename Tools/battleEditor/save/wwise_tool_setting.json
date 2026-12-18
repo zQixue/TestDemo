@@ -1,0 +1,212 @@
+{
+  "wwiseProjectPath": "..\\..\\..\\WeGame_WWISE\\WwiseSoundProj\\Wegame",
+  "wwiseToolPath": "C:\\Program Files (x86)\\Audiokinetic\\Wwise 2021.1.12.7973\\Authoring\\x64\\Release\\bin",
+  "exportPath": "..\\..\\Assets\\Audio",
+  "exportExcelPath": "..\\..\\Assets\\Audio",
+  "exportConfigs": [
+    {
+      "name": "normal",
+      "exportPath": "..\\..\\Assets\\Audio",
+	  "generateJson": true,
+      "extraExportPaths": []
+    }
+  ],
+  "colInactives": {},
+  "additionalPath": "Audio_Add",
+  "dirMapping": {
+    "guid": "d2f5128b-9d11-4eba-a31b-18599a84c7eb",
+    "name": "目标语言文件夹映射",
+    "justList": false,
+    "items": []
+  },
+  "platforms": [
+    "iOS",
+    "Windows",
+    "Android"
+  ],
+  "exportLanguages": [
+    "English(US)",
+    "Spanish(Spain)",
+    "Turkish"
+  ],
+  "soundBanks": {
+    "bgm_intro": {
+      "isBuildIn": true
+    },
+    "bgm_loading": {
+      "isBuildIn": true
+    },
+    "bgm_pvp03": {
+      "isBuildIn": true
+    },
+    "bgm_select_heros": {
+      "isBuildIn": true
+    },
+    "eventmain": {
+      "isBuildIn": true
+    },
+    "event_show": {
+      "isBuildIn": true
+    },
+    "init": {
+      "isBuildIn": true
+    },
+    "jingle": {
+      "isBuildIn": true
+    },
+    "sfx_1011": {
+      "isBuildIn": true
+    },
+    "sfx_1021": {
+      "isBuildIn": true
+    },
+    "sfx_1031": {
+      "isBuildIn": true
+    },
+    "sfx_1041": {
+      "isBuildIn": true
+    },
+    "sfx_1061": {
+      "isBuildIn": true
+    },
+    "sfx_1071": {
+      "isBuildIn": true
+    },
+    "sfx_1081": {
+      "isBuildIn": true
+    },
+    "sfx_1121": {
+      "isBuildIn": true
+    },
+    "sfx_1131": {
+      "isBuildIn": true
+    },
+    "sfx_1141": {
+      "isBuildIn": true
+    },
+    "sfx_1151": {
+      "isBuildIn": true
+    },
+    "sfx_1161": {
+      "isBuildIn": true
+    },
+    "sfx_1181": {
+      "isBuildIn": true
+    },
+    "sfx_1281": {
+      "isBuildIn": true
+    },
+    "sfx_1291": {
+      "isBuildIn": true
+    },
+    "sfx_1351": {
+      "isBuildIn": true
+    },
+    "sfx_1361": {
+      "isBuildIn": true
+    },
+    "sfx_1391": {
+      "isBuildIn": true
+    },
+    "sfx_1471": {
+      "isBuildIn": true
+    },
+    "sfx_1501": {
+      "isBuildIn": true
+    },
+    "sfx_1511": {
+      "isBuildIn": true
+    },
+    "sfx_1571": {
+      "isBuildIn": true
+    },
+    "sfx_1601": {
+      "isBuildIn": true
+    },
+    "sfx_1851": {
+      "isBuildIn": true
+    },
+    "show_1161_m_ja": {
+      "isBuildIn": true
+    },
+    "show_1181_m_ja": {
+      "isBuildIn": true
+    },
+    "tutorial": {
+      "isBuildIn": true,
+      "extendAdditionalPath": "lan_res_version"
+    },
+    "ui02_sfx": {
+      "isBuildIn": true
+    },
+    "ui03_sfx": {
+      "isBuildIn": true
+    },
+    "ui_guide": {
+      "isBuildIn": true
+    },
+    "ui_sfx": {
+      "isBuildIn": true
+    },
+    "vo_1151": {
+      "isBuildIn": true
+    },
+    "vo_1161": {
+      "isBuildIn": true
+    },
+    "vo_1161_m_ja": {
+      "isBuildIn": true
+    },
+    "vo_1181": {
+      "isBuildIn": true
+    },
+    "vo_1181_m_ja": {
+      "isBuildIn": true
+    },
+    "vo_system": {
+      "isBuildIn": true
+    },
+    "vo_system02": {
+      "isBuildIn": true
+    },
+    "bgm_ui_levelselect": {
+      "isBuildIn": true
+    },
+    "bgm_UI_LevelSelect": {
+      "isBuildIn": true
+    },
+    "bgm_UI_Lobby": {
+      "isBuildIn": true
+    },
+    "ui_common": {
+      "isBuildIn": true
+    },
+    "bgm_ui_lobby": {
+      "isBuildIn": true
+    },
+    "ch01": {
+      "isBuildIn": true
+    },
+    "CH01": {
+      "isBuildIn": true
+    },
+    "monster": {
+      "isBuildIn": true
+    },
+    "bgm_chapter01_01": {
+      "isBuildIn": true
+    },
+    "ui_battle": {
+      "isBuildIn": true
+    },
+    "ui_test": {
+      "isBuildIn": true
+    },
+    "weapon_common": {
+      "isBuildIn": true
+    },
+    "rougelike": {
+      "isBuildIn": true
+    }
+  }
+}

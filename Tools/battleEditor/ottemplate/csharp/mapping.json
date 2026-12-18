@@ -1,0 +1,185 @@
+{
+  "namespace" : "BehaviorTree.Game",
+  "otnamespace" : "BehaviorTree.Game",
+  
+  "extension": "cs",
+  "operates": {
+    "and" : "&&",
+    "or" : "||",
+    "mod" : "%",
+    "div" : "/",
+    "X" : "*"
+  },
+  "fieldMaps": [
+    {
+      "srcName": "Int",
+      "dstName": "int",      
+      "binaryReader" : "ReadInt32",
+      "defaultValueTemplate": ""
+    },
+    {
+      "srcName": "UInt",
+      "dstName": "uint",      
+      "binaryReader" : "ReadUInt32",
+      "defaultValueTemplate": ""
+    },    
+    {
+      "srcName": "Float",
+      "dstName": "float",
+      "binaryReader" : "ReadSingle",
+      "defaultValueTemplate": "{{value}}f"
+    },
+    {
+      "srcName": "Double",
+      "dstName": "double",
+      "binaryReader" : "ReadDouble",
+      "defaultValueTemplate": "{{value}}"
+    },
+    {
+      "srcName": "MXFP",
+      "dstName": "Microsoft.MathLibs.Math.FP",
+      "binaryReader": "ReadSingle",
+      "defaultValueTemplate": "{{value}}f"
+    },
+    {
+      "srcName": "Bool",
+      "dstName": "bool",
+      "binaryReader" : "ReadBoolean",
+      "defaultValueTemplate": ""
+    },
+    {
+      "srcName": "Script",
+      "dstName": "string",
+      "binaryReader" : "ReadString",
+      "defaultValueTemplate": "\"\""
+    },
+    {
+      "srcName": "Group", 
+      "dstName": "int",
+      "binaryReader" : "ReadInt32",
+      "defaultValueTemplate": "{{value}}"
+    },    
+    {
+      "srcName": "Agent",
+      "dstName": "string",
+      "binaryReader" : "ReadString",
+      "defaultValueTemplate": "\"\""
+    },    
+    {
+      "srcName": "String",
+      "dstName": "string",
+      "binaryReader" : "ReadString",
+      "defaultValueTemplate": "\"{{value}}\""
+    },  
+    {
+      "srcName": "Image",
+      "dstName": "string",
+      "binaryReader" : "ReadString",
+      "defaultValueTemplate": "\"{{value}}\""
+    },    
+    {
+      "srcName": "Map",
+      "dstName": "Dictionary<{{params.innerType2.exportType}} , {{params.innerType1.exportType}}>",      
+      "defaultValueTemplate": "new Dictionary<{{params.type.innerType2.exportType}} , {{params.type.innerType1.exportType}}>()"
+    },    
+    {
+      "srcName": "List",
+      "dstName": "List<{{params.innerType1.exportType}}>",      
+      "defaultValueTemplate": "new List<{{params.type.innerType1.exportType}}>()"
+    },
+    {
+      "srcName": "earr",
+      "dstName": "{{params.innerType1.exportType}}[]",      
+      "defaultValueTemplate": "null"      
+    },    
+    {
+      "srcName": "earr2d",
+      "dstName": "{{params.innerType1.exportType}}[][]",      
+      "defaultValueTemplate": "null"      
+    },       
+    {
+      "srcName": "IntArray",
+      "dstName": "int[]",      
+      "binaryReader" : "ReadIntArray",    
+      "defaultValueTemplate": "null"      
+    },       
+    {
+      "srcName": "Union",
+      "dstName": "Union",     
+      "binaryReader" : "ReadUnion",             
+      "defaultValueTemplate": "(Union)0"
+    },    
+    {
+      "srcName": "Vector3",
+      "dstName": "Vector3",     
+      "binaryReader" : "BinaryReaderUtil.ReadVector3",             
+      "defaultValueTemplate": "Vector3.zero"
+    },
+    {
+      "srcName": "Vector3d",
+      "dstName": "Vector3d",     
+      "binaryReader" : "BinaryReaderUtil.ReadVector3d",             
+      "defaultValueTemplate": "Vector3d.zero"
+    },   
+    {
+      "srcName": "Vector2",
+      "dstName": "Vector2",    
+      "binaryReader" : "BinaryReaderUtil.ReadVector2",           
+      "defaultValueTemplate": "Vector2.zero"
+    },      
+    {
+      "srcName": "Vector2d",
+      "dstName": "Vector2d",    
+      "binaryReader" : "BinaryReaderUtil.ReadVector2d",           
+      "defaultValueTemplate": "Vector2d.zero"
+    }, 
+    {
+      "srcName": "DVector2",
+      "dstName": "DVector2",    
+      "binaryReader" : "BinaryReaderUtil.ReadDVector2",           
+      "defaultValueTemplate": "DVector2.zero"
+    },     
+    {
+      "srcName": "AgentVar",
+      "dstName": "int",    
+      "binaryReader" : "ReadInt32",           
+      "defaultValueTemplate": "0"
+    }, 
+    {
+      "srcName": "ref",
+      "dstName": "A{{params.innerType1.name}}",    
+      "binaryReader" : "ObjectTableManager.Instance.RegisterPostAction(() => _{{params.field.name}} = A{{params.innerType1.name}}.Get{{params.innerType1.name}}ByID(iHash))",           
+      "defaultValueTemplate": "null"
+    },  
+    {
+      "srcName": "dref",
+      "dstName": "object",    
+      "binaryReader" : "ObjectTableManager.Instance.RegisterPostAction(() => _{{params.field.name}} = ObjectTableManager.Instance.GetDynamicObjectByID(iHash))",           
+      "defaultValueTemplate": "null"
+    },      
+    {
+      "srcName": "ScriptVar",
+      "dstName": "int",    
+      "binaryReader" : "ReadInt32",           
+      "defaultValueTemplate": "0"
+    },  
+    {
+      "srcName": "Function",
+      "dstName": "int",    
+      "binaryReader" : "ReadInt32",           
+      "defaultValueTemplate": "0"
+    },      
+    {
+      "srcName": "Quaternion",
+      "dstName": "Quaternion",  
+      "binaryReader" : "BinaryReaderUtil.ReadQuaternion",             
+      "defaultValueTemplate": "Quaternion.identity"
+    },    
+    {
+      "srcName": "Color",
+      "dstName": "UnityEngine.Color",            
+      "binaryReader" : "BinaryReaderUtil.ReadColor",  
+      "defaultValueTemplate": "Color.white"
+    }  
+  ]
+}

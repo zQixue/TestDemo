@@ -1,0 +1,119 @@
+{
+  "namespace" : "buf.battlescriptx",
+  "otnamespace" : "buf.battlescriptx",
+  
+  "extension": "lua",
+  "operates": {
+    "and" : "and",
+    "or" : "or",
+    "mod" : "%",
+    "div" : "/",
+    "X" : "*"
+  },
+  "fieldMaps": [
+    {
+      "srcName": "Int",
+      "dstName": "int",      
+      "binaryReader" : "ReadInt32",
+      "defaultValueTemplate": ""
+    },
+    {
+      "srcName": "Float",
+      "dstName": "float",
+      "binaryReader" : "ReadSingle",
+      "defaultValueTemplate": "{{value}}"
+    },
+    {
+      "srcName": "Bool",
+      "dstName": "bool",
+      "binaryReader" : "ReadBoolean",
+      "defaultValueTemplate": ""
+    },
+    {
+      "srcName": "Script",
+      "dstName": "int",
+      "binaryReader" : "ReadInt32",
+      "defaultValueTemplate": "{{value}}"
+    },
+    {
+      "srcName": "Agent",
+      "dstName": "int",
+      "binaryReader" : "ReadInt32",
+      "defaultValueTemplate": "{{value}}"
+    },    
+    {
+      "srcName": "String",
+      "dstName": "string",
+      "binaryReader" : "ReadString",
+      "defaultValueTemplate": "\"{{value}}\""
+    },  
+    {
+      "srcName": "Map",
+      "dstName": "Dictionary<{{params.innerType2.exportType}} , {{params.innerType1.exportType}}>",      
+      "defaultValueTemplate": "{ {%for obj in oriValue%}[{{obj.key}}] = {{obj.val}},{%endfor%} }"
+    },    
+    {
+      "srcName": "List",
+      "dstName": "List<{{params.innerType1.exportType}}>",   
+      "defaultValueTemplate": "{ {%for obj in oriValue%}{{obj}},{%endfor%} }"
+    },
+    {
+      "srcName": "earr",
+      "dstName": "List<{{params.innerType1.exportType}}>",   
+      "defaultValueTemplate": "{ {%for obj in oriValue%}{{obj}},{%endfor%} }"
+    },
+    {
+      "srcName": "Union",
+      "dstName": "Union",     
+      "binaryReader" : "ReadUnion",             
+      "defaultValueTemplate": "(Union)0"
+    },    
+    {
+      "srcName": "Vector3",
+      "dstName": "Vector3",     
+      "binaryReader" : "BinaryReaderUtil.ReadVector3",             
+      "defaultValueTemplate": "Vector3.New({{oriValue.x}},{{oriValue.y}},{{oriValue.z}})"
+    },
+    {
+      "srcName": "Vector2",
+      "dstName": "Vector2",    
+      "binaryReader" : "BinaryReaderUtil.ReadVector2",           
+      "defaultValueTemplate": "Vector2.New({{oriValue.x}},{{oriValue.y}})"
+    }, 
+    {
+      "srcName": "AgentVar",
+      "dstName": "int",    
+      "binaryReader" : "ReadInt32",           
+      "defaultValueTemplate": ""
+    }, 
+    {
+      "srcName": "ref",
+      "dstName": "A{{params.innerType1.name}}",    
+      "binaryReader" : "ObjectTableManager.Instance.RegisterPostAction(() => _{{params.field.name}} = A{{params.innerType1.name}}.Get{{params.innerType1.name}}ByID(iHash))"      
+    },  
+    {
+      "srcName": "ScriptVar",
+      "dstName": "int",    
+      "binaryReader" : "ReadInt32",           
+      "defaultValueTemplate": ""
+    },  
+    {
+      "srcName": "Function",
+      "dstName": "int",    
+      "binaryReader" : "ReadInt32",           
+      "defaultValueTemplate": ""
+    },      
+    {
+      "srcName": "Quaternion",
+      "dstName": "Quaternion",  
+      "binaryReader" : "BinaryReaderUtil.ReadQuaternion",             
+      "defaultValueTemplate": "{ {%for obj in oriValue%}{{obj}},{%endfor%} }"
+    },    
+    {
+      "srcName": "Color",
+      "dstName": "UnityEngine.Color",            
+      "binaryReader" : "BinaryReaderUtil.ReadColor",  
+      "defaultValueTemplate": "Color.white"
+    }  
+  ]
+}

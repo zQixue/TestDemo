@@ -1,0 +1,85 @@
+
+using System.IO;
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace {{namespace}}
+{
+    public partial class ObjectTableManager 
+    {
+        private Dictionary<string, Action> m_loadedTables = new Dictionary<string, Action>();
+        public Dictionary<string, Action> LoadedTables { get { return m_loadedTables; } }
+        public void ReleaseRecordedTables()
+        {
+            foreach(var p in m_loadedTables)
+            {
+                if (p.Value != null)
+                {
+                    p.Value();
+                }
+            }
+            LoadedTables.Clear();
+        }
+
+        public void ClearLoadedTableRecords()
+        {
+            LoadedTables.Clear();
+        }
+
+        private static ObjectTableManager _instance;
+        static object _lock = new object();
+        public static ObjectTableManager Instance
+        {
+            get
+            {
+                if (_instance == null)
+                {
+                    lock (_lock)
+                    {
+                        if (_instance == null)
+                        {
+                            _instance = new ObjectTableManager();
+                        }
+                    }
+                }
+                return _instance;
+            }
+        }
+
+        public List<Action> m_postActions;
+
+        public void RegisterPostAction(Action act)
+        {
+            if (m_postActions == null) m_postActions = new List<Action>();
+            m_postActions.Add(act);
+        }
+
+
+        private bool m_loaded;
+        public bool IsLoaded { get { return m_loaded; } }
+        public void PostActions()
+        {
+            if (m_postActions != null)
+            {
+                foreach (var act in m_postActions)
+                {
+                    act();
+                }
+                m_postActions.Clear();
+            }
+        }
+        public void LoadAll()
+        {
+            if (m_loaded) return;
+            {%for clz in clzs%}
+            A{{clz.name}}.LoadAll("{{clz.name}}");
+            {%endfor%}
+
+            PostActions();
+            m_loaded = true;
+        }
+
+
+    }
+}

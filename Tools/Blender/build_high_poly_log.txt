@@ -1,0 +1,14 @@
+F:\Project\OtherProject\TestDemo\Tools\Blender\make_high_poly_tree.py:28: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  material.use_nodes = True
+03:08.781  render           | Saved: 'F:\Project\OtherProject\TestDemo\Tools\Blender\Output\HighPolyTree_preview.png'
+Info: Saved as "HighPolyTree.blend"
+
+FBX export starting... 'F:\\Project\\OtherProject\\TestDemo\\Assets\\Model\\BlenderTree\\HighPolyTree.fbx'
+export finished in 0.0402 sec.
+HIGHTREE_EXPORT_OK F:\Project\OtherProject\TestDemo\Assets\Model\BlenderTree\HighPolyTree.fbx
+HIGHTREE_VERTICES 36752
+HIGHTREE_POLYGONS 21455
+HIGHTREE_MATERIALS 2
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
